@@ -171,6 +171,8 @@
   </channel>
   <channel id="WORLDOFLOVEISLAND"><display-name lang="zh">WORLDOFLOVEISLAND</display-name>
   </channel>
+  <channel id="澜湄国际"><display-name lang="zh">澜湄国际</display-name><display-name lang="zh">云南澜湄国际卫视</display-name><display-name lang="zh">澜湄国际卫视</display-name><display-name lang="zh">云南国际卫视</display-name><display-name lang="zh">云南国际</display-name>
+  </channel>
   <channel id="锦州新闻"><display-name lang="zh">锦州新闻</display-name>
   </channel>
   <channel id="OMNIPRAIRIES"><display-name lang="zh">OMNIPRAIRIES</display-name>
@@ -274,6 +276,8 @@
   <channel id="台视综合"><display-name lang="zh">台视综合</display-name><display-name lang="zh">台视综合台</display-name>
   </channel>
   <channel id="陵城综合"><display-name lang="zh">陵城综合</display-name>
+  </channel>
+  <channel id="青岛TV6"><display-name lang="zh">青岛TV6</display-name>
   </channel>
   <channel id="东莞新闻综合"><display-name lang="zh">东莞新闻综合</display-name>
   </channel>
@@ -528,6 +532,8 @@
   <channel id="少儿动画"><display-name lang="zh">少儿动画</display-name>
   </channel>
   <channel id="烽烟剧场"><display-name lang="zh">烽烟剧场</display-name>
+  </channel>
+  <channel id="互动赛马台"><display-name lang="zh">互动赛马台</display-name><display-name lang="zh">互动赛马台(免费试睇)</display-name>
   </channel>
   <channel id="动物星球"><display-name lang="zh">动物星球</display-name><display-name lang="zh">动物星球频道</display-name>
   </channel>
@@ -1157,6 +1163,8 @@
   </channel>
   <channel id="ASTROFAMTIME"><display-name lang="zh">ASTROFAMTIME</display-name>
   </channel>
+  <channel id="南方少儿"><display-name lang="zh">南方少儿</display-name>
+  </channel>
   <channel id="长春文旅体育"><display-name lang="zh">长春文旅体育</display-name>
   </channel>
   <channel id="平度综合"><display-name lang="zh">平度综合</display-name>
@@ -1312,6 +1320,8 @@
   <channel id="柳州新闻综合"><display-name lang="zh">柳州新闻综合</display-name>
   </channel>
   <channel id="HITSNOW"><display-name lang="zh">HITSNOW</display-name>
+  </channel>
+  <channel id="东方电影"><display-name lang="zh">东方电影</display-name><display-name lang="zh">东方电影频道</display-name>
   </channel>
   <channel id="山东少儿"><display-name lang="zh">山东少儿</display-name><display-name lang="zh">山东少儿频道</display-name>
   </channel>
@@ -1520,6 +1530,8 @@
   <channel id="杭州房产"><display-name lang="zh">杭州房产</display-name>
   </channel>
   <channel id="车迷TV"><display-name lang="zh">车迷TV</display-name>
+  </channel>
+  <channel id="青岛TV2"><display-name lang="zh">青岛TV2</display-name>
   </channel>
   <channel id="龙岩公共频道"><display-name lang="zh">龙岩公共频道</display-name>
   </channel>
@@ -2001,6 +2013,8 @@
   </channel>
   <channel id="镜电视新闻台"><display-name lang="zh">镜电视新闻台</display-name>
   </channel>
+  <channel id="河南新闻"><display-name lang="zh">河南新闻</display-name>
+  </channel>
   <channel id="APTNLANGUAGES(927)"><display-name lang="zh">APTNLANGUAGES(927)</display-name>
   </channel>
   <channel id="郑州商都"><display-name lang="zh">郑州商都</display-name>
@@ -2085,11 +2099,15 @@
   </channel>
   <channel id="临沂综合"><display-name lang="zh">临沂综合</display-name><display-name lang="zh">临沂电视台</display-name>
   </channel>
+  <channel id="南方影视"><display-name lang="zh">南方影视</display-name>
+  </channel>
   <channel id="娱乐新闻"><display-name lang="zh">娱乐新闻</display-name>
   </channel>
   <channel id="济南综合"><display-name lang="zh">济南综合</display-name>
   </channel>
   <channel id="浙江民生休闲"><display-name lang="zh">浙江民生休闲</display-name>
+  </channel>
+  <channel id="上海星尚"><display-name lang="zh">上海星尚</display-name>
   </channel>
   <channel id="广州新闻"><display-name lang="zh">广州新闻</display-name>
   </channel>
@@ -4581,7 +4599,7 @@
   </programme>
   <programme start="20261205053300 +0800" stop="20261205055800 +0800" channel="CCTV7"><title lang="zh">解码财经</title>
   </programme>
-  <programme start="20261205055800 +0800" stop="20261205055900 +0800" channel="CCTV7"><title lang="zh">中华人民共和国国歌</title><desc>《 义勇军进行曲 》是1935年5月在 中国 上海 上映的 华语电影 《 风云儿女 》的 主题歌 。此歌先有歌词再配以乐曲， 田汉 作词、 聂耳 谱上 人声主旋律 、 阿隆·阿甫夏洛穆夫 编写 管弦乐 总谱。</desc>
+  <programme start="20261205055800 +0800" stop="20261205055900 +0800" channel="CCTV7"><title lang="zh">中华人民共和国国歌</title><desc lang="zh">《 义勇军进行曲 》是1935年5月在 中国 上海 上映的 华语电影 《 风云儿女 》的 主题歌 。此歌先有歌词再配以乐曲， 田汉 作词、 聂耳 谱上 人声主旋律 、 阿隆·阿甫夏洛穆夫 编写 管弦乐 总谱。</desc>
   </programme>
   <programme start="20261205055900 +0800" stop="20261205060200 +0800" channel="CCTV7"><title lang="zh">经济信息联播</title><desc lang="zh">中央电视台财经频道龙头旗舰栏目，每晚20:30播出。以“给你有用的新闻”为口号，聚焦国内外重大财经事件，发布并权威解读经济政策，捕捉资本市场与产业动态，是经济领域的“新闻联播”。</desc>
   </programme>
@@ -4593,9 +4611,9 @@
   </programme>
   <programme start="20261205063330 +0800" stop="20261205070000 +0800" channel="CCTV7"><title lang="zh">砺剑</title><desc lang="zh">中央电视台国防军事频道融媒体周刊，每期约26分钟。聚焦强国利刃，直击强军征程，通过影像、记者探访、模拟动画等形式展现新型武器装备与军事科技前沿，从歼-16战机、055型驱逐舰到两栖攻击舰，系统解读人民军队新质战斗力生成与强军兴军实践。</desc>
   </programme>
-  <programme start="20261205070000 +0800" stop="20261205070100 +0800" channel="CCTV7"><title lang="zh">中华人民共和国国歌</title><desc>《 义勇军进行曲 》是1935年5月在 中国 上海 上映的 华语电影 《 风云儿女 》的 主题歌 。此歌先有歌词再配以乐曲， 田汉 作词、 聂耳 谱上 人声主旋律 、 阿隆·阿甫夏洛穆夫 编写 管弦乐 总谱。</desc>
+  <programme start="20261205070000 +0800" stop="20261205070100 +0800" channel="CCTV7"><title lang="zh">中华人民共和国国歌</title><desc lang="zh">《 义勇军进行曲 》是1935年5月在 中国 上海 上映的 华语电影 《 风云儿女 》的 主题歌 。此歌先有歌词再配以乐曲， 田汉 作词、 聂耳 谱上 人声主旋律 、 阿隆·阿甫夏洛穆夫 编写 管弦乐 总谱。</desc>
   </programme>
-  <programme start="20261205070100 +0800" stop="20261205070400 +0800" channel="CCTV7"><title lang="zh">第一时间</title><desc>中央电视台财经频道早间新闻栏目，每日清晨播出。以“资讯唤醒一天”为理念，网罗昨夜今晨国内外财经要闻、科技动态、天气出行等综合信息，提供“新鲜、有温度”的新闻早餐。</desc>
+  <programme start="20261205070100 +0800" stop="20261205070400 +0800" channel="CCTV7"><title lang="zh">第一时间</title><desc lang="zh">中央电视台财经频道早间新闻栏目，每日清晨播出。以“资讯唤醒一天”为理念，网罗昨夜今晨国内外财经要闻、科技动态、天气出行等综合信息，提供“新鲜、有温度”的新闻早餐。</desc>
   </programme>
   <programme start="20261205070400 +0800" stop="20261205073000 +0800" channel="CCTV7"><title lang="zh">国防故事</title><desc lang="zh">中央电视台国防军事频道纪实栏目，以“记录强军征程，讲述国防故事”为宗旨，通过一个个生动鲜活的国防人物与军事事件，展现国防建设成就与军人精神风貌。节目涵盖边防哨所、科研院所、演训一线等多元场景，采用跟踪拍摄与深度访谈相结合的方式，挖掘平凡中的不凡力量。每周一至周五18:29在《军事纪录》时段播出。口号：“记录强军足迹，见证国防力量。”</desc>
   </programme>
@@ -4775,9 +4793,9 @@
   </programme>
   <programme start="20261205025300 +0800" stop="20261205025330 +0800" channel="CCTV9"><title lang="zh">特别呈现</title><desc lang="zh">中央电视台纪录频道（CCTV-9）晚间黄金时段（20:00-21:00）的纪录片栏目，2011年随频道开播设立，以“大制作、原创精品”为特征，展播国内综合性题材的长纪录片。播出内容涵盖人文历史、自然地理、社会现实等多元题材，代表作品包括《美丽中国》《梁思成与林徽因》《舌尖上的中国》《如果国宝会说话》《楚国八百年》等。</desc>
   </programme>
-  <programme start="20261205025330 +0800" stop="20261205032300 +0800" channel="CCTV9"><title lang="zh">特别呈现:一餐一世界2</title><desc>中央电视台纪录频道（CCTV-9）晚间黄金时段（20:00-21:00）的纪录片栏目，2011年随频道开播设立，以“大制作、原创精品”为特征，展播国内综合性题材的长纪录片。播出内容涵盖人文历史、自然地理、社会现实等多元题材，代表作品包括《美丽中国》《梁思成与林徽因》《舌尖上的中国》《如果国宝会说话》《楚国八百年》等。</desc>
+  <programme start="20261205025330 +0800" stop="20261205032300 +0800" channel="CCTV9"><title lang="zh">特别呈现:一餐一世界2</title><desc lang="zh">中央电视台纪录频道（CCTV-9）晚间黄金时段（20:00-21:00）的纪录片栏目，2011年随频道开播设立，以“大制作、原创精品”为特征，展播国内综合性题材的长纪录片。播出内容涵盖人文历史、自然地理、社会现实等多元题材，代表作品包括《美丽中国》《梁思成与林徽因》《舌尖上的中国》《如果国宝会说话》《楚国八百年》等。</desc>
   </programme>
-  <programme start="20261205032300 +0800" stop="20261205035400 +0800" channel="CCTV9"><title lang="zh">特别呈现(338):鲜生史(2)</title><desc>中央电视台纪录频道（CCTV-9）晚间黄金时段（20:00-21:00）的纪录片栏目，2011年随频道开播设立，以“大制作、原创精品”为特征，展播国内综合性题材的长纪录片。播出内容涵盖人文历史、自然地理、社会现实等多元题材，代表作品包括《美丽中国》《梁思成与林徽因》《舌尖上的中国》《如果国宝会说话》《楚国八百年》等。</desc>
+  <programme start="20261205032300 +0800" stop="20261205035400 +0800" channel="CCTV9"><title lang="zh">特别呈现(338):鲜生史(2)</title><desc lang="zh">中央电视台纪录频道（CCTV-9）晚间黄金时段（20:00-21:00）的纪录片栏目，2011年随频道开播设立，以“大制作、原创精品”为特征，展播国内综合性题材的长纪录片。播出内容涵盖人文历史、自然地理、社会现实等多元题材，代表作品包括《美丽中国》《梁思成与林徽因》《舌尖上的中国》《如果国宝会说话》《楚国八百年》等。</desc>
   </programme>
   <programme start="20261205035400 +0800" stop="20261205041100 +0800" channel="CCTV9"><title lang="zh">9视频</title><desc lang="zh">中央电视台纪录频道（CCTV-9）融媒体短视频时段，2019年10月21日随频道改版推出，每集时长15分钟。以“轻松有趣、精巧灵动”为调性，充分调动纪录片创作优势，打造风格化短纪录片形态。内容涵盖社会现实、科技人文、自然生态等多元题材，记录时代脉动，实现跨电视端、移动端、PC端的全媒体传播。代表作品包括《跑者的世界》《二宝来了》《AI梦想曲》等。</desc>
   </programme>
@@ -5061,7 +5079,7 @@
   </programme>
   <programme start="20261205223300 +0800" stop="20261205231300 +0800" channel="CCTV卫生健康"><title lang="zh">健康之路</title><desc lang="zh">《健康之路》是中央电视台唯一一档以关注大众身心、保健意识，倡导健康生活为主旨的直播栏目。开办至今，凭借鲜明的节目定位、权威的专家讲解、及时的现场解答，栏目在在医学界也引发轰动，节目内容成为医生间相互学习切磋的话题。《健康之路》以演播室为主，每次围绕有关卫生与健康的一个主题请国内一流的医学专家到演播室，做嘉宾主持直接回答观众的问题。演播室设有9部热线电话，由主治医师以上的专家接听，这样每一个咨询者的问题虽然不一定能在屏幕上马上获得答案，却能通过热线得到答复。作为一个专栏，直播版每周五次，每次50分钟，完全采用直播形式，在我国电视史上尚属首次。《健康之路》进入CCTV-10之后，栏目已经不是直播节目，栏目 《健康之路》已经缩短为30分钟，但是，该栏目主要是关注健康与社会生活的方方面面。不定期邀请一些嘉宾到演播室来教观众如何解决健康问题。节目口号： 把握健康，拥有未来</desc>
   </programme>
-  <programme start="20261205231300 +0800" stop="20261205235900 +0800" channel="CCTV卫生健康"><title lang="zh">职场健康课</title><desc>中央电视台财经频道演播室互动访谈节目，聚焦职场人群高发的亚健康状态与职业病，每期邀请三甲医院专家以案例解析、互动实验等方式科普健康知识，倡导“健康工作、快乐生活”的理念。</desc>
+  <programme start="20261205231300 +0800" stop="20261205235900 +0800" channel="CCTV卫生健康"><title lang="zh">职场健康课</title><desc lang="zh">中央电视台财经频道演播室互动访谈节目，聚焦职场人群高发的亚健康状态与职业病，每期邀请三甲医院专家以案例解析、互动实验等方式科普健康知识，倡导“健康工作、快乐生活”的理念。</desc>
   </programme>
   <programme start="20261205000000 +0800" stop="20261205000001 +0800" channel="CCTV央视台球"><title lang="zh">2021世界斯诺克英国锦标赛第四轮</title>
   </programme>
@@ -12785,9 +12803,9 @@
   </programme>
   <programme start="20261205062000 +0800" stop="20261205070000 +0800" channel="SCTV4"><title lang="zh">黄金三十分 (重播)</title>
   </programme>
-  <programme start="20261205070000 +0800" stop="20261205073000 +0800" channel="SCTV4"><title lang="zh">早安四川 (直播)</title><desc>四川卫视早间新闻资讯栏目，每日清晨播出，涵盖时政要闻、民生热点、文化动态等多元内容，是了解四川经济社会发展的重要窗口。</desc>
+  <programme start="20261205070000 +0800" stop="20261205073000 +0800" channel="SCTV4"><title lang="zh">早安四川 (直播)</title><desc lang="zh">四川卫视早间新闻资讯栏目，每日清晨播出，涵盖时政要闻、民生热点、文化动态等多元内容，是了解四川经济社会发展的重要窗口。</desc>
   </programme>
-  <programme start="20261205073000 +0800" stop="20261205080000 +0800" channel="SCTV4"><title lang="zh">华西论健（重播）</title><desc>四川卫视健康科普栏目，每期邀请华西医院等权威医疗专家，围绕常见病防治、慢性病管理、地方病防控等主题进行深入讲解。曾深入若尔盖县拍摄大骨节病防治专题，呈现地方病防治成果与医者仁心。</desc>
+  <programme start="20261205073000 +0800" stop="20261205080000 +0800" channel="SCTV4"><title lang="zh">华西论健（重播）</title><desc lang="zh">四川卫视健康科普栏目，每期邀请华西医院等权威医疗专家，围绕常见病防治、慢性病管理、地方病防控等主题进行深入讲解。曾深入若尔盖县拍摄大骨节病防治专题，呈现地方病防治成果与医者仁心。</desc>
   </programme>
   <programme start="20261205080000 +0800" stop="20261205082600 +0800" channel="SCTV4"><title lang="zh">纪录片《重返三星堆》（4）</title><desc lang="zh">以真实生活为创作素材，以真人真事为表现对象，通过非虚构的艺术手法，对现实进行观察、记录与思考的影视作品形式。纪录片涵盖自然地理、人文历史、社会现实、科技探索等多元题材，兼具纪实性、思想性与艺术性，是记录时代变迁、传承文化记忆的重要载体。</desc>
   </programme>
@@ -12827,7 +12845,7 @@
   </programme>
   <programme start="20261205160000 +0800" stop="20261205170000 +0800" channel="SCTV4"><title lang="zh">全媒直播间 (重播)</title>
   </programme>
-  <programme start="20261205170000 +0800" stop="20261205174000 +0800" channel="SCTV4"><title lang="zh">纪录片《瑶池黄龙》（1）</title><desc>以真实生活为创作素材，以真人真事为表现对象，通过非虚构的艺术手法，对现实进行观察、记录与思考的影视作品形式。纪录片涵盖自然地理、人文历史、社会现实、科技探索等多元题材，兼具纪实性、思想性与艺术性，是记录时代变迁、传承文化记忆的重要载体。</desc>
+  <programme start="20261205170000 +0800" stop="20261205174000 +0800" channel="SCTV4"><title lang="zh">纪录片《瑶池黄龙》（1）</title><desc lang="zh">以真实生活为创作素材，以真人真事为表现对象，通过非虚构的艺术手法，对现实进行观察、记录与思考的影视作品形式。纪录片涵盖自然地理、人文历史、社会现实、科技探索等多元题材，兼具纪实性、思想性与艺术性，是记录时代变迁、传承文化记忆的重要载体。</desc>
   </programme>
   <programme start="20261205174000 +0800" stop="20261205180000 +0800" channel="SCTV4"><title lang="zh">现场快报 (直播)</title>
   </programme>
@@ -16117,7 +16135,119 @@
   </programme>
   <programme start="20261205230000 +0800" stop="20261205235900 +0800" channel="三门峡2公共"><title lang="zh">音乐风云榜</title>
   </programme>
-  <programme start="20261205000001 +0800" stop="20261205020000 +0800" channel="上海新闻综合"><title lang="zh">洋厨房</title>
+  <programme start="20261205000000 +0800" stop="20261205000700 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（3）</title>
+  </programme>
+  <programme start="20261205000700 +0800" stop="20261205004800 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（4）</title>
+  </programme>
+  <programme start="20261205004800 +0800" stop="20261205013000 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（5）</title>
+  </programme>
+  <programme start="20261205013000 +0800" stop="20261205021100 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（6）</title>
+  </programme>
+  <programme start="20261205021100 +0800" stop="20261205060100 +0800" channel="上海新闻综合"><title lang="zh">祝您晚安</title>
+  </programme>
+  <programme start="20261205060100 +0800" stop="20261205063000 +0800" channel="上海新闻综合"><title lang="zh">海外路路通（565）　港科大AI硕士的沪港双城实验</title>
+  </programme>
+  <programme start="20261205063000 +0800" stop="20261205070000 +0800" channel="上海新闻综合"><title lang="zh">爱上海（97）：上海歌剧院新作《爱之甘醇》欢乐首演</title>
+  </programme>
+  <programme start="20261205070000 +0800" stop="20261205085500 +0800" channel="上海新闻综合"><title lang="zh">上海早晨</title>
+  </programme>
+  <programme start="20261205085500 +0800" stop="20261205090500 +0800" channel="上海新闻综合"><title lang="zh">好物齐刷刷</title>
+  </programme>
+  <programme start="20261205090500 +0800" stop="20261205095000 +0800" channel="上海新闻综合"><title lang="zh">38集连续剧：灼灼韶华（27）</title><desc>1916年，褚韶华为救哥哥褚韶中而嫁给陈记药铺的大少爷陈大顺，她以诚信和出色的商业才能得到陈父的赏识，成为药铺管理人。陈父和陈大顺意外去世后，陈二顺继承药铺并败光家财，药铺陷入绝境。褚韶华在艰辛努力下，开了华顺药铺养活一家老小。褚韶华决意携手初恋情人夏初开启新的生活，却遭陈二顺和陈母的阻挠。陈家被土匪洗劫一空，褚韶华也在这次劫难中失去女儿，伤心不已的她独自出走上海。褚韶华在上海永新百货业绩突出，受经营奇才闻知秋之邀共同创业，逐步成长为胆略过人、重诺守信的女商人。</desc>
+  </programme>
+  <programme start="20261205095000 +0800" stop="20261205103500 +0800" channel="上海新闻综合"><title lang="zh">38集连续剧：灼灼韶华（28）</title><desc>1916年，褚韶华为救哥哥褚韶中而嫁给陈记药铺的大少爷陈大顺，她以诚信和出色的商业才能得到陈父的赏识，成为药铺管理人。陈父和陈大顺意外去世后，陈二顺继承药铺并败光家财，药铺陷入绝境。褚韶华在艰辛努力下，开了华顺药铺养活一家老小。褚韶华决意携手初恋情人夏初开启新的生活，却遭陈二顺和陈母的阻挠。陈家被土匪洗劫一空，褚韶华也在这次劫难中失去女儿，伤心不已的她独自出走上海。褚韶华在上海永新百货业绩突出，受经营奇才闻知秋之邀共同创业，逐步成长为胆略过人、重诺守信的女商人。</desc>
+  </programme>
+  <programme start="20261205103500 +0800" stop="20261205110500 +0800" channel="上海新闻综合"><title lang="zh">1／7（1151）</title>
+  </programme>
+  <programme start="20261205110500 +0800" stop="20261205120000 +0800" channel="上海新闻综合"><title lang="zh">这就是中国（360）　深圳时刻：从中俄美峰会说起</title><desc>东方卫视思想政论节目，由复旦大学中国研究院张维为教授主讲、何婕主持。节目以“国际眼光、原创研究、一流产品”为定位，从当下热点时政问题切入，采用“演讲+真人秀”模式，用中国话语解读中国模式、中国道路和中国制度，解构西方话语体系，传递“四个自信”，在海内外观众中产生广泛影响。</desc>
+  </programme>
+  <programme start="20261205120000 +0800" stop="20261205123000 +0800" channel="上海新闻综合"><title lang="zh">中国考古报道（135）</title>
+  </programme>
+  <programme start="20261205123000 +0800" stop="20261205130000 +0800" channel="上海新闻综合"><title lang="zh">中日新视界（603）　回收啦！大件垃圾免费清运啦！</title>
+  </programme>
+  <programme start="20261205130000 +0800" stop="20261205134800 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（7）</title>
+  </programme>
+  <programme start="20261205134800 +0800" stop="20261205143500 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（8）</title>
+  </programme>
+  <programme start="20261205143500 +0800" stop="20261205152200 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（9）</title>
+  </programme>
+  <programme start="20261205152200 +0800" stop="20261205163000 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（10）</title>
+  </programme>
+  <programme start="20261205163000 +0800" stop="20261205165800 +0800" channel="上海新闻综合"><title lang="zh">海外路路通（565）　港科大AI硕士的沪港双城实验</title>
+  </programme>
+  <programme start="20261205165800 +0800" stop="20261205172900 +0800" channel="上海新闻综合"><title lang="zh">摩登厨房（197）</title>
+  </programme>
+  <programme start="20261205172900 +0800" stop="20261205183000 +0800" channel="上海新闻综合"><title lang="zh">新闻坊</title>
+  </programme>
+  <programme start="20261205183000 +0800" stop="20261205191500 +0800" channel="上海新闻综合"><title lang="zh">新闻报道　新闻透视　观众中来　天气预报</title><desc>天气预报，又称气象预报（测），是指使用现代科学技术对未来某一地点地球大气层的状态进行预测。史前人类就已经开始对天气进行预测，来相应地安排其工作与生活（比如农业生产、军事行动等等）</desc>
+  </programme>
+  <programme start="20261205191500 +0800" stop="20261205194000 +0800" channel="上海新闻综合"><title lang="zh">下一站（250）都市青年“搭子”指南</title>
+  </programme>
+  <programme start="20261205194000 +0800" stop="20261205194800 +0800" channel="上海新闻综合"><title lang="zh">好物齐刷刷</title>
+  </programme>
+  <programme start="20261205194800 +0800" stop="20261205203200 +0800" channel="上海新闻综合"><title lang="zh">27集连续剧：老舅（16）</title>
+  </programme>
+  <programme start="20261205203200 +0800" stop="20261205211500 +0800" channel="上海新闻综合"><title lang="zh">27集连续剧：老舅（17）</title>
+  </programme>
+  <programme start="20261205211500 +0800" stop="20261205212600 +0800" channel="上海新闻综合"><title lang="zh">好物齐刷刷</title>
+  </programme>
+  <programme start="20261205212600 +0800" stop="20261205213000 +0800" channel="上海新闻综合"><title lang="zh">《新闻夜线》天气预报</title><desc>天气预报，又称气象预报（测），是指使用现代科学技术对未来某一地点地球大气层的状态进行预测。史前人类就已经开始对天气进行预测，来相应地安排其工作与生活（比如农业生产、军事行动等等）</desc>
+  </programme>
+  <programme start="20261205213000 +0800" stop="20261205220000 +0800" channel="上海新闻综合"><title lang="zh">新闻夜线</title>
+  </programme>
+  <programme start="20261205220000 +0800" stop="20261205223000 +0800" channel="上海新闻综合"><title lang="zh">锚点（94）：从“伟大的等待”中，读懂中国科技的蓄能之道</title>
+  </programme>
+  <programme start="20261205223000 +0800" stop="20261205231100 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（7）</title>
+  </programme>
+  <programme start="20261205231100 +0800" stop="20261205235300 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（8）</title>
+  </programme>
+  <programme start="20261205235300 +0800" stop="20261205235900 +0800" channel="上海新闻综合"><title lang="zh">45集连续剧：大河儿女（9）</title>
+  </programme>
+  <programme start="20261205000000 +0800" stop="20261205060000 +0800" channel="上海星尚"><title lang="zh">精彩节目</title>
+  </programme>
+  <programme start="20261205060000 +0800" stop="20261205070000 +0800" channel="上海星尚"><title lang="zh">人气美食</title>
+  </programme>
+  <programme start="20261205070000 +0800" stop="20261205080000 +0800" channel="上海星尚"><title lang="zh">甲方乙方</title>
+  </programme>
+  <programme start="20261205080000 +0800" stop="20261205090000 +0800" channel="上海星尚"><title lang="zh">今日印象</title>
+  </programme>
+  <programme start="20261205090000 +0800" stop="20261205100000 +0800" channel="上海星尚"><title lang="zh">左右时尚</title>
+  </programme>
+  <programme start="20261205100000 +0800" stop="20261205110000 +0800" channel="上海星尚"><title lang="zh">人气美食</title>
+  </programme>
+  <programme start="20261205110000 +0800" stop="20261205120000 +0800" channel="上海星尚"><title lang="zh">甲方乙方</title>
+  </programme>
+  <programme start="20261205120000 +0800" stop="20261205123000 +0800" channel="上海星尚"><title lang="zh">乐活好正点</title>
+  </programme>
+  <programme start="20261205123000 +0800" stop="20261205130000 +0800" channel="上海星尚"><title lang="zh">今晚我们看电影</title>
+  </programme>
+  <programme start="20261205130000 +0800" stop="20261205142200 +0800" channel="上海星尚"><title lang="zh">生活大不同</title>
+  </programme>
+  <programme start="20261205142200 +0800" stop="20261205142400 +0800" channel="上海星尚"><title lang="zh">频道2分钟宣传片</title>
+  </programme>
+  <programme start="20261205142400 +0800" stop="20261205143000 +0800" channel="上海星尚"><title lang="zh">我就是偶像</title>
+  </programme>
+  <programme start="20261205143000 +0800" stop="20261205150000 +0800" channel="上海星尚"><title lang="zh">生活全接触</title>
+  </programme>
+  <programme start="20261205150000 +0800" stop="20261205160000 +0800" channel="上海星尚"><title lang="zh">人气美食</title>
+  </programme>
+  <programme start="20261205160000 +0800" stop="20261205170000 +0800" channel="上海星尚"><title lang="zh">甲方乙方</title>
+  </programme>
+  <programme start="20261205170000 +0800" stop="20261205173000 +0800" channel="上海星尚"><title lang="zh">乐活好正点</title>
+  </programme>
+  <programme start="20261205173000 +0800" stop="20261205180000 +0800" channel="上海星尚"><title lang="zh">星尚精选</title>
+  </programme>
+  <programme start="20261205180000 +0800" stop="20261205190000 +0800" channel="上海星尚"><title lang="zh">美食大王牌</title>
+  </programme>
+  <programme start="20261205190000 +0800" stop="20261205200000 +0800" channel="上海星尚"><title lang="zh">人气美食</title>
+  </programme>
+  <programme start="20261205200000 +0800" stop="20261205210000 +0800" channel="上海星尚"><title lang="zh">甲方乙方</title>
+  </programme>
+  <programme start="20261205210000 +0800" stop="20261205220000 +0800" channel="上海星尚"><title lang="zh">今日印象</title>
+  </programme>
+  <programme start="20261205220000 +0800" stop="20261205230000 +0800" channel="上海星尚"><title lang="zh">左右时尚</title>
+  </programme>
+  <programme start="20261205230000 +0800" stop="20261205235900 +0800" channel="上海星尚"><title lang="zh">生活全接触</title>
   </programme>
   <programme start="20261205000200 +0800" stop="20261205005700 +0800" channel="东南卫视"><title lang="zh">剧场</title><desc lang="zh">电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
   </programme>
@@ -16139,11 +16269,11 @@
   </programme>
   <programme start="20261205053800 +0800" stop="20261205061100 +0800" channel="东南卫视"><title lang="zh">剧场</title><desc lang="zh">电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
   </programme>
-  <programme start="20261205061100 +0800" stop="20261205065500 +0800" channel="东南卫视"><title lang="zh">薛平贵与王宝钏</title><desc>《薛平贵与王宝钏》是根据民间传说改编的古装爱情剧，讲述了相府千金王宝钏与乞丐薛平贵之间的爱情故事。该剧通过两人之间的坎坷经历，展现了爱情的坚贞不渝和人性的善恶美丑，是一部充满传奇色彩的古典爱情剧。</desc>
+  <programme start="20261205061100 +0800" stop="20261205065500 +0800" channel="东南卫视"><title lang="zh">薛平贵与王宝钏</title><desc lang="zh">《薛平贵与王宝钏》是根据民间传说改编的古装爱情剧，讲述了相府千金王宝钏与乞丐薛平贵之间的爱情故事。该剧通过两人之间的坎坷经历，展现了爱情的坚贞不渝和人性的善恶美丑，是一部充满传奇色彩的古典爱情剧。</desc>
   </programme>
   <programme start="20261205065500 +0800" stop="20261205070000 +0800" channel="东南卫视"><title lang="zh">东南早间天气预报</title>
   </programme>
-  <programme start="20261205070000 +0800" stop="20261205070100 +0800" channel="东南卫视"><title lang="zh">中华人民共和国国歌</title><desc>《 义勇军进行曲 》是1935年5月在 中国 上海 上映的 华语电影 《 风云儿女 》的 主题歌 。此歌先有歌词再配以乐曲， 田汉 作词、 聂耳 谱上 人声主旋律 、 阿隆·阿甫夏洛穆夫 编写 管弦乐 总谱。</desc>
+  <programme start="20261205070000 +0800" stop="20261205070100 +0800" channel="东南卫视"><title lang="zh">中华人民共和国国歌</title><desc lang="zh">《 义勇军进行曲 》是1935年5月在 中国 上海 上映的 华语电影 《 风云儿女 》的 主题歌 。此歌先有歌词再配以乐曲， 田汉 作词、 聂耳 谱上 人声主旋律 、 阿隆·阿甫夏洛穆夫 编写 管弦乐 总谱。</desc>
   </programme>
   <programme start="20261205070100 +0800" stop="20261205075000 +0800" channel="东南卫视"><title lang="zh">剧场</title><desc lang="zh">电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
   </programme>
@@ -16177,7 +16307,7 @@
   </programme>
   <programme start="20261205183000 +0800" stop="20261205190000 +0800" channel="东南卫视"><title lang="zh">福建卫视新闻</title><desc lang="zh">中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
   </programme>
-  <programme start="20261205190000 +0800" stop="20261205193300 +0800" channel="东南卫视"><title lang="zh">转播中央台新闻联播</title><desc>《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
+  <programme start="20261205190000 +0800" stop="20261205193300 +0800" channel="东南卫视"><title lang="zh">转播中央台新闻联播</title><desc lang="zh">《新闻联播》是中国收视率最高、影响力最大的电视新闻栏目，内容涵盖政治、经济、科技、社会、军事、外交、文化、体育……无所不包，她以客观、生动、丰富的纪实手段记录了中华大地30年来每一天发生的变化。因此她是一部最真实的历史教科书。自1982年9月1日起，中共中央明确规定，重要新闻首先在《新闻联播》中发布，由此开始奠定节目为官方新闻发布管道的重要地位，节目宗旨“宣传党和政府的声音，传播天下大事”。</desc>
   </programme>
   <programme start="20261205193300 +0800" stop="20261205193800 +0800" channel="东南卫视"><title lang="zh">早春晴朗（20）</title>
   </programme>
@@ -16189,15 +16319,15 @@
   </programme>
   <programme start="20261205213500 +0800" stop="20261205221400 +0800" channel="东南卫视"><title lang="zh">朋友别见外（11）</title>
   </programme>
-  <programme start="20261205221400 +0800" stop="20261205223500 +0800" channel="东南卫视"><title lang="zh">东南军情</title><desc>福建东南卫视与北京艾迪普文化传媒有限公司联合推出的军事评论节目，聚焦军事热点，追踪时事动向，邀请陈虎、房兵、杜文龙、李莉等国内顶级军事专家坐镇，通过短片讲述、主持人演播室互动、专家深入点评、全媒体AR虚拟现实技术等手段，还原事件场景、展现先进武器装备，用平民视角和最具话题性的讲述内容，为观众呈现紧随军事时政脉搏的视觉盛宴。</desc>
+  <programme start="20261205221400 +0800" stop="20261205223500 +0800" channel="东南卫视"><title lang="zh">东南军情</title><desc lang="zh">福建东南卫视与北京艾迪普文化传媒有限公司联合推出的军事评论节目，聚焦军事热点，追踪时事动向，邀请陈虎、房兵、杜文龙、李莉等国内顶级军事专家坐镇，通过短片讲述、主持人演播室互动、专家深入点评、全媒体AR虚拟现实技术等手段，还原事件场景、展现先进武器装备，用平民视角和最具话题性的讲述内容，为观众呈现紧随军事时政脉搏的视觉盛宴。</desc>
   </programme>
-  <programme start="20261205223500 +0800" stop="20261205230600 +0800" channel="东南卫视"><title lang="zh">海峡新干线</title><desc>福建东南卫视晚间旗舰新闻栏目，开播于2004年，是中国大陆最早聚焦两岸关系的电视新闻节目之一。每日晚间黄金时段直播，以“沟通两岸、透视天下”为核心定位，依托福建对台区位优势，第一时间报道两岸重大新闻事件，深度解读台海局势与两岸关系走向。节目设有“头条聚焦”“热点追踪”“台海观察”“岛内传真”等板块，邀请两岸专家学者实时点评，以权威资讯和理性声音为观众提供高价值的新闻分析。</desc>
+  <programme start="20261205223500 +0800" stop="20261205230600 +0800" channel="东南卫视"><title lang="zh">海峡新干线</title><desc lang="zh">福建东南卫视晚间旗舰新闻栏目，开播于2004年，是中国大陆最早聚焦两岸关系的电视新闻节目之一。每日晚间黄金时段直播，以“沟通两岸、透视天下”为核心定位，依托福建对台区位优势，第一时间报道两岸重大新闻事件，深度解读台海局势与两岸关系走向。节目设有“头条聚焦”“热点追踪”“台海观察”“岛内传真”等板块，邀请两岸专家学者实时点评，以权威资讯和理性声音为观众提供高价值的新闻分析。</desc>
   </programme>
   <programme start="20261205230600 +0800" stop="20261205232000 +0800" channel="东南卫视"><title lang="zh">东南晚报</title><desc lang="zh">福建东南卫视晚间新闻资讯栏目，以“盘点全天资讯，服务福建观众”为定位，聚焦福建省内时政要闻、经济发展、民生热点及社会动态，同时网罗国内外重大新闻。节目突出地域特色与政策导向，涵盖重大工程建设、乡村振兴实践、文化传承创新、生态文明建设等多元主题，是了解福建经济社会发展的重要窗口。</desc>
   </programme>
   <programme start="20261205232000 +0800" stop="20261205232600 +0800" channel="东南卫视"><title lang="zh">剧场</title><desc lang="zh">电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
   </programme>
-  <programme start="20261205232600 +0800" stop="20261205234100 +0800" channel="东南卫视"><title lang="zh">东南晚报</title><desc>福建东南卫视晚间新闻资讯栏目，以“盘点全天资讯，服务福建观众”为定位，聚焦福建省内时政要闻、经济发展、民生热点及社会动态，同时网罗国内外重大新闻。节目突出地域特色与政策导向，涵盖重大工程建设、乡村振兴实践、文化传承创新、生态文明建设等多元主题，是了解福建经济社会发展的重要窗口。</desc>
+  <programme start="20261205232600 +0800" stop="20261205234100 +0800" channel="东南卫视"><title lang="zh">东南晚报</title><desc lang="zh">福建东南卫视晚间新闻资讯栏目，以“盘点全天资讯，服务福建观众”为定位，聚焦福建省内时政要闻、经济发展、民生热点及社会动态，同时网罗国内外重大新闻。节目突出地域特色与政策导向，涵盖重大工程建设、乡村振兴实践、文化传承创新、生态文明建设等多元主题，是了解福建经济社会发展的重要窗口。</desc>
   </programme>
   <programme start="20261205234100 +0800" stop="20261205235600 +0800" channel="东南卫视"><title lang="zh">二万五千里之丹心（4）</title>
   </programme>
@@ -16291,7 +16421,7 @@
   </programme>
   <programme start="20261205010900 +0800" stop="20261205013400 +0800" channel="东方卫视国际频道"><title lang="zh">下一站(衛視文件化)(249)他鄉遇知音</title>
   </programme>
-  <programme start="20261205013400 +0800" stop="20261205015100 +0800" channel="东方卫视国际频道"><title lang="zh">ShanghaiEye(4K)(468)</title><desc>《ShanghaiEye》，成为首个开设常规英语节目的头部卫视平台。这档日播节目将重点展现财经、科技、城市生活、文化以及体育等领域的新鲜话题，推介上海文商旅体展融合项目和活动，为在华外籍人士提供全面、贴心、易懂的服务信息，帮助外国朋友更好了解上海、融入上海、喜爱上海，凸显开阔的国际视野。</desc>
+  <programme start="20261205013400 +0800" stop="20261205015100 +0800" channel="东方卫视国际频道"><title lang="zh">ShanghaiEye(4K)(468)</title><desc lang="zh">《ShanghaiEye》，成为首个开设常规英语节目的头部卫视平台。这档日播节目将重点展现财经、科技、城市生活、文化以及体育等领域的新鲜话题，推介上海文商旅体展融合项目和活动，为在华外籍人士提供全面、贴心、易懂的服务信息，帮助外国朋友更好了解上海、融入上海、喜爱上海，凸显开阔的国际视野。</desc>
   </programme>
   <programme start="20261205015100 +0800" stop="20261205024900 +0800" channel="东方卫视国际频道"><title lang="zh">東方新聞(4K)(2026-12-04)</title>
   </programme>
@@ -16309,7 +16439,7 @@
   </programme>
   <programme start="20261205060000 +0800" stop="20261205060700 +0800" channel="东方卫视国际频道"><title lang="zh">一路前行第二季(4)</title>
   </programme>
-  <programme start="20261205060700 +0800" stop="20261205061000 +0800" channel="东方卫视国际频道"><title lang="zh">形象片:上海,靈感之城</title><desc>展示城市风貌、人文精神、发展成就和未来蓝图的电视宣传片，通常采用航拍、延时摄影等手法，在城市建设、生态文明、文化传承等主题中呈现城市名片。多用于大型活动申办、文旅推介、招商引资及电视展播。</desc>
+  <programme start="20261205060700 +0800" stop="20261205061000 +0800" channel="东方卫视国际频道"><title lang="zh">形象片:上海,靈感之城</title><desc lang="zh">展示城市风貌、人文精神、发展成就和未来蓝图的电视宣传片，通常采用航拍、延时摄影等手法，在城市建设、生态文明、文化传承等主题中呈现城市名片。多用于大型活动申办、文旅推介、招商引资及电视展播。</desc>
   </programme>
   <programme start="20261205061000 +0800" stop="20261205063500 +0800" channel="东方卫视国际频道"><title lang="zh">東方新娛樂(2026-12-03)</title>
   </programme>
@@ -16317,15 +16447,47 @@
   </programme>
   <programme start="20261205070000 +0800" stop="20261205090000 +0800" channel="东方卫视国际频道"><title lang="zh">頻道尚未提供當日節目表</title>
   </programme>
-  <programme start="20261205090000 +0800" stop="20261205120000 +0800" channel="东方卫视国际频道"><title lang="zh">頻道尚未提供當日節目表</title>
+  <programme start="20261205090000 +0800" stop="20261205095900 +0800" channel="东方卫视国际频道"><title lang="zh">一路前行第二季(5)</title>
   </programme>
-  <programme start="20261205120000 +0800" stop="20261205150000 +0800" channel="东方卫视国际频道"><title lang="zh">頻道尚未提供當日節目表</title>
+  <programme start="20261205095900 +0800" stop="20261205110500 +0800" channel="东方卫视国际频道"><title lang="zh">媽媽咪呀第九季(8)</title>
   </programme>
-  <programme start="20261205150000 +0800" stop="20261205180000 +0800" channel="东方卫视国际频道"><title lang="zh">頻道尚未提供當日節目表</title>
+  <programme start="20261205110500 +0800" stop="20261205111000 +0800" channel="东方卫视国际频道"><title lang="zh">了不起的寶藏·探寶上博 第二季(24)元剔紅東籬採菊圖圓盒</title>
   </programme>
-  <programme start="20261205180000 +0800" stop="20261205210000 +0800" channel="东方卫视国际频道"><title lang="zh">頻道尚未提供當日節目表</title>
+  <programme start="20261205111000 +0800" stop="20261205113500 +0800" channel="东方卫视国际频道"><title lang="zh">《名醫話養生》(85):手腳發麻畏寒,當心腦血管問題</title>
   </programme>
-  <programme start="20261205210000 +0800" stop="20261206000000 +0800" channel="东方卫视国际频道"><title lang="zh">頻道尚未提供當日節目表</title>
+  <programme start="20261205113500 +0800" stop="20261205120000 +0800" channel="东方卫视国际频道"><title lang="zh">下一站(衛視文件化)(249)他鄉遇知音</title>
+  </programme>
+  <programme start="20261205120000 +0800" stop="20261205122700 +0800" channel="东方卫视国际频道"><title lang="zh">中國考古報導(134)</title>
+  </programme>
+  <programme start="20261205122700 +0800" stop="20261205130700 +0800" channel="东方卫视国际频道"><title lang="zh">雙城記869貓IP的治癒密碼</title>
+  </programme>
+  <programme start="20261205130700 +0800" stop="20261205140200 +0800" channel="东方卫视国际频道"><title lang="zh">未來中國第二季(6)</title>
+  </programme>
+  <programme start="20261205140200 +0800" stop="20261205150100 +0800" channel="东方卫视国际频道"><title lang="zh">一路前行第二季(5)</title>
+  </programme>
+  <programme start="20261205150100 +0800" stop="20261205161000 +0800" channel="东方卫视国际频道"><title lang="zh">因Ai相約(7)</title>
+  </programme>
+  <programme start="20261205161000 +0800" stop="20261205162300 +0800" channel="东方卫视国际频道"><title lang="zh">探秘中國民居之美—蘇式園林民居</title>
+  </programme>
+  <programme start="20261205162300 +0800" stop="20261205162800 +0800" channel="东方卫视国际频道"><title lang="zh">了不起的寶藏·探寶上博 第二季(3)浮玉山居圖</title>
+  </programme>
+  <programme start="20261205162800 +0800" stop="20261205173500 +0800" channel="东方卫视国际频道"><title lang="zh">媽媽咪呀第九季(8)</title>
+  </programme>
+  <programme start="20261205173500 +0800" stop="20261205180000 +0800" channel="东方卫视国际频道"><title lang="zh">下一站(衛視文件化)(249)他鄉遇知音</title>
+  </programme>
+  <programme start="20261205180000 +0800" stop="20261205185800 +0800" channel="东方卫视国际频道"><title lang="zh">東方新聞</title>
+  </programme>
+  <programme start="20261205185800 +0800" stop="20261205195800 +0800" channel="东方卫视国际频道"><title lang="zh">一路前行第二季(5)</title>
+  </programme>
+  <programme start="20261205195800 +0800" stop="20261205205200 +0800" channel="东方卫视国际频道"><title lang="zh">未來中國第二季(6)</title>
+  </programme>
+  <programme start="20261205205200 +0800" stop="20261205212800 +0800" channel="东方卫视国际频道"><title lang="zh">加油!小店—人間煙火季(1)</title>
+  </programme>
+  <programme start="20261205212800 +0800" stop="20261205220200 +0800" channel="东方卫视国际频道"><title lang="zh">加油!小店—人間煙火季(2)</title>
+  </programme>
+  <programme start="20261205220200 +0800" stop="20261205231000 +0800" channel="东方卫视国际频道"><title lang="zh">因Ai相約(7)</title>
+  </programme>
+  <programme start="20261205231000 +0800" stop="20261206001000 +0800" channel="东方卫视国际频道"><title lang="zh">一路前行第二季(5)</title>
   </programme>
   <programme start="20261205000000 +0800" stop="20261205000001 +0800" channel="东方影视"><title lang="zh">50集连续剧：河山（40）</title>
   </programme>
@@ -16374,6 +16536,36 @@
   <programme start="20261205221000 +0800" stop="20261205230000 +0800" channel="东方影视"><title lang="zh">52集连续剧: 孤战 (21)</title>
   </programme>
   <programme start="20261205230000 +0800" stop="20261206000000 +0800" channel="东方影视"><title lang="zh">50集连续剧: 河山 (42)</title>
+  </programme>
+  <programme start="20261205000000 +0800" stop="20261205000500 +0800" channel="东方电影"><title lang="zh">精彩节目</title>
+  </programme>
+  <programme start="20261205000500 +0800" stop="20261205015500 +0800" channel="东方电影"><title lang="zh">午夜经典</title>
+  </programme>
+  <programme start="20261205015500 +0800" stop="20261205075500 +0800" channel="东方电影"><title lang="zh">国产影院</title>
+  </programme>
+  <programme start="20261205075500 +0800" stop="20261205082500 +0800" channel="东方电影"><title lang="zh">东方电影报道</title>
+  </programme>
+  <programme start="20261205082500 +0800" stop="20261205100500 +0800" channel="东方电影"><title lang="zh">国产影院</title>
+  </programme>
+  <programme start="20261205100500 +0800" stop="20261205125000 +0800" channel="东方电影"><title lang="zh">黄金强档剧场</title>
+  </programme>
+  <programme start="20261205125000 +0800" stop="20261205132000 +0800" channel="东方电影"><title lang="zh">东方电影报道</title>
+  </programme>
+  <programme start="20261205132000 +0800" stop="20261205150000 +0800" channel="东方电影"><title lang="zh">正午影院</title>
+  </programme>
+  <programme start="20261205150000 +0800" stop="20261205153000 +0800" channel="东方电影"><title lang="zh">卡通王</title>
+  </programme>
+  <programme start="20261205153000 +0800" stop="20261205172000 +0800" channel="东方电影"><title lang="zh">热播剧场</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
+  </programme>
+  <programme start="20261205172000 +0800" stop="20261205190000 +0800" channel="东方电影"><title lang="zh">香港电影周</title>
+  </programme>
+  <programme start="20261205190000 +0800" stop="20261205214500 +0800" channel="东方电影"><title lang="zh">黄金强档剧场</title>
+  </programme>
+  <programme start="20261205214500 +0800" stop="20261205215000 +0800" channel="东方电影"><title lang="zh">电影指南</title>
+  </programme>
+  <programme start="20261205215000 +0800" stop="20261205233000 +0800" channel="东方电影"><title lang="zh">环球影院</title>
+  </programme>
+  <programme start="20261205233000 +0800" stop="20261205235900 +0800" channel="东方电影"><title lang="zh">东方电影报道</title>
   </programme>
   <programme start="20261205000000 +0800" stop="20261205003000 +0800" channel="东方财经"><title lang="zh">向新出发(4)</title>
   </programme>
@@ -19596,6 +19788,18 @@
   <programme start="20261205215600 +0800" stop="20261205233000 +0800" channel="云浮综合"><title lang="zh">电视剧:《伟大的转折》</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
   <programme start="20261205233000 +0800" stop="20261205235900 +0800" channel="云浮综合"><title lang="zh">云浮新闻联播</title>
+  </programme>
+  <programme start="20261205060000 +0800" stop="20261205090000 +0800" channel="互动赛马台"><title lang="zh">直播賽馬節目稍後播映</title>
+  </programme>
+  <programme start="20261205090000 +0800" stop="20261205120000 +0800" channel="互动赛马台"><title lang="zh">直播賽馬節目稍後播映</title>
+  </programme>
+  <programme start="20261205120000 +0800" stop="20261205150000 +0800" channel="互动赛马台"><title lang="zh">直播賽馬節目稍後播映</title>
+  </programme>
+  <programme start="20261205150000 +0800" stop="20261205180000 +0800" channel="互动赛马台"><title lang="zh">直播賽馬節目稍後播映</title>
+  </programme>
+  <programme start="20261205180000 +0800" stop="20261205210000 +0800" channel="互动赛马台"><title lang="zh">直播賽馬節目稍後播映</title>
+  </programme>
+  <programme start="20261205210000 +0800" stop="20261206030000 +0800" channel="互动赛马台"><title lang="zh">直播賽馬節目稍後播映</title>
   </programme>
   <programme start="20261205000001 +0800" stop="20261205004400 +0800" channel="五星体育"><title lang="zh">2026-27赛季NFL常规赛:堪萨斯城酋长-洛杉矶公羊</title>
   </programme>
@@ -24301,6 +24505,188 @@
   <programme start="20261205203500 +0800" stop="20261205222600 +0800" channel="南平新闻综合"><title lang="zh">剧场: 秋霜 11-12</title><desc>电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
   </programme>
   <programme start="20261205222600 +0800" stop="20261206000000 +0800" channel="南平新闻综合"><title lang="zh">武夷方圆</title>
+  </programme>
+  <programme start="20261205000000 +0800" stop="20261205000400 +0800" channel="南方少儿"><title lang="zh">精彩节目</title>
+  </programme>
+  <programme start="20261205000400 +0800" stop="20261205001400 +0800" channel="南方少儿"><title lang="zh">舒克贝塔3(20)</title>
+  </programme>
+  <programme start="20261205001400 +0800" stop="20261205002400 +0800" channel="南方少儿"><title lang="zh">舒克贝塔3(21)</title>
+  </programme>
+  <programme start="20261205002400 +0800" stop="20261205003300 +0800" channel="南方少儿"><title lang="zh">舒克贝塔3(22)</title>
+  </programme>
+  <programme start="20261205003300 +0800" stop="20261205004300 +0800" channel="南方少儿"><title lang="zh">舒克贝塔3(23)</title>
+  </programme>
+  <programme start="20261205004300 +0800" stop="20261205005300 +0800" channel="南方少儿"><title lang="zh">舒克贝塔3(24)</title>
+  </programme>
+  <programme start="20261205005300 +0800" stop="20261205010200 +0800" channel="南方少儿"><title lang="zh">舒克贝塔3(25)</title>
+  </programme>
+  <programme start="20261205010200 +0800" stop="20261205011200 +0800" channel="南方少儿"><title lang="zh">舒克贝塔3(26)</title>
+  </programme>
+  <programme start="20261205011200 +0800" stop="20261205012300 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(1)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205012300 +0800" stop="20261205013500 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(2)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205013500 +0800" stop="20261205014600 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(3)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205014600 +0800" stop="20261205015700 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(4)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205015700 +0800" stop="20261205020900 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(5)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205020900 +0800" stop="20261205022100 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(6)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205022100 +0800" stop="20261205023200 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(7)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205023200 +0800" stop="20261205024400 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(8)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205024400 +0800" stop="20261205025500 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(9)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205025500 +0800" stop="20261205030600 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(10)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205030600 +0800" stop="20261205031800 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(11)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205031800 +0800" stop="20261205032900 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(12)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205032900 +0800" stop="20261205034000 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(13)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205034000 +0800" stop="20261205035100 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(14)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205035100 +0800" stop="20261205040200 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(15)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205040200 +0800" stop="20261205041400 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(16)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205041400 +0800" stop="20261205042500 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(17)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205042500 +0800" stop="20261205043600 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(18)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205043600 +0800" stop="20261205044700 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(19)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205044700 +0800" stop="20261205045800 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(20)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205045800 +0800" stop="20261205051000 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(21)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205051000 +0800" stop="20261205052100 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(22)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205052100 +0800" stop="20261205053200 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(23)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205053200 +0800" stop="20261205054300 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(24)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205054300 +0800" stop="20261205055500 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(25)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205055500 +0800" stop="20261205060100 +0800" channel="南方少儿"><title lang="zh">猪猪侠之超星五灵侠(26)</title><desc>广东咏声动漫制作的动画系列，讲述猪猪侠与同伴接收到来自九霄星的求救信号后前往救援的冒险历程。团队成员在失去超能力的情况下仍冒险前往，对抗岩浆灾害、独孤博士及其无敌军团等威胁，运用功夫保卫家园。</desc>
+  </programme>
+  <programme start="20261205060100 +0800" stop="20261205061000 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(1)</title>
+  </programme>
+  <programme start="20261205061000 +0800" stop="20261205061900 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(2)</title>
+  </programme>
+  <programme start="20261205061900 +0800" stop="20261205062800 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(3)</title>
+  </programme>
+  <programme start="20261205062800 +0800" stop="20261205063800 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(4)</title>
+  </programme>
+  <programme start="20261205063800 +0800" stop="20261205064700 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(5)</title>
+  </programme>
+  <programme start="20261205064700 +0800" stop="20261205065700 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(6)</title>
+  </programme>
+  <programme start="20261205065700 +0800" stop="20261205070600 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(7)</title>
+  </programme>
+  <programme start="20261205070600 +0800" stop="20261205071500 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(8)</title>
+  </programme>
+  <programme start="20261205071500 +0800" stop="20261205072500 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(9)</title>
+  </programme>
+  <programme start="20261205072500 +0800" stop="20261205073400 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(10)</title>
+  </programme>
+  <programme start="20261205073400 +0800" stop="20261205074300 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(11)</title>
+  </programme>
+  <programme start="20261205074300 +0800" stop="20261205075300 +0800" channel="南方少儿"><title lang="zh">旗旗号巡洋舰2(12)</title>
+  </programme>
+  <programme start="20261205075300 +0800" stop="20261205080300 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(1)</title>
+  </programme>
+  <programme start="20261205080300 +0800" stop="20261205081300 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(2)</title>
+  </programme>
+  <programme start="20261205081300 +0800" stop="20261205082400 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(3)</title>
+  </programme>
+  <programme start="20261205082400 +0800" stop="20261205083400 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(4)</title>
+  </programme>
+  <programme start="20261205083400 +0800" stop="20261205084400 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(5)</title>
+  </programme>
+  <programme start="20261205084400 +0800" stop="20261205085500 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(6)</title>
+  </programme>
+  <programme start="20261205085500 +0800" stop="20261205090500 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(7)</title>
+  </programme>
+  <programme start="20261205090500 +0800" stop="20261205091600 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(8)</title>
+  </programme>
+  <programme start="20261205091600 +0800" stop="20261205092700 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(9)</title>
+  </programme>
+  <programme start="20261205092700 +0800" stop="20261205093900 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(10)</title>
+  </programme>
+  <programme start="20261205093900 +0800" stop="20261205094900 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(11)</title>
+  </programme>
+  <programme start="20261205094900 +0800" stop="20261205095900 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(12)</title>
+  </programme>
+  <programme start="20261205095900 +0800" stop="20261205100900 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(13)</title>
+  </programme>
+  <programme start="20261205100900 +0800" stop="20261205101900 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(14)</title>
+  </programme>
+  <programme start="20261205101900 +0800" stop="20261205103300 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(15)</title>
+  </programme>
+  <programme start="20261205103300 +0800" stop="20261205104400 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(16)</title>
+  </programme>
+  <programme start="20261205104400 +0800" stop="20261205105400 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(17)</title>
+  </programme>
+  <programme start="20261205105400 +0800" stop="20261205110600 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(18)</title>
+  </programme>
+  <programme start="20261205110600 +0800" stop="20261205111600 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(19)</title>
+  </programme>
+  <programme start="20261205111600 +0800" stop="20261205112800 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(20)</title>
+  </programme>
+  <programme start="20261205112800 +0800" stop="20261205113900 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(21)</title>
+  </programme>
+  <programme start="20261205113900 +0800" stop="20261205115100 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(22)</title>
+  </programme>
+  <programme start="20261205115100 +0800" stop="20261205235900 +0800" channel="南方少儿"><title lang="zh">熊出没之春日对对碰(23)</title>
+  </programme>
+  <programme start="20261205000000 +0800" stop="20261205003900 +0800" channel="南方影视"><title lang="zh">精彩节目</title>
+  </programme>
+  <programme start="20261205003900 +0800" stop="20261205011300 +0800" channel="南方影视"><title lang="zh">杀出黎明(9)</title>
+  </programme>
+  <programme start="20261205011300 +0800" stop="20261205014700 +0800" channel="南方影视"><title lang="zh">杀出黎明(10)</title>
+  </programme>
+  <programme start="20261205014700 +0800" stop="20261205021800 +0800" channel="南方影视"><title lang="zh">杀出黎明(11)</title>
+  </programme>
+  <programme start="20261205021800 +0800" stop="20261205024900 +0800" channel="南方影视"><title lang="zh">杀出黎明(12)</title>
+  </programme>
+  <programme start="20261205024900 +0800" stop="20261205032700 +0800" channel="南方影视"><title lang="zh">杀出黎明(13)</title>
+  </programme>
+  <programme start="20261205032700 +0800" stop="20261205035800 +0800" channel="南方影视"><title lang="zh">绿野心踪(45)</title>
+  </programme>
+  <programme start="20261205035800 +0800" stop="20261205043000 +0800" channel="南方影视"><title lang="zh">绿野心踪(46)</title>
+  </programme>
+  <programme start="20261205043000 +0800" stop="20261205050000 +0800" channel="南方影视"><title lang="zh">双枪(1)</title>
+  </programme>
+  <programme start="20261205050000 +0800" stop="20261205053000 +0800" channel="南方影视"><title lang="zh">双枪(2)</title>
+  </programme>
+  <programme start="20261205053000 +0800" stop="20261205060100 +0800" channel="南方影视"><title lang="zh">双枪(3)</title>
+  </programme>
+  <programme start="20261205060100 +0800" stop="20261205063100 +0800" channel="南方影视"><title lang="zh">双枪(4)</title>
+  </programme>
+  <programme start="20261205063100 +0800" stop="20261205072600 +0800" channel="南方影视"><title lang="zh">双枪(5)</title>
+  </programme>
+  <programme start="20261205072600 +0800" stop="20261205075600 +0800" channel="南方影视"><title lang="zh">双枪(6)</title>
+  </programme>
+  <programme start="20261205075600 +0800" stop="20261205083300 +0800" channel="南方影视"><title lang="zh">双枪(7)</title>
+  </programme>
+  <programme start="20261205083300 +0800" stop="20261205090700 +0800" channel="南方影视"><title lang="zh">双枪(8)</title>
+  </programme>
+  <programme start="20261205090700 +0800" stop="20261205094800 +0800" channel="南方影视"><title lang="zh">桃花依旧笑春风(69)</title>
+  </programme>
+  <programme start="20261205094800 +0800" stop="20261205102900 +0800" channel="南方影视"><title lang="zh">桃花依旧笑春风(70)</title>
+  </programme>
+  <programme start="20261205102900 +0800" stop="20261205110500 +0800" channel="南方影视"><title lang="zh">桃花依旧笑春风(71)</title>
+  </programme>
+  <programme start="20261205110500 +0800" stop="20261205112100 +0800" channel="南方影视"><title lang="zh">广东电影报道</title>
+  </programme>
+  <programme start="20261205112100 +0800" stop="20261205115100 +0800" channel="南方影视"><title lang="zh">追时代1(4):钱火火求职记</title>
+  </programme>
+  <programme start="20261205115100 +0800" stop="20261205235900 +0800" channel="南方影视"><title lang="zh">战火青春(26)</title>
   </programme>
   <programme start="20261205000000 +0800" stop="20261205003700 +0800" channel="南方购物高清"><title lang="zh">王锡良创作福禄双全大师尊KAC</title>
   </programme>
@@ -42669,6 +43055,90 @@
   </programme>
   <programme start="20261205232200 +0800" stop="20261206001200 +0800" channel="河南卫视"><title lang="zh">剧场</title><desc>电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
   </programme>
+  <programme start="20261205000000 +0800" stop="20261205001000 +0800" channel="河南新闻"><title lang="zh">精彩节目</title>
+  </programme>
+  <programme start="20261205001000 +0800" stop="20261205005500 +0800" channel="河南新闻"><title lang="zh">梦里老家大美中国</title>
+  </programme>
+  <programme start="20261205005500 +0800" stop="20261205014000 +0800" channel="河南新闻"><title lang="zh">梦里老家大美中国</title>
+  </programme>
+  <programme start="20261205014000 +0800" stop="20261205022500 +0800" channel="河南新闻"><title lang="zh">梦里老家大美中国</title>
+  </programme>
+  <programme start="20261205022500 +0800" stop="20261205031000 +0800" channel="河南新闻"><title lang="zh">梦里老家大美中国</title>
+  </programme>
+  <programme start="20261205031000 +0800" stop="20261205035500 +0800" channel="河南新闻"><title lang="zh">梦里老家大美中国</title>
+  </programme>
+  <programme start="20261205035500 +0800" stop="20261205040000 +0800" channel="河南新闻"><title lang="zh">梦里老家大美中国</title>
+  </programme>
+  <programme start="20261205040000 +0800" stop="20261205044500 +0800" channel="河南新闻"><title lang="zh">梦里老家大美中国</title>
+  </programme>
+  <programme start="20261205044500 +0800" stop="20261205053000 +0800" channel="河南新闻"><title lang="zh">梦里老家大美中国</title>
+  </programme>
+  <programme start="20261205053000 +0800" stop="20261205061500 +0800" channel="河南新闻"><title lang="zh">梦里老家大美中国</title>
+  </programme>
+  <programme start="20261205061500 +0800" stop="20261205070000 +0800" channel="河南新闻"><title lang="zh">梦里老家大美中国</title>
+  </programme>
+  <programme start="20261205070000 +0800" stop="20261205073000 +0800" channel="河南新闻"><title lang="zh">重播高清河南新闻联播</title>
+  </programme>
+  <programme start="20261205073000 +0800" stop="20261205080000 +0800" channel="河南新闻"><title lang="zh">大象会客厅瑞贝卡郑文青</title>
+  </programme>
+  <programme start="20261205080000 +0800" stop="20261205083000 +0800" channel="河南新闻"><title lang="zh">健康面对面</title>
+  </programme>
+  <programme start="20261205083000 +0800" stop="20261205085800 +0800" channel="河南新闻"><title lang="zh">大象会客厅瑞贝卡郑文青</title>
+  </programme>
+  <programme start="20261205085800 +0800" stop="20261205091900 +0800" channel="河南新闻"><title lang="zh">河南体育报道新</title>
+  </programme>
+  <programme start="20261205091900 +0800" stop="20261205093900 +0800" channel="河南新闻"><title lang="zh">健康面对面</title>
+  </programme>
+  <programme start="20261205093900 +0800" stop="20261205102400 +0800" channel="河南新闻"><title lang="zh">大象银龄剧场乖宠</title>
+  </programme>
+  <programme start="20261205102400 +0800" stop="20261205111000 +0800" channel="河南新闻"><title lang="zh">大象银龄剧场乖宠</title>
+  </programme>
+  <programme start="20261205111000 +0800" stop="20261205114000 +0800" channel="河南新闻"><title lang="zh">健康面对面</title>
+  </programme>
+  <programme start="20261205114000 +0800" stop="20261205121000 +0800" channel="河南新闻"><title lang="zh">河南体育报道新</title>
+  </programme>
+  <programme start="20261205121000 +0800" stop="20261205124500 +0800" channel="河南新闻"><title lang="zh">河南午间报道</title><desc>《新闻60分》（原为《中原晨报》）是河南卫视推出的一档早间新闻节目。</desc>
+  </programme>
+  <programme start="20261205124500 +0800" stop="20261205133000 +0800" channel="河南新闻"><title lang="zh">大象倾心剧场真假未婚妻</title>
+  </programme>
+  <programme start="20261205133000 +0800" stop="20261205142000 +0800" channel="河南新闻"><title lang="zh">大象倾心剧场真假未婚妻</title>
+  </programme>
+  <programme start="20261205142000 +0800" stop="20261205144000 +0800" channel="河南新闻"><title lang="zh">健康面对面</title>
+  </programme>
+  <programme start="20261205144000 +0800" stop="20261205150600 +0800" channel="河南新闻"><title lang="zh">大象会客厅瑞贝卡郑文青</title>
+  </programme>
+  <programme start="20261205150600 +0800" stop="20261205153500 +0800" channel="河南新闻"><title lang="zh">健康面对面</title>
+  </programme>
+  <programme start="20261205153500 +0800" stop="20261205162000 +0800" channel="河南新闻"><title lang="zh">大象谜境剧场女配她罢演了</title>
+  </programme>
+  <programme start="20261205162000 +0800" stop="20261205171000 +0800" channel="河南新闻"><title lang="zh">大象谜境剧场女配她罢演了</title>
+  </programme>
+  <programme start="20261205171000 +0800" stop="20261205175500 +0800" channel="河南新闻"><title lang="zh">大象热血剧场声生不息之天后归来</title>
+  </programme>
+  <programme start="20261205175500 +0800" stop="20261205184000 +0800" channel="河南新闻"><title lang="zh">大象热血剧场声生不息之天后归来</title>
+  </programme>
+  <programme start="20261205184000 +0800" stop="20261205190700 +0800" channel="河南新闻"><title lang="zh">文博河南</title>
+  </programme>
+  <programme start="20261205190700 +0800" stop="20261205193000 +0800" channel="河南新闻"><title lang="zh">河南午间报道重播版</title>
+  </programme>
+  <programme start="20261205193000 +0800" stop="20261205201500 +0800" channel="河南新闻"><title lang="zh">大象烽华剧场十万次心颤</title>
+  </programme>
+  <programme start="20261205201500 +0800" stop="20261205210000 +0800" channel="河南新闻"><title lang="zh">大象烽华剧场十万次心颤</title>
+  </programme>
+  <programme start="20261205210000 +0800" stop="20261205211000 +0800" channel="河南新闻"><title lang="zh">出彩三农</title>
+  </programme>
+  <programme start="20261205211000 +0800" stop="20261205213400 +0800" channel="河南新闻"><title lang="zh">健康面对面</title>
+  </programme>
+  <programme start="20261205213400 +0800" stop="20261205220000 +0800" channel="河南新闻"><title lang="zh">大象会客厅瑞贝卡郑文青</title>
+  </programme>
+  <programme start="20261205220000 +0800" stop="20261205221000 +0800" channel="河南新闻"><title lang="zh">河南晚间报道</title><desc>河南卫视晚间新闻资讯栏目，2023年7月18日开播，周一到周四22:00、周五到周日22:30播出，聚焦时事要事、关注民生民情。</desc>
+  </programme>
+  <programme start="20261205221000 +0800" stop="20261205224000 +0800" channel="河南新闻"><title lang="zh">高清河南新闻联播</title>
+  </programme>
+  <programme start="20261205224000 +0800" stop="20261205232500 +0800" channel="河南新闻"><title lang="zh">大象云阙剧场满门恋爱脑唯有小师弟正的发邪二</title>
+  </programme>
+  <programme start="20261205232500 +0800" stop="20261205235900 +0800" channel="河南新闻"><title lang="zh">大象云阙剧场满门恋爱脑唯有小师弟正的发邪二</title>
+  </programme>
   <programme start="20261205000000 +0800" stop="20261205001000 +0800" channel="河南民生"><title lang="zh">精彩节目</title>
   </programme>
   <programme start="20261205001000 +0800" stop="20261205005600 +0800" channel="河南民生"><title lang="zh">民生棋牌汇</title>
@@ -46137,19 +46607,47 @@
   </programme>
   <programme start="20261205000001 +0800" stop="20261205020000 +0800" channel="海南社会与法"><title lang="zh">儋洋共潮生 资讯版</title>
   </programme>
-  <programme start="20261205090000 +0800" stop="20261205113500 +0800" channel="海南自贸"><title lang="zh">早间剧场</title><desc lang="zh">此阶段播放精彩电视剧内容。</desc>
+  <programme start="20261205003000 +0800" stop="20261205020000 +0800" channel="海南自贸"><title lang="zh">午夜特别编排</title>
+  </programme>
+  <programme start="20261205020000 +0800" stop="20261205030000 +0800" channel="海南自贸"><title lang="zh">午夜特别编排</title>
+  </programme>
+  <programme start="20261205030000 +0800" stop="20261205040000 +0800" channel="海南自贸"><title lang="zh">午夜特别编排</title>
+  </programme>
+  <programme start="20261205040000 +0800" stop="20261205050000 +0800" channel="海南自贸"><title lang="zh">午夜特别编排</title>
+  </programme>
+  <programme start="20261205050000 +0800" stop="20261205060000 +0800" channel="海南自贸"><title lang="zh">午夜特别编排</title>
+  </programme>
+  <programme start="20261205060000 +0800" stop="20261205070000 +0800" channel="海南自贸"><title lang="zh">午夜特别编排</title>
+  </programme>
+  <programme start="20261205070000 +0800" stop="20261205074000 +0800" channel="海南自贸"><title lang="zh">海南新闻联播（重播）</title><desc>海南广播电视总台制作的时政新闻栏目，每日18:30在海南卫视首播，是唯一一档在上星频道播出的省级时政新闻栏目。节目立足海南、面向全国，全面报道海南政治、经济、社会发展动态，重点聚焦海南自贸港建设进程、封关运作进展、重大政策落地等核心议题。2022年改版后增设“自贸朋友圈”板块，由“朋友圈头条+国内资讯+国际速览”三部分组成，视野拓展至国内各自贸试验区及国际财经动态。节目采用全媒演播室与虚实结合技术，推动语态创新，是展示海南形象、传递自贸港声音的重要窗口。</desc>
+  </programme>
+  <programme start="20261205074000 +0800" stop="20261205080500 +0800" channel="海南自贸"><title lang="zh">乡村振兴进行时（重播）</title>
+  </programme>
+  <programme start="20261205080500 +0800" stop="20261205091500 +0800" channel="海南自贸"><title lang="zh">直播海南（重播）</title>
+  </programme>
+  <programme start="20261205091500 +0800" stop="20261205095000 +0800" channel="海南自贸"><title lang="zh">直通自贸港（重播）</title>
+  </programme>
+  <programme start="20261205095000 +0800" stop="20261205103000 +0800" channel="海南自贸"><title lang="zh">海南新闻联播（重播）</title><desc>海南广播电视总台制作的时政新闻栏目，每日18:30在海南卫视首播，是唯一一档在上星频道播出的省级时政新闻栏目。节目立足海南、面向全国，全面报道海南政治、经济、社会发展动态，重点聚焦海南自贸港建设进程、封关运作进展、重大政策落地等核心议题。2022年改版后增设“自贸朋友圈”板块，由“朋友圈头条+国内资讯+国际速览”三部分组成，视野拓展至国内各自贸试验区及国际财经动态。节目采用全媒演播室与虚实结合技术，推动语态创新，是展示海南形象、传递自贸港声音的重要窗口。</desc>
+  </programme>
+  <programme start="20261205103000 +0800" stop="20261205110000 +0800" channel="海南自贸"><title lang="zh">乡村振兴进行时（重播）</title>
+  </programme>
+  <programme start="20261205110000 +0800" stop="20261205113500 +0800" channel="海南自贸"><title lang="zh">直播海南（重播）</title>
   </programme>
   <programme start="20261205113500 +0800" stop="20261205120000 +0800" channel="海南自贸"><title lang="zh">故事会(重播)</title><desc lang="zh">故事会是一档故事讲述类栏目，通过主持人娓娓道来或情景再现方式讲述民间传说、历史典故、人物轶事等精彩故事，传递文化与人生感悟，老少咸宜。</desc>
   </programme>
   <programme start="20261205120000 +0800" stop="20261205123000 +0800" channel="海南自贸"><title lang="zh">国际旅游岛农情(重)</title><desc lang="zh">以邀请国内外知名学者讲演为主,试图通过讲坛架起社科理论界与广大群众、海南与岛外知识精英沟通对话的平台,促进理论创新、推动改革探索.</desc>
   </programme>
-  <programme start="20261205123000 +0800" stop="20261205164000 +0800" channel="海南自贸"><title lang="zh">小宝当家</title><desc lang="zh">小宝当家是一档家庭生活服务栏目，围绕家居收纳、烹饪美食、亲子育儿、生活窍门等实用内容展开，帮助观众轻松打理家庭日常事务，贴近生活。</desc>
+  <programme start="20261205123000 +0800" stop="20261205125000 +0800" channel="海南自贸"><title lang="zh">小宝当家</title><desc lang="zh">小宝当家是一档家庭生活服务栏目，围绕家居收纳、烹饪美食、亲子育儿、生活窍门等实用内容展开，帮助观众轻松打理家庭日常事务，贴近生活。</desc>
+  </programme>
+  <programme start="20261205125000 +0800" stop="20261205131500 +0800" channel="海南自贸"><title lang="zh">乡村振兴进行时（重播）</title>
+  </programme>
+  <programme start="20261205131500 +0800" stop="20261205164000 +0800" channel="海南自贸"><title lang="zh">午间剧场：梅花儿香</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
   </programme>
   <programme start="20261205164000 +0800" stop="20261205173000 +0800" channel="海南自贸"><title lang="zh">海南一家亲(重)</title><desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
   </programme>
   <programme start="20261205173000 +0800" stop="20261205180000 +0800" channel="海南自贸"><title lang="zh">小宝当家</title><desc lang="zh">小宝当家是一档家庭生活服务栏目，围绕家居收纳、烹饪美食、亲子育儿、生活窍门等实用内容展开，帮助观众轻松打理家庭日常事务，贴近生活。</desc>
   </programme>
-  <programme start="20261205180000 +0800" stop="20261205191000 +0800" channel="海南自贸"><title lang="zh">直播海南</title><desc lang="zh">每日于央视《新闻联播》前抢“鲜”播报海南本土新近发生的真实事件，围绕百姓密切关注的看点、热点、焦点，第一时间播出，以压倒性优势稳居时段省网收视榜首,无可匹敌！</desc>
+  <programme start="20261205180000 +0800" stop="20261205190000 +0800" channel="海南自贸"><title lang="zh">直播海南</title>
   </programme>
   <programme start="20261205191000 +0800" stop="20261205193000 +0800" channel="海南自贸"><title lang="zh">绿色农业进行时</title><desc lang="zh">关注农业发展，解答农民疑惑，叙述致富故事，趣谈乡村文化。《绿色农业进行时》是海南广播电视总台综合频道的一档对农日播节目，每天超黄金时段19:10至19:25播出，节目以“立足三农”为宗旨，为观众解读最新的农业政策，提供及时的流通信息，助广大观众了解成功的致富经验，并选择重大题材重点经营，突出时效性、实用性，贴近农民生产、生活、介绍农村奇人新事、优质种苗、农村技术等等。 节目开播三年以来受到了广大农民的喜爱以及涉农部门的肯定，收视率稳居海南地区同时段最高位。</desc>
   </programme>
@@ -46161,7 +46659,9 @@
   </programme>
   <programme start="20261205225500 +0800" stop="20261205234500 +0800" channel="海南自贸"><title lang="zh">魅力高尔夫</title><desc lang="zh">魅力高尔夫是一档高尔夫运动专题栏目，介绍高尔夫赛事资讯、挥杆技巧、球场文化等内容，展现高尔夫运动优雅魅力，服务广大高尔夫爱好者。</desc>
   </programme>
-  <programme start="20261205234500 +0800" stop="20261206002000 +0800" channel="海南自贸"><title lang="zh">海南新闻联播</title><desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
+  <programme start="20261205234500 +0800" stop="20261205235500 +0800" channel="海南自贸"><title lang="zh">海南新闻联播</title><desc lang="zh">一档以时政为主的综合性电视新闻节目，引导观众了解最新最快的国内外重大新闻事件，及时展示海南最新城市形象。节目紧扣时代脉搏，关注社会变革，快速提供最新新闻资讯。</desc>
+  </programme>
+  <programme start="20261205235500 +0800" stop="20261205235900 +0800" channel="海南自贸"><title lang="zh">海南新闻联播</title><desc>海南广播电视总台制作的时政新闻栏目，每日18:30在海南卫视首播，是唯一一档在上星频道播出的省级时政新闻栏目。节目立足海南、面向全国，全面报道海南政治、经济、社会发展动态，重点聚焦海南自贸港建设进程、封关运作进展、重大政策落地等核心议题。2022年改版后增设“自贸朋友圈”板块，由“朋友圈头条+国内资讯+国际速览”三部分组成，视野拓展至国内各自贸试验区及国际财经动态。节目采用全媒演播室与虚实结合技术，推动语态创新，是展示海南形象、传递自贸港声音的重要窗口。</desc>
   </programme>
   <programme start="20261205012000 +0800" stop="20261205070500 +0800" channel="海口1台"><title lang="zh">热带播报</title><desc lang="zh">热带播报是海口1台推出的新闻资讯播报栏目，聚焦海口及海南本地重要新闻事件，以简洁明快的播报方式为观众提供及时准确的资讯服务，是市民了解本地动态的重要窗口。</desc>
   </programme>
@@ -49038,6 +49538,18 @@
   <programme start="20261205225500 +0800" stop="20261205234000 +0800" channel="潮州综合"><title lang="zh">连续剧</title>
   </programme>
   <programme start="20261205234000 +0800" stop="20261205235900 +0800" channel="潮州综合"><title lang="zh">连续剧</title>
+  </programme>
+  <programme start="20261205000000 +0800" stop="20261205060000 +0800" channel="澜湄国际"><title lang="zh">精彩节目</title>
+  </programme>
+  <programme start="20261205060000 +0800" stop="20261205080000 +0800" channel="澜湄国际"><title lang="zh">雲南瀾湄國際衛視全日24小時為你送上精彩節目</title>
+  </programme>
+  <programme start="20261205080000 +0800" stop="20261205120000 +0800" channel="澜湄国际"><title lang="zh">雲南瀾湄國際衛視全日24小時為你送上精彩節目</title>
+  </programme>
+  <programme start="20261205120000 +0800" stop="20261205160000 +0800" channel="澜湄国际"><title lang="zh">雲南瀾湄國際衛視全日24小時為你送上精彩節目</title>
+  </programme>
+  <programme start="20261205160000 +0800" stop="20261205200000 +0800" channel="澜湄国际"><title lang="zh">雲南瀾湄國際衛視全日24小時為你送上精彩節目</title>
+  </programme>
+  <programme start="20261205200000 +0800" stop="20261206000000 +0800" channel="澜湄国际"><title lang="zh">雲南瀾湄國際衛視全日24小時為你送上精彩節目</title>
   </programme>
   <programme start="20261205000001 +0800" stop="20261205000100 +0800" channel="澳视澳门"><title lang="zh">體育新聞</title>
   </programme>
@@ -62977,43 +63489,43 @@
   </programme>
   <programme start="20261205060800 +0800" stop="20261205070500 +0800" channel="青岛QTV-2"><title lang="zh">生活快线下</title>
   </programme>
-  <programme start="20261205070500 +0800" stop="20261205072600 +0800" channel="青岛QTV-2"><title lang="zh">生活在线上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205070500 +0800" stop="20261205072600 +0800" channel="青岛QTV-2"><title lang="zh">生活在线上</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205072600 +0800" stop="20261205074200 +0800" channel="青岛QTV-2"><title lang="zh">生活在线中</title><desc>《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
+  <programme start="20261205072600 +0800" stop="20261205074200 +0800" channel="青岛QTV-2"><title lang="zh">生活在线中</title><desc lang="zh">《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
   </programme>
-  <programme start="20261205074200 +0800" stop="20261205082800 +0800" channel="青岛QTV-2"><title lang="zh">生活在线下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205074200 +0800" stop="20261205082800 +0800" channel="青岛QTV-2"><title lang="zh">生活在线下</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205082800 +0800" stop="20261205083200 +0800" channel="青岛QTV-2"><title lang="zh">早间气象</title><desc>东南卫视气象服务资讯节目，及时发布天气实况、气象预警与出行建议，为观众提供实用、准确的气象信息服务。</desc>
+  <programme start="20261205082800 +0800" stop="20261205083200 +0800" channel="青岛QTV-2"><title lang="zh">早间气象</title><desc lang="zh">东南卫视气象服务资讯节目，及时发布天气实况、气象预警与出行建议，为观众提供实用、准确的气象信息服务。</desc>
   </programme>
   <programme start="20261205083200 +0800" stop="20261205084700 +0800" channel="青岛QTV-2"><title lang="zh">一起旅行吧</title>
   </programme>
-  <programme start="20261205084700 +0800" stop="20261205090200 +0800" channel="青岛QTV-2"><title lang="zh">《最强医声》特别节目</title><desc>中央电视台综合频道早间生活服务类节目，以“科学实验+权威专家解读”为核心形式，聚焦健康、安全、消费领域的热点问题。特别节目以“生活传言大求真”等主题展开，通过实证调查与专家辟谣，为观众提供可信赖的生活指导。</desc>
+  <programme start="20261205084700 +0800" stop="20261205090200 +0800" channel="青岛QTV-2"><title lang="zh">《最强医声》特别节目</title><desc lang="zh">中央电视台综合频道早间生活服务类节目，以“科学实验+权威专家解读”为核心形式，聚焦健康、安全、消费领域的热点问题。特别节目以“生活传言大求真”等主题展开，通过实证调查与专家辟谣，为观众提供可信赖的生活指导。</desc>
   </programme>
   <programme start="20261205090200 +0800" stop="20261205105100 +0800" channel="青岛QTV-2"><title lang="zh">第一健康</title>
   </programme>
-  <programme start="20261205105100 +0800" stop="20261205111600 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205105100 +0800" stop="20261205111600 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀上</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205111600 +0800" stop="20261205114400 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀中</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205111600 +0800" stop="20261205114400 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀中</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205114400 +0800" stop="20261205121700 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205114400 +0800" stop="20261205121700 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀下</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
   <programme start="20261205121700 +0800" stop="20261205124600 +0800" channel="青岛QTV-2"><title lang="zh">生活快线上</title>
   </programme>
   <programme start="20261205124600 +0800" stop="20261205130800 +0800" channel="青岛QTV-2"><title lang="zh">生活快线下</title>
   </programme>
-  <programme start="20261205130800 +0800" stop="20261205132100 +0800" channel="青岛QTV-2"><title lang="zh">生活在线上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205130800 +0800" stop="20261205132100 +0800" channel="青岛QTV-2"><title lang="zh">生活在线上</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205132100 +0800" stop="20261205133900 +0800" channel="青岛QTV-2"><title lang="zh">生活在线中</title><desc>《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
+  <programme start="20261205132100 +0800" stop="20261205133900 +0800" channel="青岛QTV-2"><title lang="zh">生活在线中</title><desc lang="zh">《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
   </programme>
-  <programme start="20261205133900 +0800" stop="20261205135800 +0800" channel="青岛QTV-2"><title lang="zh">生活在线下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205133900 +0800" stop="20261205135800 +0800" channel="青岛QTV-2"><title lang="zh">生活在线下</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205135800 +0800" stop="20261205140100 +0800" channel="青岛QTV-2"><title lang="zh">午间气象</title><desc>东南卫视气象服务资讯节目，及时发布天气实况、气象预警与出行建议，为观众提供实用、准确的气象信息服务。</desc>
+  <programme start="20261205135800 +0800" stop="20261205140100 +0800" channel="青岛QTV-2"><title lang="zh">午间气象</title><desc lang="zh">东南卫视气象服务资讯节目，及时发布天气实况、气象预警与出行建议，为观众提供实用、准确的气象信息服务。</desc>
   </programme>
-  <programme start="20261205140100 +0800" stop="20261205141600 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205140100 +0800" stop="20261205141600 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀上</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205141600 +0800" stop="20261205144400 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀中</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205141600 +0800" stop="20261205144400 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀中</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205144400 +0800" stop="20261205145400 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205144400 +0800" stop="20261205145400 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀下</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
   <programme start="20261205145400 +0800" stop="20261205153400 +0800" channel="青岛QTV-2"><title lang="zh">生活快线上</title>
   </programme>
@@ -63025,37 +63537,37 @@
   </programme>
   <programme start="20261205183500 +0800" stop="20261205185800 +0800" channel="青岛QTV-2"><title lang="zh">生活快线下</title>
   </programme>
-  <programme start="20261205185800 +0800" stop="20261205190000 +0800" channel="青岛QTV-2"><title lang="zh">（二）天气预报上</title><desc>《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
+  <programme start="20261205185800 +0800" stop="20261205190000 +0800" channel="青岛QTV-2"><title lang="zh">（二）天气预报上</title><desc lang="zh">《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
   </programme>
-  <programme start="20261205190000 +0800" stop="20261205190400 +0800" channel="青岛QTV-2"><title lang="zh">（二）天气预报下</title><desc>《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
+  <programme start="20261205190000 +0800" stop="20261205190400 +0800" channel="青岛QTV-2"><title lang="zh">（二）天气预报下</title><desc lang="zh">《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
   </programme>
-  <programme start="20261205190400 +0800" stop="20261205192100 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205190400 +0800" stop="20261205192100 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀上</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205192100 +0800" stop="20261205193900 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀中</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205192100 +0800" stop="20261205193900 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀中</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205193900 +0800" stop="20261205195500 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205193900 +0800" stop="20261205195500 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀下</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205195500 +0800" stop="20261205200700 +0800" channel="青岛QTV-2"><title lang="zh">生活在线上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205195500 +0800" stop="20261205200700 +0800" channel="青岛QTV-2"><title lang="zh">生活在线上</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205200700 +0800" stop="20261205202500 +0800" channel="青岛QTV-2"><title lang="zh">生活在线中</title><desc>《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
+  <programme start="20261205200700 +0800" stop="20261205202500 +0800" channel="青岛QTV-2"><title lang="zh">生活在线中</title><desc lang="zh">《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
   </programme>
-  <programme start="20261205202500 +0800" stop="20261205204200 +0800" channel="青岛QTV-2"><title lang="zh">生活在线下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205202500 +0800" stop="20261205204200 +0800" channel="青岛QTV-2"><title lang="zh">生活在线下</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205212700 +0800" stop="20261205212900 +0800" channel="青岛QTV-2"><title lang="zh">（二）天气预报上</title><desc>《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
+  <programme start="20261205212700 +0800" stop="20261205212900 +0800" channel="青岛QTV-2"><title lang="zh">（二）天气预报上</title><desc lang="zh">《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
   </programme>
-  <programme start="20261205212900 +0800" stop="20261205213000 +0800" channel="青岛QTV-2"><title lang="zh">（二）天气预报下</title><desc>《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
+  <programme start="20261205212900 +0800" stop="20261205213000 +0800" channel="青岛QTV-2"><title lang="zh">（二）天气预报下</title><desc lang="zh">《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
   </programme>
-  <programme start="20261205222100 +0800" stop="20261205223100 +0800" channel="青岛QTV-2"><title lang="zh">生活在线上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205222100 +0800" stop="20261205223100 +0800" channel="青岛QTV-2"><title lang="zh">生活在线上</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205223100 +0800" stop="20261205224600 +0800" channel="青岛QTV-2"><title lang="zh">生活在线中</title><desc>《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
+  <programme start="20261205223100 +0800" stop="20261205224600 +0800" channel="青岛QTV-2"><title lang="zh">生活在线中</title><desc lang="zh">《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
   </programme>
-  <programme start="20261205224600 +0800" stop="20261205230400 +0800" channel="青岛QTV-2"><title lang="zh">生活在线下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205224600 +0800" stop="20261205230400 +0800" channel="青岛QTV-2"><title lang="zh">生活在线下</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205230400 +0800" stop="20261205231900 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205230400 +0800" stop="20261205231900 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀上</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205231900 +0800" stop="20261205233400 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀中</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205231900 +0800" stop="20261205233400 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀中</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
-  <programme start="20261205233400 +0800" stop="20261205234700 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  <programme start="20261205233400 +0800" stop="20261205234700 +0800" channel="青岛QTV-2"><title lang="zh">生活天天秀下</title><desc lang="zh">湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
   </programme>
   <programme start="20261205234700 +0800" stop="20261206053300 +0800" channel="青岛QTV-2"><title lang="zh">生活快线上</title>
   </programme>
@@ -63188,6 +63700,168 @@
   <programme start="20261205220300 +0800" stop="20261205225200 +0800" channel="青岛QTV-5"><title lang="zh">家庭教育之声</title>
   </programme>
   <programme start="20261205233000 +0800" stop="20261206070600 +0800" channel="青岛QTV-5"><title lang="zh">天气预报</title><desc>天气预报，又称气象预报（测），是指使用现代科学技术对未来某一地点地球大气层的状态进行预测。史前人类就已经开始对天气进行预测，来相应地安排其工作与生活（比如农业生产、军事行动等等）</desc>
+  </programme>
+  <programme start="20261205000000 +0800" stop="20261205054300 +0800" channel="青岛TV2"><title lang="zh">生活快线上</title>
+  </programme>
+  <programme start="20261205054300 +0800" stop="20261205060800 +0800" channel="青岛TV2"><title lang="zh">生活快线上</title>
+  </programme>
+  <programme start="20261205060800 +0800" stop="20261205070500 +0800" channel="青岛TV2"><title lang="zh">生活快线下</title>
+  </programme>
+  <programme start="20261205070500 +0800" stop="20261205072600 +0800" channel="青岛TV2"><title lang="zh">生活在线上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205072600 +0800" stop="20261205074200 +0800" channel="青岛TV2"><title lang="zh">生活在线中</title><desc>《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
+  </programme>
+  <programme start="20261205074200 +0800" stop="20261205082800 +0800" channel="青岛TV2"><title lang="zh">生活在线下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205082800 +0800" stop="20261205083200 +0800" channel="青岛TV2"><title lang="zh">早间气象</title><desc>东南卫视气象服务资讯节目，及时发布天气实况、气象预警与出行建议，为观众提供实用、准确的气象信息服务。</desc>
+  </programme>
+  <programme start="20261205083200 +0800" stop="20261205084700 +0800" channel="青岛TV2"><title lang="zh">一起旅行吧</title>
+  </programme>
+  <programme start="20261205084700 +0800" stop="20261205090200 +0800" channel="青岛TV2"><title lang="zh">《最强医声》特别节目</title><desc>中央电视台综合频道早间生活服务类节目，以“科学实验+权威专家解读”为核心形式，聚焦健康、安全、消费领域的热点问题。特别节目以“生活传言大求真”等主题展开，通过实证调查与专家辟谣，为观众提供可信赖的生活指导。</desc>
+  </programme>
+  <programme start="20261205090200 +0800" stop="20261205105100 +0800" channel="青岛TV2"><title lang="zh">第一健康</title>
+  </programme>
+  <programme start="20261205105100 +0800" stop="20261205111600 +0800" channel="青岛TV2"><title lang="zh">生活天天秀上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205111600 +0800" stop="20261205114400 +0800" channel="青岛TV2"><title lang="zh">生活天天秀中</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205114400 +0800" stop="20261205121700 +0800" channel="青岛TV2"><title lang="zh">生活天天秀下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205121700 +0800" stop="20261205124600 +0800" channel="青岛TV2"><title lang="zh">生活快线上</title>
+  </programme>
+  <programme start="20261205124600 +0800" stop="20261205130800 +0800" channel="青岛TV2"><title lang="zh">生活快线下</title>
+  </programme>
+  <programme start="20261205130800 +0800" stop="20261205132100 +0800" channel="青岛TV2"><title lang="zh">生活在线上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205132100 +0800" stop="20261205133900 +0800" channel="青岛TV2"><title lang="zh">生活在线中</title><desc>《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
+  </programme>
+  <programme start="20261205133900 +0800" stop="20261205135800 +0800" channel="青岛TV2"><title lang="zh">生活在线下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205135800 +0800" stop="20261205140100 +0800" channel="青岛TV2"><title lang="zh">午间气象</title><desc>东南卫视气象服务资讯节目，及时发布天气实况、气象预警与出行建议，为观众提供实用、准确的气象信息服务。</desc>
+  </programme>
+  <programme start="20261205140100 +0800" stop="20261205141600 +0800" channel="青岛TV2"><title lang="zh">生活天天秀上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205141600 +0800" stop="20261205144400 +0800" channel="青岛TV2"><title lang="zh">生活天天秀中</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205144400 +0800" stop="20261205145400 +0800" channel="青岛TV2"><title lang="zh">生活天天秀下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205145400 +0800" stop="20261205153400 +0800" channel="青岛TV2"><title lang="zh">生活快线上</title>
+  </programme>
+  <programme start="20261205153400 +0800" stop="20261205155400 +0800" channel="青岛TV2"><title lang="zh">生活快线下</title>
+  </programme>
+  <programme start="20261205155400 +0800" stop="20261205164300 +0800" channel="青岛TV2"><title lang="zh">丁宝桢07</title>
+  </programme>
+  <programme start="20261205164300 +0800" stop="20261205174500 +0800" channel="青岛TV2"><title lang="zh">丁宝桢08</title>
+  </programme>
+  <programme start="20261205174500 +0800" stop="20261205180500 +0800" channel="青岛TV2"><title lang="zh">一起旅行吧</title>
+  </programme>
+  <programme start="20261205180500 +0800" stop="20261205183500 +0800" channel="青岛TV2"><title lang="zh">生活快线上</title>
+  </programme>
+  <programme start="20261205183500 +0800" stop="20261205185800 +0800" channel="青岛TV2"><title lang="zh">生活快线下</title>
+  </programme>
+  <programme start="20261205185800 +0800" stop="20261205190000 +0800" channel="青岛TV2"><title lang="zh">（二）天气预报上</title><desc>《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
+  </programme>
+  <programme start="20261205190000 +0800" stop="20261205190400 +0800" channel="青岛TV2"><title lang="zh">（二）天气预报下</title><desc>《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
+  </programme>
+  <programme start="20261205190400 +0800" stop="20261205192100 +0800" channel="青岛TV2"><title lang="zh">生活天天秀上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205192100 +0800" stop="20261205193900 +0800" channel="青岛TV2"><title lang="zh">生活天天秀中</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205193900 +0800" stop="20261205195500 +0800" channel="青岛TV2"><title lang="zh">生活天天秀下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205195500 +0800" stop="20261205200700 +0800" channel="青岛TV2"><title lang="zh">生活在线上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205200700 +0800" stop="20261205202500 +0800" channel="青岛TV2"><title lang="zh">生活在线中</title><desc>《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
+  </programme>
+  <programme start="20261205202500 +0800" stop="20261205204200 +0800" channel="青岛TV2"><title lang="zh">生活在线下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205204200 +0800" stop="20261205212700 +0800" channel="青岛TV2"><title lang="zh">丁宝桢09</title>
+  </programme>
+  <programme start="20261205212700 +0800" stop="20261205212900 +0800" channel="青岛TV2"><title lang="zh">（二）天气预报上</title><desc>《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
+  </programme>
+  <programme start="20261205212900 +0800" stop="20261205213000 +0800" channel="青岛TV2"><title lang="zh">（二）天气预报下</title><desc>《内蒙古天气预报》是内蒙古自治区的天气预报节目，为观众提供内蒙古各地的天气情况和未来趋势，帮助观众了解天气变化，做好出行和生活安排。</desc>
+  </programme>
+  <programme start="20261205213000 +0800" stop="20261205222100 +0800" channel="青岛TV2"><title lang="zh">丁宝桢10</title>
+  </programme>
+  <programme start="20261205222100 +0800" stop="20261205223100 +0800" channel="青岛TV2"><title lang="zh">生活在线上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205223100 +0800" stop="20261205224600 +0800" channel="青岛TV2"><title lang="zh">生活在线中</title><desc>《生活在线中》是一档以生活为主题的节目，通过报道生活资讯、生活技巧和生活故事，向观众传递生活知识和生活态度。该节目旨在帮助观众提高生活质量，享受美好生活。</desc>
+  </programme>
+  <programme start="20261205224600 +0800" stop="20261205230400 +0800" channel="青岛TV2"><title lang="zh">生活在线下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205230400 +0800" stop="20261205231900 +0800" channel="青岛TV2"><title lang="zh">生活天天秀上</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205231900 +0800" stop="20261205233400 +0800" channel="青岛TV2"><title lang="zh">生活天天秀中</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205233400 +0800" stop="20261205234700 +0800" channel="青岛TV2"><title lang="zh">生活天天秀下</title><desc>湖北武汉的吉庆街，有一个年代悠久的夜市。这条“脏乱差”的小市场虽经过多次治理，却总如荒原野草一般死而复生。美丽的单身女子来双扬（陶红 饰）正是吉庆街上的一家商户，她经营着“久久酒家”，特色菜透味鸭颈引得多少食客盘桓与此，流连忘返。当然有些人不只钟爱鸭颈，还为来双扬的风韵所吸引。生意红火、追求者众，来双扬看似风光得意，却有着自己一份苦衷：母亲早年去世，父亲另娶，为了拉扯弟弟妹妹她成为吉庆街第一个个体户；婚姻失败，独身一人；弟弟吸毒进入戒毒所，哥哥嫂子觊觎着家里的老房子……如此种种，皆让她应接不暇，疲于应对。也许，这便是生活。</desc>
+  </programme>
+  <programme start="20261205234700 +0800" stop="20261205235900 +0800" channel="青岛TV2"><title lang="zh">生活快线上</title>
+  </programme>
+  <programme start="20261205000000 +0800" stop="20261205070500 +0800" channel="青岛TV6"><title lang="zh">天气预报</title><desc>天气预报，又称气象预报（测），是指使用现代科学技术对未来某一地点地球大气层的状态进行预测。史前人类就已经开始对天气进行预测，来相应地安排其工作与生活（比如农业生产、军事行动等等）</desc>
+  </programme>
+  <programme start="20261205070500 +0800" stop="20261205072900 +0800" channel="青岛TV6"><title lang="zh">小白帆大舞台</title>
+  </programme>
+  <programme start="20261205072900 +0800" stop="20261205074100 +0800" channel="青岛TV6"><title lang="zh">汉字解密</title>
+  </programme>
+  <programme start="20261205074100 +0800" stop="20261205081500 +0800" channel="青岛TV6"><title lang="zh">直通高考</title><desc>陕西卫视《丝路小脚印》栏目是由全国优秀少儿节目《我们的绿水青山》节目组原班主创团队倾情推出的一档以生态丝路为主题的公益类轻综艺青少年融媒体验节目。节目旨在深入践行“两山”理论，展示丝路上“守护绿色家园”的故事，创新创优精品节目，打造沉浸式体验的精品节目，带领新时代青少年饱览祖国绿水青山，链接丝路环保之旅，以孩童视角探索生态之美，记录美丽中国成长印记，开启一场心灵与自然的深度对话。</desc>
+  </programme>
+  <programme start="20261205081500 +0800" stop="20261205084600 +0800" channel="青岛TV6"><title lang="zh">名师导学</title>
+  </programme>
+  <programme start="20261205084600 +0800" stop="20261205091600 +0800" channel="青岛TV6"><title lang="zh">名师导学</title>
+  </programme>
+  <programme start="20261205091600 +0800" stop="20261205094600 +0800" channel="青岛TV6"><title lang="zh">名师导学</title>
+  </programme>
+  <programme start="20261205094600 +0800" stop="20261205101800 +0800" channel="青岛TV6"><title lang="zh">名师导学</title>
+  </programme>
+  <programme start="20261205101800 +0800" stop="20261205105100 +0800" channel="青岛TV6"><title lang="zh">名师导学</title>
+  </programme>
+  <programme start="20261205105100 +0800" stop="20261205112100 +0800" channel="青岛TV6"><title lang="zh">名师导学</title>
+  </programme>
+  <programme start="20261205112100 +0800" stop="20261205120000 +0800" channel="青岛TV6"><title lang="zh">名师导学</title>
+  </programme>
+  <programme start="20261205120000 +0800" stop="20261205124500 +0800" channel="青岛TV6"><title lang="zh">暗夜与黎明34</title>
+  </programme>
+  <programme start="20261205124500 +0800" stop="20261205133000 +0800" channel="青岛TV6"><title lang="zh">暗夜与黎明35</title><desc>2024年央视八套播出的反特剧，由黄楠、李才执导，陈哲远、聂远、邢菲、姚安娜领衔主演，王志文特别主演。1943年，中共地下党员路正阳与旧警察林少白因一场爆炸案初次交锋。六年后上海解放，路正阳成为上海市公安局反特骨干，经严格甄别大胆启用有“上海百事通”之称的林少白。两人结为搭档，连续破获保密局上海特别站老牌特务郑兰亭策划的“金库大劫案”“伪造假币案”“潜伏电台案”等大案，从摩擦不断到生死与共，彻底挫败敌特阴谋，守护城市安宁。</desc>
+  </programme>
+  <programme start="20261205133000 +0800" stop="20261205141600 +0800" channel="青岛TV6"><title lang="zh">暗夜与黎明36</title>
+  </programme>
+  <programme start="20261205141600 +0800" stop="20261205150100 +0800" channel="青岛TV6"><title lang="zh">暗夜与黎明37</title><desc>2024年央视八套播出的反特剧，由黄楠、李才执导，陈哲远、聂远、邢菲、姚安娜领衔主演，王志文特别主演。1943年，中共地下党员路正阳与旧警察林少白因一场爆炸案初次交锋。六年后上海解放，路正阳成为上海市公安局反特骨干，经严格甄别大胆启用有“上海百事通”之称的林少白。两人结为搭档，连续破获保密局上海特别站老牌特务郑兰亭策划的“金库大劫案”“伪造假币案”“潜伏电台案”等大案，从摩擦不断到生死与共，彻底挫败敌特阴谋，守护城市安宁。</desc>
+  </programme>
+  <programme start="20261205150100 +0800" stop="20261205155000 +0800" channel="青岛TV6"><title lang="zh">暗夜与黎明38</title>
+  </programme>
+  <programme start="20261205155000 +0800" stop="20261205161200 +0800" channel="青岛TV6"><title lang="zh">小白帆大舞</title>
+  </programme>
+  <programme start="20261205161200 +0800" stop="20261205164500 +0800" channel="青岛TV6"><title lang="zh">鲁茶的足迹05</title>
+  </programme>
+  <programme start="20261205164500 +0800" stop="20261205171300 +0800" channel="青岛TV6"><title lang="zh">校长说</title>
+  </programme>
+  <programme start="20261205171300 +0800" stop="20261205172300 +0800" channel="青岛TV6"><title lang="zh">汉字解密</title>
+  </programme>
+  <programme start="20261205172300 +0800" stop="20261205173500 +0800" channel="青岛TV6"><title lang="zh">汉字解密</title>
+  </programme>
+  <programme start="20261205173500 +0800" stop="20261205174800 +0800" channel="青岛TV6"><title lang="zh">小白帆乐园（一）</title>
+  </programme>
+  <programme start="20261205174800 +0800" stop="20261205180000 +0800" channel="青岛TV6"><title lang="zh">小白帆乐园（二）</title>
+  </programme>
+  <programme start="20261205180000 +0800" stop="20261205182100 +0800" channel="青岛TV6"><title lang="zh">小白帆大舞台</title>
+  </programme>
+  <programme start="20261205182100 +0800" stop="20261205190500 +0800" channel="青岛TV6"><title lang="zh">小白帆乐园（三）</title>
+  </programme>
+  <programme start="20261205190500 +0800" stop="20261205200000 +0800" channel="青岛TV6"><title lang="zh">哈尔滨一九四四21</title>
+  </programme>
+  <programme start="20261205200000 +0800" stop="20261205203000 +0800" channel="青岛TV6"><title lang="zh">正是少年读书时</title><desc>中央电视台科教频道日播文化栏目，前身为《子午书简》，2011年正式更名，由李潘主持。以“读好书、好读书”为宗旨，采用访谈、朗读、讲述等多种形式，邀请爱书人士分享阅读心得，解读和推荐好书，带动民众阅读风尚。设有《李潘会客厅》《四季榜单》《总编荐书》等特色板块，定期发布“央视读书精选”年度好书榜单。播出时间每日约14:40，时长约10分钟。</desc>
+  </programme>
+  <programme start="20261205203000 +0800" stop="20261205210600 +0800" channel="青岛TV6"><title lang="zh">直通高考</title><desc>陕西卫视《丝路小脚印》栏目是由全国优秀少儿节目《我们的绿水青山》节目组原班主创团队倾情推出的一档以生态丝路为主题的公益类轻综艺青少年融媒体验节目。节目旨在深入践行“两山”理论，展示丝路上“守护绿色家园”的故事，创新创优精品节目，打造沉浸式体验的精品节目，带领新时代青少年饱览祖国绿水青山，链接丝路环保之旅，以孩童视角探索生态之美，记录美丽中国成长印记，开启一场心灵与自然的深度对话。</desc>
+  </programme>
+  <programme start="20261205210600 +0800" stop="20261205213800 +0800" channel="青岛TV6"><title lang="zh">小白帆大舞台</title>
+  </programme>
+  <programme start="20261205213800 +0800" stop="20261205220300 +0800" channel="青岛TV6"><title lang="zh">校长说</title>
+  </programme>
+  <programme start="20261205220300 +0800" stop="20261205225200 +0800" channel="青岛TV6"><title lang="zh">家庭教育之声</title>
+  </programme>
+  <programme start="20261205225200 +0800" stop="20261205233000 +0800" channel="青岛TV6"><title lang="zh">筑梦百年06</title>
+  </programme>
+  <programme start="20261205233000 +0800" stop="20261205235900 +0800" channel="青岛TV6"><title lang="zh">天气预报</title><desc>天气预报，又称气象预报（测），是指使用现代科学技术对未来某一地点地球大气层的状态进行预测。史前人类就已经开始对天气进行预测，来相应地安排其工作与生活（比如农业生产、军事行动等等）</desc>
   </programme>
   <programme start="20261205010400 +0800" stop="20261205013400 +0800" channel="青海卫视"><title lang="zh">征战达喀尔</title><desc>青海卫视体育纪录片栏目，聚焦中国车手征战达喀尔拉力赛的艰辛历程，记录他们驰骋沙漠、挑战极限的勇气与坚持。</desc>
   </programme>

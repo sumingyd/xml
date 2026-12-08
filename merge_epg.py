@@ -10,6 +10,7 @@
 import xml.etree.ElementTree as ET
 import re
 import json
+import copy
 from datetime import datetime, timedelta, timezone
 from collections import OrderedDict
 import os
@@ -489,6 +490,25 @@ def _load_stats():
 def _fmt_date(d):
     return f"{d[:4]}-{d[4:6]}-{d[6:8]}" if len(d) == 8 else ''
 
+def _parse_sec(t):
+    """解析 YYYYMMDDHHMM[SS]，返回秒级时间戳；空/非法时间返回 None。
+
+    按秒解析，23:59:00-23:59:59 这类 59 秒填充节目是有效区间，
+    00:00:00-00:00:01 这类 1 秒边界节目也有效，不能因为分钟差为 0 就丢弃。
+    """
+    if not t:
+        return None
+    t = str(t).split()[0]
+    if len(t) < 12 or not t[:12].isdigit():
+        return None
+    sec = int(t[12:14]) if len(t) >= 14 and t[12:14].isdigit() else 0
+    try:
+        dt = datetime(int(t[:4]), int(t[4:6]), int(t[6:8]),
+                      int(t[8:10]), int(t[10:12]), sec)
+    except ValueError:
+        return None
+    return ((dt.toordinal() * 24 + dt.hour) * 60 + dt.minute) * 60 + dt.second
+
 def _write_stats(channel_count, programme_count, days_count, data_start, data_end, data_end_time='', warnings=None):
     stats = {
         'channels': channel_count,
@@ -553,8 +573,26 @@ def merge_epg():
         print("清理后没有剩余日期文件，中止合并", file=sys.stderr)
         return False
 
+    # 校验日期连续性：中间缺一天时，总量可能仍高于 60%，不能静默发布
+    date_set = {
+        os.path.basename(f)[4:12]
+        for f in day_files
+        if len(os.path.basename(f)) >= 12 and os.path.basename(f)[4:12].isdigit()
+    }
+    if date_set:
+        cur = datetime.strptime(min(date_set), '%Y%m%d')
+        end = datetime.strptime(max(date_set), '%Y%m%d')
+        while cur <= end:
+            ds = cur.strftime('%Y%m%d')
+            if ds not in date_set and ds != today:
+                msg = f"缺少中间日期文件 epg_{ds}.xml"
+                print(msg, file=sys.stderr)
+                warnings.append(msg)
+            cur += timedelta(days=1)
+
     all_channels = {}
     all_programmes = []
+    alias_added = 0
 
     for f in day_files:
         try:
@@ -562,8 +600,20 @@ def merge_epg():
             root = tree.getroot()
             for channel in root.findall('channel'):
                 ch_id = channel.get('id', '')
-                if ch_id and ch_id not in all_channels:
-                    all_channels[ch_id] = channel
+                if not ch_id:
+                    continue
+                if ch_id not in all_channels:
+                    all_channels[ch_id] = copy.deepcopy(channel)
+                    continue
+                existing = all_channels[ch_id]
+                existing_names = {
+                    dn.text for dn in existing.findall('display-name') if dn.text
+                }
+                for dn in channel.findall('display-name'):
+                    if dn.text and dn.text not in existing_names:
+                        existing.append(copy.deepcopy(dn))
+                        existing_names.add(dn.text)
+                        alias_added += 1
             for programme in root.findall('programme'):
                 all_programmes.append(programme)
         except Exception as e:
@@ -571,67 +621,90 @@ def merge_epg():
             print(f"解析 {f} 失败: {e}", file=sys.stderr)
             return False
 
-    channels_with_programmes = set()
-    for programme in all_programmes:
-        channel_id = programme.get('channel', '')
-        if channel_id:
-            channels_with_programmes.add(channel_id)
+    if alias_added:
+        print(f"别名并集补充了 {alias_added} 个 display-name")
 
+    orphan_count = 0
+    orphan_samples = []
+    owned_programmes = []
+    for p in all_programmes:
+        ch_id = p.get('channel', '')
+        if ch_id not in all_channels:
+            orphan_count += 1
+            if len(orphan_samples) < 5:
+                orphan_samples.append(f"{ch_id or '<空>'}:{p.get('start', '')}")
+            continue
+        owned_programmes.append(p)
+
+    if orphan_count:
+        msg = f"丢弃 {orphan_count} 条孤儿节目（频道不在 all_channels，示例 {orphan_samples}）"
+        print(msg, file=sys.stderr)
+        warnings.append(msg)
+
+    bad_time_count = 0
+    bad_time_samples = []
+    duplicate_count = 0
+    seen_programmes = set()
+    valid_programmes = []  # (element, start_sec, stop_sec)
+
+    for p in owned_programmes:
+        s = _parse_sec(p.get('start'))
+        e = _parse_sec(p.get('stop'))
+        if s is None or e is None or e <= s:
+            bad_time_count += 1
+            if len(bad_time_samples) < 5:
+                bad_time_samples.append(f"{p.get('channel', '')}:{p.get('start', '')}-{p.get('stop', '')}")
+            continue
+        key = (p.get('channel', ''), p.get('start', ''), p.get('stop', ''), p.get('title') or '')
+        if key in seen_programmes:
+            duplicate_count += 1
+            continue
+        seen_programmes.add(key)
+        valid_programmes.append((p, s, e))
+
+    if bad_time_count:
+        msg = f"跳过 {bad_time_count} 条时间字段无效的节目（示例 {bad_time_samples}）"
+        print(msg, file=sys.stderr)
+        warnings.append(msg)
+    if duplicate_count:
+        print(f"去除了 {duplicate_count} 条完全重复节目")
+
+    channels_with_programmes = {p.get('channel', '') for p, _, _ in valid_programmes}
     empty_count = 0
     for ch_id in list(all_channels.keys()):
         if ch_id not in channels_with_programmes:
             del all_channels[ch_id]
             empty_count += 1
-
     if empty_count:
         print(f"移除了 {empty_count} 个空频道")
 
-    removed_overlap = 0
     ch_programmes = {}
-    for p in all_programmes:
-        ch_id = p.get('channel', '')
-        if ch_id not in ch_programmes:
-            ch_programmes[ch_id] = []
-        ch_programmes[ch_id].append(p)
+    for item in valid_programmes:
+        ch_programmes.setdefault(item[0].get('channel', ''), []).append(item)
 
-    def _parse_min(t):
-        if not t:
-            return 0
-        t = t.split()[0]
-        if len(t) < 12:
-            return 0
-        return int(t[:8]) * 1440 + int(t[8:10]) * 60 + int(t[10:12])
-
+    # 区间扫描：按开始时间排序，每个重叠簇只保留覆盖终点最远的一条，保证结果无重叠
     cleaned_programmes = []
-    for ch_id, progs in ch_programmes.items():
-        # 时长降序：同一开始时间时让更长的节目先成为主节目，避免长短重叠双双保留
-        progs.sort(key=lambda p: (p.get('start', ''), -(_parse_min(p.get('stop', '')) - _parse_min(p.get('start', '')))))
-        used = set()
-        for i, p in enumerate(progs):
-            if i in used:
+    removed_overlap = 0
+    for ch_id, items in ch_programmes.items():
+        items.sort(key=lambda x: (x[1], -(x[2] - x[1]), x[2], x[0].get('title') or ''))
+        current = None
+        for p, s, e in items:
+            if current is None:
+                current = (p, s, e)
                 continue
-            s1_min = _parse_min(p.get('start', ''))
-            e1_min = _parse_min(p.get('stop', ''))
-            main_dur = e1_min - s1_min
-            if main_dur <= 0:
-                cleaned_programmes.append(p)
-                continue
-            for j in range(i + 1, len(progs)):
-                if j in used:
-                    continue
-                p2 = progs[j]
-                s2_min = _parse_min(p2.get('start', ''))
-                e2_min = _parse_min(p2.get('stop', ''))
-                if s2_min >= e1_min:
-                    break
-                sub_dur = e2_min - s2_min
-                if sub_dur < main_dur or (sub_dur == 0 and main_dur > 0):
-                    used.add(j)
-                    removed_overlap += 1
-            cleaned_programmes.append(p)
+            cur_p, _, cur_e = current
+            if s >= cur_e:
+                cleaned_programmes.append(cur_p)
+                current = (p, s, e)
+            else:
+                removed_overlap += 1
+                if e > cur_e:
+                    current = (p, s, e)
+        if current is not None:
+            cleaned_programmes.append(current[0])
 
     if removed_overlap:
-        print(f"清理了 {removed_overlap} 个重叠子节目")
+        print(f"清理了 {removed_overlap} 个重叠节目")
 
     def get_channel_sort_key(ch):
         display_names = ch.findall('display-name')

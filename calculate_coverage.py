@@ -110,40 +110,59 @@ for channel in root.findall('channel'):
     gap_details = ''
     gap_list = []
     if today_items:
-        merged = []
+        # 统一裁剪到 [06:00, 24:00] 再合并扫描，保证"前段 05:30 结束、后段 07:00 开始"
+        # 这类跨 06:00 边界的断层也能检出（旧逻辑要求前段结束 >= 06:00 才检段间空隙）
+        day_start = base_day * 1440 + 360
+        day_end = today_end
+        clipped = []
         for s_min, e_min, _ in today_items:
+            s2 = max(s_min, day_start)
+            e2 = min(e_min, day_end)
+            if e2 > s2:
+                clipped.append((s2, e2))
+        clipped.sort()
+        merged = []
+        for s_min, e_min in clipped:
             if merged and s_min <= merged[-1][1]:
                 merged[-1] = (merged[-1][0], max(merged[-1][1], e_min))
             else:
                 merged.append((s_min, e_min))
 
         gaps = []
-        day_start = base_day * 1440 + 360
-        day_end = today_end
-        first_start = merged[0][0]
-        if first_start > day_start and first_start - day_start >= 5:
-            gaps.append(first_start - day_start)
+        if merged:
+            first_start = merged[0][0]
+            if first_start - day_start >= 5:
+                gaps.append(first_start - day_start)
+                gap_list.append({
+                    'after': '06:00',
+                    'before': _min_to_display(first_start, base_day),
+                    'minutes': first_start - day_start
+                })
+            for i in range(len(merged) - 1):
+                gap_min = merged[i + 1][0] - merged[i][1]
+                if gap_min >= 5:
+                    gaps.append(gap_min)
+                    gap_list.append({
+                        'after': _min_to_display(merged[i][1], base_day),
+                        'before': _min_to_display(merged[i + 1][0], base_day),
+                        'minutes': gap_min
+                    })
+            last_end = merged[-1][1]
+            if day_end - last_end >= 5:
+                gaps.append(day_end - last_end)
+                gap_list.append({
+                    'after': _min_to_display(last_end, base_day),
+                    'before': '24:00',
+                    'minutes': day_end - last_end
+                })
+        else:
+            # 有节目但全部落在 06:00 之前（如已停更频道的跨午夜残留）：
+            # 评估窗口内完全没有节目，整窗视为一个断层，避免误标"无断层"
+            gaps.append(day_end - day_start)
             gap_list.append({
                 'after': '06:00',
-                'before': _min_to_display(first_start, base_day),
-                'minutes': first_start - day_start
-            })
-        for i in range(len(merged) - 1):
-            gap_min = merged[i + 1][0] - merged[i][1]
-            if gap_min >= 5 and merged[i][1] >= day_start and merged[i + 1][0] <= day_end:
-                gaps.append(gap_min)
-                gap_list.append({
-                    'after': _min_to_display(merged[i][1], base_day),
-                    'before': _min_to_display(merged[i + 1][0], base_day),
-                    'minutes': gap_min
-                })
-        last_end = merged[-1][1]
-        if last_end < day_end and day_end - last_end >= 5:
-            gaps.append(day_end - last_end)
-            gap_list.append({
-                'after': _min_to_display(last_end, base_day),
                 'before': '24:00',
-                'minutes': day_end - last_end
+                'minutes': day_end - day_start
             })
         if gaps:
             has_gap = True

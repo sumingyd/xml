@@ -490,7 +490,8 @@
         function matchChannel(ch, q) {
             if (String(ch.name || '').toLowerCase().indexOf(q) !== -1) return true;
             if (String(ch.id || '').toLowerCase().indexOf(q) !== -1) return true;
-            var aliases = ch.aliases || [];
+            // searchAliases 是后端过滤后的搜索索引；旧数据没有该字段时退回完整别名
+            var aliases = Array.isArray(ch.searchAliases) ? ch.searchAliases : (ch.aliases || []);
             for (var i = 0; i < aliases.length; i++) {
                 if (String(aliases[i] || '').toLowerCase().indexOf(q) !== -1) return true;
             }

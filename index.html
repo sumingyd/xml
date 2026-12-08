@@ -419,8 +419,8 @@
                         <th>频道ID</th>
                         <th>频道名</th>
                         <th class="center">最后节目</th>
-                        <th class="center">今日节目</th>
-                        <th class="center">今日断层</th>
+                        <th class="center" id="thTodayProgs">今日节目</th>
+                        <th class="center" id="thTodayGaps">今日断层</th>
                         <th>描述覆盖率</th>
                     </tr>
                 </thead>
@@ -453,8 +453,21 @@
             rawUpdateTime: null,
             updateTime: '',
             dataEnd: '',
+            scheduleDate: '',
+            staleToday: false,
             warnings: []
         };
+
+        // 北京时间今天，格式 YYYY-MM-DD；页面与后端统一按 +8 时区比较
+        function cnToday() {
+            var now = new Date();
+            var cn = new Date(now.getTime() + (480 + now.getTimezoneOffset()) * 60000);
+            return cn.getFullYear() + '-' +
+                String(cn.getMonth() + 1).padStart(2, '0') + '-' +
+                String(cn.getDate()).padStart(2, '0');
+        }
+        // 非今日数据时，统计与表格标签改用"节目单"措辞，避免把旧快照当今天展示
+        function todayLabel() { return state.staleToday ? '节目单' : '今日'; }
 
         function esc(s) {
             return String(s == null ? '' : s).replace(/[&<>"']/g, function(c) {
@@ -595,13 +608,17 @@
 
         function renderWarnings() {
             var el = document.getElementById('dataWarning');
-            if (!state.warnings.length) {
+            var msgs = state.warnings.slice();
+            if (state.staleToday) {
+                msgs.unshift('节目单日期为 ' + state.scheduleDate + '（非今日）：下方"今日节目/断层"统计与节目单反映的是 ' + state.scheduleDate + ' 的快照，不代表今天');
+            }
+            if (!msgs.length) {
                 el.style.display = 'none';
                 el.textContent = '';
                 return;
             }
             el.style.display = '';
-            el.textContent = '数据提示：' + state.warnings.join('；');
+            el.textContent = '数据提示：' + msgs.join('；');
         }
 
         function renderStats() {
@@ -613,15 +630,22 @@
                 else if (st === 'ok') ok++;
                 else gap++;
             });
+            var lbl = todayLabel();
             document.getElementById('stats').innerHTML =
                 statCard('频道总数', esc(chs.length), 'accent') +
-                statCard('今日有节目', esc(ok + gap), 'green') +
-                statCard('今日无节目', esc(none), 'orange') +
-                statCard('今日无断层', esc(ok), 'green') +
-                statCard('今日有断层', esc(gap), 'red') +
+                statCard(lbl + '有节目', esc(ok + gap), 'green') +
+                statCard(lbl + '无节目', esc(none), 'orange') +
+                statCard(lbl + '无断层', esc(ok), 'green') +
+                statCard(lbl + '有断层', esc(gap), 'red') +
                 statCard('QQ群', '757694351', 'qq') +
+                statCard('节目单日期', esc(state.scheduleDate || '—'), state.staleToday ? 'orange' : '', true) +
                 statCard('数据截止', esc(state.dataEnd || '—'), '', true) +
                 statCard('更新时间', esc(state.updateTime), '', true);
+            // 表头同步切换措辞
+            var thP = document.getElementById('thTodayProgs');
+            var thG = document.getElementById('thTodayGaps');
+            if (thP) thP.textContent = lbl + '节目';
+            if (thG) thG.textContent = lbl + '断层';
         }
         function statCard(label, value, cls, small) {
             return '<div class="stat-card"><div class="stat-label">' + esc(label) + '</div>' +
@@ -752,13 +776,13 @@
                 '<div class="modal-meta">' +
                     '<div class="meta-item"><strong>最后节目</strong>' + esc(ch.lastProgramTime) + '</div>' +
                     '<div class="meta-item"><strong>描述覆盖</strong>' + ch.descriptionCoverage + '%</div>' +
-                    '<div class="meta-item"><strong>今日状态</strong>' + (function() {
+                    '<div class="meta-item"><strong>' + todayLabel() + '状态</strong>' + (function() {
                         var st = progState(ch);
                         if (st === 'none') return '<span style="color:var(--text-dim)">无节目</span>';
                         if (st === 'gap') return '<span style="color:var(--red)">' + esc(ch.gapDetails) + '</span>';
                         return '<span style="color:var(--green)">无断层</span>';
                     })() + '</div>' +
-                    '<div class="meta-item"><strong>今日节目</strong>' + (ch.todaySchedule ? ch.todaySchedule.length : 0) + '个</div>' +
+                    '<div class="meta-item"><strong>' + todayLabel() + '节目</strong>' + (ch.todaySchedule ? ch.todaySchedule.length : 0) + '个</div>' +
                 '</div><div class="modal-body">';
             if (ch.aliases && ch.aliases.length) {
                 html += '<div class="alias-section"><div class="alias-title">频道别名</div><div class="alias-list">';
@@ -772,7 +796,7 @@
                 });
                 html += '</div>';
             }
-            html += '<div class="schedule-title">今日节目单</div>';
+            html += '<div class="schedule-title">' + (state.staleToday ? esc(state.scheduleDate) + ' 节目单' : '今日节目单') + '</div>';
             (ch.todaySchedule || []).forEach(function(s) {
                 html += '<div class="sched-item"><div class="sched-time">' + esc(s.start) + '-' + esc(s.stop) + '</div>' +
                     '<div class="sched-info"><div class="sched-name">' + esc(s.title) + '</div>' +
@@ -926,6 +950,9 @@
             }
             state.channels = d.channels;
             state.dataEnd = d.dataEnd || '';
+            // scheduleDate 是 todaySchedule 快照的日期；与北京时间今天不一致即为旧快照
+            state.scheduleDate = d.scheduleDate || '';
+            state.staleToday = !!state.scheduleDate && state.scheduleDate !== cnToday();
             state.warnings = Array.isArray(d.warnings) ? d.warnings : [];
             state.updateTime = formatCn(d.updateTime);
             refresh();

@@ -220,6 +220,9 @@ with open('epg_data.json', 'w', encoding='utf-8') as f:
         'dataEnd': _fmt_last_program(latest_stop),
         # merge_epg.py 写入的原始数据截止时间，格式 YYYYMMDDHHMMSS（北京时间）
         'dataEndTime': data_end_time,
+        # todaySchedule 快照对应的日期（北京时间）。页面据此判断是否为"非今日数据"
+        'scheduleDate': now_cn.strftime('%Y-%m-%d'),
+        'generatedAt': now_cn.isoformat(timespec='seconds'),
         # 仅统计今天 00:00 之后开始的节目，不含跨天节目；看门狗据此判断当天数据是否更新
         'todayStartedCount': today_started_count,
         'warnings': merge_warnings,

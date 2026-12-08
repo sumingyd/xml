@@ -80,7 +80,7 @@ CATEGORY_RULES = OrderedDict([
         r'^睛彩青少$', r'^魅力足球$', r'^证券资讯$', r'^第一财经$',
         r'^军事评论$', r'^军事$', r'^戏曲$', r'^岭南戏曲$', r'^潮妈辣婆$',
         r'^中视购物$', r'^优购物$', r'^好享购物$', r'^央广购物$', r'^时尚购物$',
-        r'^星空购物$', r'^南方购物$', r'^购物精选$',
+        r'^星空购物$', r'^购物精选$',
         r'^早期教育$', r'^好学生$', r'^纪实科教$', r'^fun探索娱乐(?:台|频道)?$',
         r'^NewTV', r'^IPTV', r'^高尔夫网球',
         r'^淘[BABY剧场娱乐电影]', r'^爱(体育|大剧|生活|电影|综艺)$',
@@ -151,6 +151,19 @@ PROVINCES = ['北京', '天津', '上海', '重庆',
              '河南', '湖北', '湖南', '广东', '海南',
              '四川', '贵州', '云南', '陕西', '甘肃', '青海',
              '内蒙古', '广西', '西藏', '宁夏', '新疆']
+
+# 繁体省份词 -> 现有分类名的整词映射。只匹配完整省份词前缀，不做单字替换，
+# 避免把普通频道名中的个别繁体字误改。台湾频道沿用现有「港澳台」分类。
+TRADITIONAL_PROVINCE_MAP = {
+    '廣東': '广东', '廣西': '广西', '山東': '山东', '浙江': '浙江',
+    '江蘇': '江苏', '遼寧': '辽宁', '陝西': '陕西', '貴州': '贵州',
+    '雲南': '云南', '福建': '福建', '湖南': '湖南', '湖北': '湖北',
+    '河南': '河南', '河北': '河北', '山西': '山西', '安徽': '安徽',
+    '江西': '江西', '四川': '四川', '海南': '海南', '黑龍江': '黑龙江',
+    '內蒙古': '内蒙古', '寧夏': '宁夏', '新疆': '新疆', '西藏': '西藏',
+    '甘肅': '甘肃', '青海': '青海', '天津': '天津', '重慶': '重庆',
+    '上海': '上海', '北京': '北京', '臺灣': '港澳台', '台灣': '港澳台',
+}
 
 PREFECTURES = {
     '北京': ['北京'],
@@ -237,6 +250,13 @@ def _match_province(name):
             return prov
     return None
 
+def _match_traditional_province(name):
+    """按完整繁体省份词前缀映射，返回 (现有分类名, 命中的繁体词) 或 None"""
+    for token in sorted(TRADITIONAL_PROVINCE_MAP, key=len, reverse=True):
+        if name.startswith(token):
+            return TRADITIONAL_PROVINCE_MAP[token], token
+    return None
+
 def _match_prefecture(name):
     for prov, cities in PREFECTURES.items():
         for city in cities:
@@ -281,6 +301,13 @@ def classify_channel(name):
         if rest.startswith('卫视'):
             return '卫视'
         return prov
+    trad_prov = _match_traditional_province(base)
+    if trad_prov:
+        prov_name, token = trad_prov
+        rest = base[len(token):]
+        if prov_name != '港澳台' and rest.startswith('衛視'):
+            return '卫视'
+        return prov_name
     base_lower = base.lower()
     for prov, aliases in PROVINCE_ALIASES.items():
         for alias in aliases:
@@ -319,6 +346,9 @@ def classify_channel_multi(name, aliases=None):
     # 4K/8K 标记可以出现在主名或相关别名中，作为叠加分类
     if _has_uhd(name):
         found.add('4K超高清')
+    # 省份购物频道保留省份归属，同时叠加付费分类（如 南方购物 -> 广东 + 付费）
+    if primary in PROVINCES and re.search(r'购物|購物', _base_name(name)):
+        found.add('付费')
     # 只接受与主名高度相似（互为前缀）的别名，避免 "XINYANG1" 这类罗马字别名把河南台判成国际
     base_key = re.sub(r'[^\w\u4e00-\u9fff]', '', str(name or '').lower())
     for alias in aliases or []:

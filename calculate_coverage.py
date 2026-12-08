@@ -76,6 +76,7 @@ def _fmt_last_program(stop):
 
 
 channels = []
+today_started_count = 0
 
 for channel in root.findall('channel'):
     channel_id = channel.get('id')
@@ -96,7 +97,12 @@ for channel in root.findall('channel'):
     today_items = []
     for p in programmes:
         iv = _interval(p)
-        if iv and iv[0] < today_end and iv[1] > today_start:
+        if not iv:
+            continue
+        # 只统计今天 00:00 之后开始的节目，用于看门狗判断数据是否真的更新到今天
+        if today_start <= iv[0] < today_end:
+            today_started_count += 1
+        if iv[0] < today_end and iv[1] > today_start:
             today_items.append((iv[0], iv[1], p))
     today_items.sort(key=lambda x: (x[0], -(x[1] - x[0])))
 
@@ -198,9 +204,11 @@ channels.sort(key=lambda c: get_sort_key(c['name']))
 # merge_epg.py 把基线下降等异常降级为警告写进 epg_stats.json，这里随数据一起下发给页面
 try:
     with open('epg_stats.json', encoding='utf-8') as f:
-        merge_warnings = json.load(f).get('warnings') or []
+        merge_stats = json.load(f)
 except Exception:
-    merge_warnings = []
+    merge_stats = {}
+merge_warnings = merge_stats.get('warnings') or []
+data_end_time = merge_stats.get('data_end_time') or ''
 
 with open('epg_data.json', 'w', encoding='utf-8') as f:
     json.dump({
@@ -208,6 +216,10 @@ with open('epg_data.json', 'w', encoding='utf-8') as f:
         # 分类白名单由后端下发；每频道的 categories 见上方字段
         'categoryOrder': CATEGORY_ORDER,
         'dataEnd': _fmt_last_program(latest_stop),
+        # merge_epg.py 写入的原始数据截止时间，格式 YYYYMMDDHHMMSS（北京时间）
+        'dataEndTime': data_end_time,
+        # 仅统计今天 00:00 之后开始的节目，不含跨天节目；看门狗据此判断当天数据是否更新
+        'todayStartedCount': today_started_count,
         'warnings': merge_warnings,
         'updateTime': time.time()
     }, f, ensure_ascii=False, separators=(',', ':'))

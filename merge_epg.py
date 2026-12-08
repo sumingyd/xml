@@ -8,6 +8,7 @@
 3. 移除没有节目的空频道
 """
 import xml.etree.ElementTree as ET
+import html
 import re
 import json
 import copy
@@ -490,6 +491,25 @@ def _load_stats():
 def _fmt_date(d):
     return f"{d[:4]}-{d[4:6]}-{d[6:8]}" if len(d) == 8 else ''
 
+def _decode_entity_text(programme):
+    """上游存在双重编码实体：源文件里是 &amp;#x27; 之类，XML 解析解掉一层后
+    文本仍是字面 &#x27;，最终页面会显示出实体而非标点。
+
+    这里对 title/sub-title/desc 做一次且仅一次 html.unescape：
+    - &amp;#x27; -> 解析为 &#x27; -> unescape 为 '
+    - 正常文本（不含实体）不受影响，unescape 是无操作
+    在写 epg.xml 前完成，epg.xml 与下游 JSON 共用同一份已解码数据，不会二次解码。
+    """
+    fixed = 0
+    for tag in ('title', 'sub-title', 'desc'):
+        el = programme.find(tag)
+        if el is not None and el.text and '&' in el.text:
+            new = html.unescape(el.text)
+            if new != el.text:
+                el.text = new
+                fixed += 1
+    return fixed
+
 def _parse_sec(t):
     """解析 YYYYMMDDHHMM[SS]，返回秒级时间戳；空/非法时间返回 None。
 
@@ -593,6 +613,7 @@ def merge_epg():
     all_channels = {}
     all_programmes = []
     alias_added = 0
+    entity_fixed = 0
 
     for f in day_files:
         try:
@@ -615,6 +636,7 @@ def merge_epg():
                         existing_names.add(dn.text)
                         alias_added += 1
             for programme in root.findall('programme'):
+                entity_fixed += _decode_entity_text(programme)
                 all_programmes.append(programme)
         except Exception as e:
             # 半个文件 / 编码损坏都会走到这里；静默跳过会发布缺数据的结果，必须让任务失败
@@ -623,6 +645,8 @@ def merge_epg():
 
     if alias_added:
         print(f"别名并集补充了 {alias_added} 个 display-name")
+    if entity_fixed:
+        print(f"解码了 {entity_fixed} 处双重编码实体")
 
     orphan_count = 0
     orphan_samples = []

@@ -36,20 +36,21 @@ CATEGORY_ORDER = ['央视', '卫视', '4K超高清', '专区', '付费', '国际
 CATEGORY_RULES = OrderedDict([
     ('央视', [
         # 数据源用紧凑命名（CCTV1），也兼容旧的 CCTV-1 / CCTV-1 综合
-        r'^CCTV-?\d{1,2}\+?$', r'^CCTV-\d{1,2} ', r'^中国中央', r'^中央电视台',
+        # ^CCTV$ 用于剥离 4K/8K 后的裸 CCTV（如 CCTV4K -> CCTV + 4K超高清）
+        r'^CCTV$', r'^CCTV-?\d{1,2}\+?$', r'^CCTV-\d{1,2} ', r'^中国中央', r'^中央电视台',
         r'^中国电影频道$',
     ]),
     ('卫视', [
         r'^.{2,3}卫视$', r'^.{2,3}卫视-', r'^东方卫视国际',
         r'^内蒙古卫视（蒙语）$',
     ]),
-    ('4K超高清', [
-        r'4K', r'8K', r'超高清',
-    ]),
+    # 4K/8K 不再作为排他分类：匹配前剥离 4K/8K/超高清，再在 classify_channel_multi 中叠加
     ('专区', [
         # 轮播/专区类点播频道
         r'专区', r'^轮播', r'^红色轮播$', r'^经典卡通台$', r'^精选.*台$', r'专场$',
-        r'^iHOT', r'^体育\d+台$', r'^体育MAX\d+台$', r'^四大名著剧场$',
+        r'^iHOT', r'^体育\d+台$',
+        # 仅匹配不带「爱尔达」前缀的 体育MAX1-4台；爱尔达体育MAX 维持港澳台
+        r'^体育MAX\d+台$', r'^四大名著剧场$',
         r'^城市剧场$', r'^黄金八点档$',
     ]),
     ('付费', [
@@ -80,8 +81,8 @@ CATEGORY_RULES = OrderedDict([
         r'^军事评论$', r'^军事$', r'^戏曲$', r'^岭南戏曲$', r'^潮妈辣婆$',
         r'^中视购物$', r'^优购物$', r'^好享购物$', r'^央广购物$', r'^时尚购物$',
         r'^星空购物$', r'^南方购物$', r'^购物精选$',
-        r'^早期教育$', r'^好学生$', r'^纪实科教$', r'^fun探索娱乐$',
-        r'^NewTV', r'^IPTV',
+        r'^早期教育$', r'^好学生$', r'^纪实科教$', r'^fun探索娱乐(?:台|频道)?$',
+        r'^NewTV', r'^IPTV', r'^高尔夫网球',
         r'^淘[BABY剧场娱乐电影]', r'^爱(体育|大剧|生活|电影|综艺)$',
         r'^光影$', r'^动作影院$', r'^古装剧场$', r'^家庭剧场$', r'^家庭影院$',
         r'^喜剧影院$', r'^武侠剧场$', r'^热播剧场$', r'^欢笑剧场$',
@@ -110,7 +111,7 @@ CATEGORY_RULES = OrderedDict([
         r'^(Sky|BT Sport|Eurosport|DAZN|Fight Sports|Golf|Motorsport)',
         r'^(TRACE|MTV|VH1|Nickelodeon|Cartoon Network|Disney|AXN|Sony|Animax)',
         r'^(Al Jazeera|Aljazeera|Arirang|KBS|MBC|SBS|TV Asahi|Fuji TV|WOWOW|NHK World)',
-        r'^(RT|Euronews|Bloomberg|Fox News|CNBC World)',
+        r'^(RT(?![A-Za-z])|Euronews|Bloomberg|Fox News|CNBC World)',
     ]),
     ('港澳台', [
         # 数据源用紧凑/繁体命名，这里统一用前缀匹配，兼容「台/频道」等后缀
@@ -129,7 +130,7 @@ CATEGORY_RULES = OrderedDict([
         r'^中视', r'^国会频道', r'^采昌', r'^好消息', r'^金光布袋戏',
         r'^SUPER(?!ÉCRAN)', r'^FTV', r'^博斯', r'^原住民族', r'^台湾戏剧',
         r'^华语剧', r'^韩国', r'^韓國', r'^东森', r'^東森', r'^年代', r'^寰宇',
-        r'^互动赛马', r'^HAMI',
+        r'^Viu', r'^互动赛马', r'^HAMI',
     ]),
     ('少数民族语', [
         r'维吾尔语', r'哈萨克语', r'柯尔克孜语', r'蒙古语', r'藏语', r'朝鲜语',
@@ -243,37 +244,60 @@ def _match_prefecture(name):
                 return prov, city
     return None
 
+# 匹配前统一剥离末尾的画质标记：高清/超清/HD（兼容「高清版」）。
+# 4K/8K/超高清 不作为排他分类，单独检测后叠加到「4K超高清」。
+QUALITY_SUFFIX_RE = re.compile(r'(?:\s*(?:高清|超清)(?:版)?|\s*HD)+\s*$', re.I)
+UHD_MARKER_RE = re.compile(r'4K|8K|超高清', re.I)
+
+def _base_name(name):
+    """返回用于分类的基础名称：去掉副本编号、4K/8K/超高清和末尾高清标记"""
+    raw = TRAILING_INDEX_RE.sub('', str(name or '')).strip()
+    raw = UHD_MARKER_RE.sub('', raw)
+    raw = QUALITY_SUFFIX_RE.sub('', raw)
+    return re.sub(r'\s+', ' ', raw).strip()
+
+def _match_candidates(base_name):
+    """规则匹配候选：保留空格 + 去掉全部空格，兼顾 beIN SPORTS / New TV科教"""
+    spaced = base_name.lower()
+    compact = re.sub(r'\s+', '', spaced)
+    return (spaced,) if compact == spaced else (spaced, compact)
+
+def _has_uhd(text):
+    return bool(re.search(r'4K|8K|超高清', str(text or ''), flags=re.I))
+
 def classify_channel(name):
-    if not name:
+    base = _base_name(name)
+    if not base:
         return '其他'
-    # 同一频道可能以 "名称(1024)" 的形式出现多份，匹配前统一剥离编号后缀
-    name = TRAILING_INDEX_RE.sub('', name).strip()
+    candidates = _match_candidates(base)
     for category, patterns in CATEGORY_RULES.items():
         for pattern in patterns:
-            if re.search(pattern, name):
-                return category
-    prov = _match_province(name)
+            for candidate in candidates:
+                if re.search(pattern, candidate, re.I):
+                    return category
+    prov = _match_province(base)
     if prov:
-        rest = name[len(prov):]
+        rest = base[len(prov):]
         if rest.startswith('卫视'):
             return '卫视'
         return prov
+    base_lower = base.lower()
     for prov, aliases in PROVINCE_ALIASES.items():
         for alias in aliases:
-            if name.startswith(alias):
+            if base_lower.startswith(alias.lower()):
                 return prov
-    pref_result = _match_prefecture(name)
+    pref_result = _match_prefecture(base)
     if pref_result:
         return pref_result[0]
-    if name.startswith('上视'):
+    if base.startswith('上视'):
         return '上海'
     # 「都市」放在省份/城市匹配之后，避免上海都市、常州都市等被抢到地方
-    if name.endswith('都市'):
+    if base.endswith('都市'):
         return '地方'
     # 纯英文/数字台名基本是海外频道（ABC、FOXSEATTLE 等）
     # 但 TVB/NOW/SCTV/CDTV 这类是港台或内地台的罗马字台标，不能算国际
-    if re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9 '&+\.\-/()\[\]!:]*", name) and not re.match(
-            r'^(TVB|myTV|NOW|PHOENIX|SCTV|CDTV)', name):
+    if re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9 '&+\.\-/()\[\]!:]*", base) and not re.match(
+            r'^(TVB|myTV|NOW|PHOENIX|SCTV|CDTV)', base, re.I):
         return '国际'
     return '其他'
 
@@ -285,11 +309,16 @@ def _norm_alias(alias):
 def classify_channel_multi(name, aliases=None):
     """返回 (主分类, 分类列表)。主名与别名都参与判断，可命中多个分类。
 
+    4K/8K/超高清 是附加分类：CCTV4K -> 央视 + 4K超高清，
+    CCTV8K -> 央视 + 4K超高清；纯 4K 频道（如 4K电视剧）仍以 4K超高清 为主分类。
     典型场景：主名「山东卫视」的别名里有「山东卫视4K」，
     结果同时属于「卫视」和「4K超高清」，主分类仍是「卫视」。
     """
     primary = classify_channel(name)
     found = {primary}
+    # 4K/8K 标记可以出现在主名或相关别名中，作为叠加分类
+    if _has_uhd(name):
+        found.add('4K超高清')
     # 只接受与主名高度相似（互为前缀）的别名，避免 "XINYANG1" 这类罗马字别名把河南台判成国际
     base_key = re.sub(r'[^\w\u4e00-\u9fff]', '', str(name or '').lower())
     for alias in aliases or []:
@@ -303,7 +332,7 @@ def classify_channel_multi(name, aliases=None):
         cat = classify_channel(alias_norm)
         if cat != '其他':
             found.add(cat)
-        if re.search(r'4K|8K|超高清', str(alias), flags=re.I):
+        if _has_uhd(alias):
             found.add('4K超高清')
     # 主分类已经明确时，不再把「其他」当成一个额外分类
     if len(found) > 1:
@@ -311,10 +340,14 @@ def classify_channel_multi(name, aliases=None):
     ordered = [c for c in CATEGORY_ORDER if c in found]
     if primary == '其他' and ordered and ordered[0] != '其他':
         primary = ordered[0]
+    # 原归属放第一位，4K/8K 作为附加分类跟在后面
+    if primary in ordered:
+        ordered.remove(primary)
+        ordered.insert(0, primary)
     return primary, ordered
 
 def get_sort_key(name):
-    category = classify_channel(name)
+    category = classify_channel_multi(name, [])[0]
     cat_idx = CATEGORY_ORDER.index(category) if category in CATEGORY_ORDER else len(CATEGORY_ORDER)
     sub_key = name
     m = re.match(r'^CCTV-(\d+\+?)\s', name)

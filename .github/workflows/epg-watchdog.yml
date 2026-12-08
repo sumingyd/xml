@@ -1,10 +1,11 @@
 name: EPG Watchdog
 
-# 看门狗只判断"数据是不是真的没有了"：
-# 1. 今日（Asia/Shanghai）是否还有频道有节目
-# 2. epg_data.json 的数据截止日期是否已经落在今天之前
-# 3. 最近一次 EPG Update 是否成功，且距今未超时
-# 不再用频道数阈值；也不再判断提交年龄（NAS 每天都在提交，会掩盖数据停滞）
+# 看门狗按时间新鲜度判断数据是否真正断流：
+# 1. epg_data.json 的 updateTime（北京时间）必须是今天，且年龄不超过 24 小时
+# 2. todayStartedCount > 0（只统计今天 00:00 之后开始的节目，不含跨天节目）
+# 3. dataEndTime/dataEnd 已覆盖今天
+# 4. 最近一次成功的 EPG Update 日期必须是今天
+# 不再用 todaySchedule 判断：它是生成时的快照，漏更第一天也会非空
 # 任一不满足即任务失败，GitHub 会标红并通知
 
 permissions:
@@ -31,8 +32,11 @@ jobs:
           python3 - "$today" <<'PY'
           import json
           import sys
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
 
           today = sys.argv[1]
+          cn_tz = ZoneInfo('Asia/Shanghai')
           try:
               with open('epg_data.json', encoding='utf-8') as f:
                   data = json.load(f)
@@ -40,45 +44,58 @@ jobs:
               print(f'::error::无法读取 epg_data.json: {e}')
               sys.exit(1)
 
-          channels = data.get('channels') or []
-          with_today = sum(1 for c in channels if c.get('todaySchedule'))
-          data_end = (data.get('dataEnd') or '')[:10]
-          print(f'频道数={len(channels)} 今日有节目频道={with_today} 数据截止={data_end or "未知"}')
-
-          if with_today == 0:
-              print('::error::EPG 里没有任何频道有今天的节目，采集端可能已停止产出')
+          update_ts = data.get('updateTime')
+          if not isinstance(update_ts, (int, float)):
+              print('::error::epg_data.json 缺少有效的 updateTime')
               sys.exit(1)
-          if not data_end or data_end < today:
+          updated = datetime.fromtimestamp(update_ts, cn_tz)
+          age_h = (datetime.now(cn_tz) - updated).total_seconds() / 3600
+
+          channels = data.get('channels') or []
+          started_today = int(data.get('todayStartedCount') or 0)
+          data_end_time = str(data.get('dataEndTime') or '')
+          data_end = (data.get('dataEnd') or '')[:10]
+          print(f'频道数={len(channels)} 数据生成={updated.isoformat()} '
+                f'年龄={age_h:.1f}小时 今日开始节目={started_today} '
+                f'数据截止={data_end or "未知"} 截止时间={data_end_time or "未知"}')
+
+          if updated.strftime('%Y-%m-%d') != today:
+              print(f'::error::EPG 数据生成日期 {updated:%Y-%m-%d} 不是今天 {today}，采集端可能已停止产出')
+              sys.exit(1)
+          if age_h > 24:
+              print(f'::error::EPG 数据已生成 {age_h:.1f} 小时，超过 24 小时上限')
+              sys.exit(1)
+          if started_today <= 0:
+              print('::error::EPG 中没有任何今天 00:00 之后开始的节目（跨天节目不算）')
+              sys.exit(1)
+
+          today_compact = today.replace('-', '')
+          if data_end_time:
+              if len(data_end_time) < 8 or data_end_time[:8] < today_compact:
+                  print(f'::error::EPG 数据截止时间 {data_end_time} 已落在今天 {today} 之前')
+                  sys.exit(1)
+          elif not data_end or data_end < today:
               print(f'::error::EPG 数据截止 {data_end or "未知"} 已落在今天 {today} 之前')
               sys.exit(1)
           PY
 
-      - name: Check latest EPG Update run
+      - name: Check latest successful EPG Update run
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          info=$(gh run list --workflow=epg-update.yml --limit 1 --json status,conclusion,createdAt \
-            --jq '.[0] | "\(.status) \(.conclusion // "-") \(.createdAt)"')
-          if [ -z "$info" ]; then
-            echo "::error::找不到任何 EPG Update 运行记录"
+          today=$(TZ=Asia/Shanghai date +%F)
+          created=$(gh run list --workflow=epg-update.yml --limit 20 \
+            --json status,conclusion,createdAt \
+            --jq '[.[] | select(.conclusion == "success")][0].createdAt // empty')
+          if [ -z "$created" ]; then
+            echo "::error::找不到任何成功的 EPG Update 运行记录"
             exit 1
           fi
-          set -- $info
-          status=$1
-          conclusion=$2
-          created=$3
+          created_date=$(TZ=Asia/Shanghai date -d "$created" +%F)
           age_h=$(( ( $(date -u +%s) - $(date -u -d "$created" +%s) ) / 3600 ))
-          echo "最近一次 EPG Update: status=$status conclusion=$conclusion 距今 ${age_h} 小时"
-          if [ "$status" != "completed" ]; then
-            echo "::error::最近一次 EPG Update 尚未结束（status=$status）"
-            exit 1
-          fi
-          if [ "$conclusion" != "success" ]; then
-            echo "::error::最近一次 EPG Update 未成功（conclusion=$conclusion）"
-            exit 1
-          fi
-          if [ "$age_h" -gt 36 ]; then
-            echo "::error::最近一次成功的 EPG Update 已是 ${age_h} 小时前（上限 36）"
+          echo "最近一次成功的 EPG Update: created=$created 日期=$created_date 距今 ${age_h} 小时"
+          if [ "$created_date" != "$today" ]; then
+            echo "::error::最近一次成功的 EPG Update 日期为 $created_date，不是今天 $today"
             exit 1
           fi

@@ -38,19 +38,31 @@ jobs:
         run: gzip -9n -c epg.xml > epg.xml.gz
 
       # epg.xml 已超过 GitHub 100MB 单文件限制，走 Release 分发。
-      # 每次先建新 tag 并上传资产，全部成功后才把 latest 指针切过去，
-      # 避免覆盖同名资产时出现 404 窗口；稳定地址保持
-      # https://github.com/sumingyd/xml/releases/latest/download/epg.xml
+      # 稳定地址保持 https://github.com/sumingyd/xml/releases/latest/download/epg.xml
+      # 发布流程保证 latest 指针切换前资产已完整上传：
+      #   1. 先建 draft（对公众不可见）-> 上传资产 -> 校验资产就绪
+      #   2. 全部成功后才 draft=false --latest，latest/download 不会指向缺资产的版本
+      #   3. 上传/发布失败时 draft 不影响线上 latest，任务标红即可重跑
+      # 顺序：先发布再 commit/push。release 先行可让 latest XML 尽快可用；
+      # push 失败时任务标红，JSON 由下次运行补齐，XML 与 JSON 不会互相污染。
       - name: Publish epg.xml release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           tag="epg-$(date -u +%Y%m%d-%H%M%S)"
-          gh release create "$tag" epg.xml \
+          gh release create "$tag" \
+            --draft \
             --title "EPG $tag" \
             --notes "自动生成的数据快照，稳定地址: releases/latest/download/epg.xml"
-          gh release edit "$tag" --latest
+          gh release upload "$tag" epg.xml
+          # 确认资产已在 draft 上就绪再发布
+          gh release view "$tag" --json assets --jq 'any(.assets[]; .name == "epg.xml" and .state == "uploaded")'
+          gh release edit "$tag" --draft=false --latest
+          # 清理残留的历史 draft（上次运行失败时可能遗留在草稿状态）
+          gh release list --limit 30 --json tagName,isDraft -q '.[] | select(.isDraft) | .tagName' | while read -r d; do
+            gh release delete "$d" -y --cleanup-tag || true
+          done
           # 迁移：旧版固定 latest 标签的 release 已由新版本接管
           gh release delete latest -y --cleanup-tag 2>/dev/null || true
           # 只保留最近 3 个数据 release

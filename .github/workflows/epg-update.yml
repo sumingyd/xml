@@ -13,6 +13,8 @@ on:
       - main
     paths:
       - 'days/**'
+      - 'merge_epg.py'
+      - 'calculate_coverage.py'
   workflow_dispatch:
 
 jobs:

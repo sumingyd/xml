@@ -234,6 +234,12 @@ PREFECTURES = {
 
 MUNICIPAL_PROVINCES = {'北京', '天津', '上海', '重庆'}
 
+# 别名相关性判断时，用于剥离地名前缀，避免「广州综合台」把「爱尔达综合」判成相关
+_LOCATION_TOKENS = sorted(
+    set(PROVINCES + [city for cities in PREFECTURES.values() for city in cities]),
+    key=len, reverse=True,
+)
+
 PROVINCE_ALIASES = {
     '内蒙古': ['内蒙'],
     '吉林': ['吉视'],
@@ -333,6 +339,90 @@ def _norm_alias(alias):
     a = TRAILING_INDEX_RE.sub('', str(alias)).strip().replace(' ', '')
     return re.sub(r'(\s*(高清|超高清|超清|4K|8K|HD)\s*)+$', '', a, flags=re.I)
 
+# 别名相关判断用的常见繁体字映射，只用于比对，不改页面展示
+TRAD_TO_SIMP_CHARS = str.maketrans({
+    '電': '电', '視': '视', '臺': '台', '綜': '综', '頻': '频',
+    '記': '记', '錄': '录', '華': '华', '龍': '龙', '東': '东',
+    '廣': '广', '寧': '宁', '陝': '陕', '遼': '辽', '蘇': '苏',
+    '貴': '贵', '雲': '云', '慶': '庆', '灣': '湾', '閩': '闽',
+    '贛': '赣', '滬': '沪', '漢': '汉', '濟': '济', '魯': '鲁',
+    '晉': '晋', '肅': '肃', '瓊': '琼', '粵': '粤', '黔': '黔',
+    '滇': '滇',
+})
+
+CN_DIGITS = '零一二三四五六七八九'
+CN_NUM_RE = re.compile(r'[零一二三四五六七八九十]{1,3}')
+
+# 这些词只说明频道类型，不能单独证明两个名字相关
+ALIAS_GENERIC_CORES = {
+    '综合', '新闻', '频道', '台', '卫视', '国际', '生活', '购物', '影视',
+    '电影', '电视剧', '体育', '财经', '少儿', '卡通', '纪录', '科教',
+    '纪实', '公共', '都市', '经济', '娱乐', '音乐', '戏曲', '农业', '法治',
+    '社会', '旅游', '英语', '游戏', '测试', '高清', '日韩', '亚洲',
+    '现场', '赛事', '剧场', '优选', '精选', '4k', '8k', '套',
+}
+
+def _cn_num_to_arabic(text):
+    """把「二台」「十套」「十八」等频道编号转成数字，便于比对"""
+    def repl(m):
+        s = m.group(0)
+        if '十' not in s:
+            return ''.join(str(CN_DIGITS.index(ch)) for ch in s)
+        tens, ones = s.split('十', 1)
+        tens_val = CN_DIGITS.index(tens) if tens else 1
+        ones_val = CN_DIGITS.index(ones) if ones else 0
+        return str(tens_val * 10 + ones_val)
+    return CN_NUM_RE.sub(repl, text)
+
+def _alias_core(text):
+    """别名比对用的归一化名称：去质量后缀、统一繁简/大小写/编号/常见异名"""
+    s = _base_name(text).translate(TRAD_TO_SIMP_CHARS).lower()
+    s = re.sub(r'\([^)]*\)|（[^）]*）', '', s)
+    s = re.sub(r'(中央电视台|中央台|央视|中央)', 'cctv', s)
+    s = s.replace('中国环球电视网', 'cgtn')
+    s = s.replace('吉视', '吉林').replace('记录', '纪录').replace('西语', '西班牙语')
+    s = re.sub(r'documentary', '纪录', s, flags=re.I)
+    s = re.sub(r'spanish|español', '西班牙语', s, flags=re.I)
+    s = _cn_num_to_arabic(s)
+    s = re.sub(r'电视台|频道|卫视|台|套', '', s)
+    s = re.sub(r'新闻|生活|学习|社会|英语|英文', '', s)
+    # CCTV-10 的常用台名「科教频道」
+    s = re.sub(r'^cctv科教$', 'cctv10', s)
+    return re.sub(r'[^\w\u4e00-\u9fff]', '', s)
+
+def _strip_location_prefix(core):
+    for loc in _LOCATION_TOKENS:
+        if core.startswith(loc) and len(core) > len(loc):
+            return core[len(loc):]
+    return core
+
+def is_related_alias(name, alias):
+    """主名与别名归一化后互为子串，或地名前缀后剩余部分仍是主名的有效片段"""
+    main_core = _alias_core(name)
+    alias_core = _alias_core(alias)
+    if not main_core or not alias_core:
+        return False
+    if len(alias_core) < 2 or alias_core in ALIAS_GENERIC_CORES:
+        return False
+    # 频道编号明显不同时不能算同一个频道（东森购物1台 / 2台）
+    main_nums = re.findall(r'\d+', main_core)
+    alias_nums = re.findall(r'\d+', alias_core)
+    if main_nums and alias_nums and main_nums != alias_nums:
+        return False
+    if main_core in alias_core or alias_core in main_core:
+        return True
+    stripped = _strip_location_prefix(alias_core)
+    return (
+        stripped != alias_core
+        and len(stripped) >= 2
+        and stripped not in ALIAS_GENERIC_CORES
+        and stripped in main_core
+    )
+
+def related_aliases(name, aliases=None):
+    """返回与主名相关的别名；页面展示仍使用完整 aliases，不在这里裁剪"""
+    return [alias for alias in aliases or [] if alias and is_related_alias(name, alias)]
+
 def classify_channel_multi(name, aliases=None):
     """返回 (主分类, 分类列表)。主名与别名都参与判断，可命中多个分类。
 
@@ -349,16 +439,9 @@ def classify_channel_multi(name, aliases=None):
     # 省份购物频道保留省份归属，同时叠加付费分类（如 南方购物 -> 广东 + 付费）
     if primary in PROVINCES and re.search(r'购物|購物', _base_name(name)):
         found.add('付费')
-    # 只接受与主名高度相似（互为前缀）的别名，避免 "XINYANG1" 这类罗马字别名把河南台判成国际
-    base_key = re.sub(r'[^\w\u4e00-\u9fff]', '', str(name or '').lower())
-    for alias in aliases or []:
-        if not alias:
-            continue
+    # 只接受与主名相关的别名，避免污染别名影响分类（如 XINYANG1、三立綜合）
+    for alias in related_aliases(name, aliases):
         alias_norm = _norm_alias(alias)
-        alias_key = re.sub(r'[^\w\u4e00-\u9fff]', '', alias_norm.lower())
-        related = bool(alias_key) and (alias_key.startswith(base_key) or base_key.startswith(alias_key))
-        if not related:
-            continue
         cat = classify_channel(alias_norm)
         if cat != '其他':
             found.add(cat)

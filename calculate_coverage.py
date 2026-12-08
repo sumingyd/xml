@@ -7,7 +7,7 @@ import os
 from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from merge_epg import classify_channel_multi, get_sort_key, CATEGORY_ORDER, CN_TZ
+from merge_epg import classify_channel_multi, related_aliases, get_sort_key, CATEGORY_ORDER, CN_TZ
 
 tree = ET.parse('epg.xml')
 root = tree.getroot()
@@ -189,6 +189,8 @@ for channel in root.findall('channel'):
         'id': channel_id,
         'name': name,
         'aliases': aliases,
+        # 搜索索引只收录与主名相关的别名；aliases 仍保留全部用于展示
+        'searchAliases': related_aliases(name, aliases),
         'category': primary_category,
         'categories': categories,
         'lastProgramTime': last_program_time,

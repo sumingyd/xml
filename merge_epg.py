@@ -465,13 +465,13 @@ def get_sort_key(name):
     category = classify_channel_multi(name, [])[0]
     cat_idx = CATEGORY_ORDER.index(category) if category in CATEGORY_ORDER else len(CATEGORY_ORDER)
     sub_key = name
-    m = re.match(r'^CCTV-(\d+\+?)\s', name)
+    # 兼容 CCTV-1 综合 与紧凑命名 CCTV1/CCTV11/CCTV5+；末尾不能紧跟字母/数字，
+    # 避免把 CCTV4K / CCTV164K 之类误当成数字频道（它们归入普通央视子序）。
+    m = re.match(r'^CCTV-?(\d+)(\+)?(?![\dA-Za-z])', name)
     if m:
-        num_str = m.group(1)
-        if num_str.endswith('+'):
-            sub_num = int(num_str[:-1]) + 0.5
-        else:
-            sub_num = int(num_str)
+        sub_num = int(m.group(1))
+        if m.group(2):
+            sub_num += 0.5
         sub_key = (0, sub_num, name)
     elif re.match(r'^CGTN', name):
         sub_key = (1, name)

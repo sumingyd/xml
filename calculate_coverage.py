@@ -90,7 +90,11 @@ for channel in root.findall('channel'):
 
     description_coverage = 0
     if programmes:
-        programmes_with_desc = [p for p in programmes if p.find('desc') is not None]
+        # 空 <desc/>（无文本）不算有描述，避免把"元素存在但内容为空"计入覆盖率
+        programmes_with_desc = [
+            p for p in programmes
+            if p.find('desc') is not None and (p.find('desc').text or '').strip()
+        ]
         description_coverage = round((len(programmes_with_desc) / len(programmes)) * 100)
 
     # 今日节目 = 与今天有交集的节目（包含昨天深夜开始、今天凌晨结束的跨天节目）

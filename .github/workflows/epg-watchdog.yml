@@ -4,7 +4,7 @@ name: EPG Watchdog
 # 1. epg_data.json 的 updateTime（北京时间）必须是今天，且年龄不超过 24 小时
 # 2. todayStartedCount > 0（只统计今天 00:00 之后开始的节目，不含跨天节目）
 # 3. dataEndTime/dataEnd 已覆盖今天
-# 4. 最近一次成功的 EPG Update 日期必须是今天
+# 4. 最近 20 次运行中最近一次成功的 EPG Update 日期必须是今天
 # 不再用 todaySchedule 判断：它是生成时的快照，漏更第一天也会非空
 # 任一不满足即任务失败，GitHub 会标红并通知
 
@@ -79,7 +79,7 @@ jobs:
               sys.exit(1)
           PY
 
-      - name: Check latest successful EPG Update run
+      - name: Check latest successful EPG Update run (last 20)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -94,8 +94,8 @@ jobs:
           fi
           created_date=$(TZ=Asia/Shanghai date -d "$created" +%F)
           age_h=$(( ( $(date -u +%s) - $(date -u -d "$created" +%s) ) / 3600 ))
-          echo "最近一次成功的 EPG Update: created=$created 日期=$created_date 距今 ${age_h} 小时"
+          echo "最近 20 次运行中最近一次成功的 EPG Update: created=$created 日期=$created_date 距今 ${age_h} 小时"
           if [ "$created_date" != "$today" ]; then
-            echo "::error::最近一次成功的 EPG Update 日期为 $created_date，不是今天 $today"
+            echo "::error::最近 20 次运行中最近一次成功的 EPG Update 日期为 $created_date，不是今天 $today"
             exit 1
           fi

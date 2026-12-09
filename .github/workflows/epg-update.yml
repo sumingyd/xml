@@ -26,7 +26,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # merge_epg.py 内含校验：解析失败 / 今日文件缺失 / 结果为空 / 相对上次剧降都会非 0 退出
+      # merge_epg.py 只在解析失败 / 结果为 0 个频道时非 0 退出；
+      # 今日文件缺失、中间缺日、相对上次明显下降只写入 warnings，不中止发布
       - name: Merge all day files into epg.xml
         run: python merge_epg.py
 

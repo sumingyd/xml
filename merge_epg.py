@@ -21,7 +21,6 @@ import glob
 HISTORY_DAYS = 7
 DAYS_DIR = 'days'
 STATS_FILE = 'epg_stats.json'
-LAST_UPDATED_FILE = 'epg-last-updated.txt'
 
 # 与上次成功合并相比，频道数/节目数允许的最大跌幅；低于该比例视为数据异常，中止发布
 MIN_RETAIN_RATIO = 0.6
@@ -544,14 +543,6 @@ def _write_stats(channel_count, programme_count, days_count, data_start, data_en
     with open(STATS_FILE, 'w', encoding='utf-8') as f:
         json.dump(stats, f, ensure_ascii=False, indent=2)
         f.write('\n')
-    # 看门狗读取的时间戳 = 数据实际截止时间，而不是工作流运行时间
-    if data_end_time and len(data_end_time) >= 12:
-        with open(LAST_UPDATED_FILE, 'w', encoding='utf-8') as f:
-            f.write(f"{data_end_time[:4]}-{data_end_time[4:6]}-{data_end_time[6:8]}"
-                    f"T{data_end_time[8:10]}:{data_end_time[10:12]}:{(data_end_time[12:14] or '00')}+08:00\n")
-    elif data_end:
-        with open(LAST_UPDATED_FILE, 'w', encoding='utf-8') as f:
-            f.write(f"{_fmt_date(data_end)}T23:59:59+08:00\n")
 
 def merge_epg():
     if not os.path.exists(DAYS_DIR):

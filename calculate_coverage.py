@@ -173,37 +173,15 @@ for channel in root.findall('channel'):
             gap_details = f"{len(gaps)}处断层(最长{max(gaps)}分钟)"
 
     today_schedule = []
-    used = set()
-    for i, (s1_min, e1_min, p) in enumerate(today_items):
-        if i in used:
-            continue
+    # merge 阶段已按频道清理重叠节目，这里的节目区间互不重叠，不再收集子节目
+    for s1_min, e1_min, p in today_items:
         title_el = p.find('title')
         desc_el = p.find('desc')
-        main_dur = e1_min - s1_min
-        sub_programmes = []
-        for j in range(i + 1, len(today_items)):
-            if j in used:
-                continue
-            s2_min, e2_min, p2 = today_items[j]
-            if s2_min >= e1_min:
-                break
-            sub_dur = e2_min - s2_min
-            if sub_dur < main_dur or (sub_dur == 0 and main_dur > 0):
-                t2 = p2.find('title')
-                d2 = p2.find('desc')
-                sub_programmes.append({
-                    'start': _min_to_display(max(s2_min, today_start), base_day),
-                    'stop': _min_to_display(e2_min, base_day),
-                    'title': t2.text if t2 is not None else '',
-                    'desc': d2.text if d2 is not None else ''
-                })
-                used.add(j)
         today_schedule.append({
             'start': _min_to_display(max(s1_min, today_start), base_day),
             'stop': _min_to_display(e1_min, base_day),
             'title': title_el.text if title_el is not None else '',
-            'desc': desc_el.text if desc_el is not None else '',
-            'subProgrammes': sub_programmes
+            'desc': desc_el.text if desc_el is not None else ''
         })
 
     primary_category, categories = classify_channel_multi(name, aliases)

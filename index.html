@@ -361,10 +361,6 @@
         .sched-info { flex: 1; }
         .sched-name { font-weight: 500; color: var(--text); }
         .sched-desc { color: var(--text-dim); font-size: 0.78rem; margin-top: 3px; line-height: 1.4; }
-        .sub-list { margin-top: 6px; padding-left: 12px; border-left: 2px solid rgba(99,102,241,0.2); }
-        .sub-item { font-size: 0.76rem; color: var(--text-dim); padding: 2px 0; display: flex; gap: 8px; }
-        .sub-time { font-family: 'SF Mono', 'Fira Code', monospace; color: rgba(99,102,241,0.6); white-space: nowrap; }
-        .sub-title { color: var(--text-dim); }
 
         @media (max-width: 768px) {
             .page { padding: 20px 12px 60px; }
@@ -801,14 +797,6 @@
                 html += '<div class="sched-item"><div class="sched-time">' + esc(s.start) + '-' + esc(s.stop) + '</div>' +
                     '<div class="sched-info"><div class="sched-name">' + esc(s.title) + '</div>' +
                     (s.desc ? '<div class="sched-desc">' + esc(s.desc) + '</div>' : '');
-                if (s.subProgrammes && s.subProgrammes.length) {
-                    html += '<div class="sub-list">';
-                    s.subProgrammes.forEach(function(sub) {
-                        html += '<div class="sub-item"><span class="sub-time">' + esc(sub.start) + '-' + esc(sub.stop) + '</span>' +
-                            '<span class="sub-title">' + esc(sub.title) + '</span></div>';
-                    });
-                    html += '</div>';
-                }
                 html += '</div></div>';
             });
             html += '</div>';

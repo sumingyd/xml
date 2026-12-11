@@ -1,11 +1,13 @@
 name: EPG Watchdog
 
-# 看门狗按时间新鲜度判断数据是否真正断流：
-# 1. epg_data.json 的 updateTime（北京时间）必须是今天，且年龄不超过 24 小时
+# 看门狗按覆盖度与源数据新鲜度判断是否真正断流：
+# 1. dataEndTime/dataEnd 已覆盖今天
 # 2. todayStartedCount > 0（只统计今天 00:00 之后开始的节目，不含跨天节目）
-# 3. dataEndTime/dataEnd 已覆盖今天
-# 4. 最近 20 次运行中最近一次成功的 EPG Update 日期必须是今天
-# 不再用 todaySchedule 判断：它是生成时的快照，漏更第一天也会非空
+# 3. epg_data.json 生成时间不超过 24 小时（防止发布链路停摆）
+# 4. epg_stats.json 的 source_collected_at 不超过 24 小时：该时间只在 days/*.xml
+#    内容真的变化时更新，代码 push 触发的重算不会刷新它，漏采不会被重算掩盖
+# 不再要求 updateTime「必须是今天」：GitHub 定时任务常被延迟到次日凌晨，
+# 此时当天数据本来就还没推送，跨过 00:00 不应判失败。
 # 任一不满足即任务失败，GitHub 会标红并通知
 
 permissions:
@@ -37,33 +39,58 @@ jobs:
 
           today = sys.argv[1]
           cn_tz = ZoneInfo('Asia/Shanghai')
-          try:
-              with open('epg_data.json', encoding='utf-8') as f:
-                  data = json.load(f)
-          except Exception as e:
-              print(f'::error::无法读取 epg_data.json: {e}')
-              sys.exit(1)
+          now = datetime.now(cn_tz)
+
+
+          def load_json(path):
+              try:
+                  with open(path, encoding='utf-8') as f:
+                      return json.load(f)
+              except Exception as e:
+                  print(f'::error::无法读取 {path}: {e}')
+                  sys.exit(1)
+
+
+          data = load_json('epg_data.json')
+          stats = load_json('epg_stats.json')
 
           update_ts = data.get('updateTime')
           if not isinstance(update_ts, (int, float)):
               print('::error::epg_data.json 缺少有效的 updateTime')
               sys.exit(1)
-          updated = datetime.fromtimestamp(update_ts, cn_tz)
-          age_h = (datetime.now(cn_tz) - updated).total_seconds() / 3600
+          generated = datetime.fromtimestamp(update_ts, cn_tz)
+          gen_age_h = (now - generated).total_seconds() / 3600
+
+          # 源数据采集时间只在 days/*.xml 内容变化时刷新；代码重算不会改它
+          source_collected_at = str(stats.get('source_collected_at') or '')
+          source_max_date = str(stats.get('source_max_date') or '')
+          try:
+              collected = datetime.fromisoformat(source_collected_at)
+              if collected.tzinfo is None:
+                  collected = collected.replace(tzinfo=cn_tz)
+              source_age_h = (now - collected).total_seconds() / 3600
+          except ValueError:
+              collected = None
+              source_age_h = float('inf')
 
           channels = data.get('channels') or []
           started_today = int(data.get('todayStartedCount') or 0)
           data_end_time = str(data.get('dataEndTime') or '')
           data_end = (data.get('dataEnd') or '')[:10]
-          print(f'频道数={len(channels)} 数据生成={updated.isoformat()} '
-                f'年龄={age_h:.1f}小时 今日开始节目={started_today} '
+          source_age_text = f'{source_age_h:.1f}小时' if collected else '未知'
+          print(f'频道数={len(channels)} 生成于={generated.isoformat()} 生成年龄={gen_age_h:.1f}小时 '
+                f'源数据采集于={source_collected_at or "未知"} 源数据年龄={source_age_text} '
+                f'源数据最大日期={source_max_date or "未知"} 今日开始节目={started_today} '
                 f'数据截止={data_end or "未知"} 截止时间={data_end_time or "未知"}')
 
-          if updated.strftime('%Y-%m-%d') != today:
-              print(f'::error::EPG 数据生成日期 {updated:%Y-%m-%d} 不是今天 {today}，采集端可能已停止产出')
+          if gen_age_h > 24:
+              print(f'::error::epg_data.json 已生成 {gen_age_h:.1f} 小时，超过 24 小时上限')
               sys.exit(1)
-          if age_h > 24:
-              print(f'::error::EPG 数据已生成 {age_h:.1f} 小时，超过 24 小时上限')
+          if not collected:
+              print('::error::epg_stats.json 缺少有效的 source_collected_at，无法判断源数据是否仍在更新')
+              sys.exit(1)
+          if source_age_h > 24:
+              print(f'::error::源数据已 {source_age_h:.1f} 小时没有变化（最近采集 {source_collected_at}），采集端可能已停止产出')
               sys.exit(1)
           if started_today <= 0:
               print('::error::EPG 中没有任何今天 00:00 之后开始的节目（跨天节目不算）')
@@ -84,7 +111,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          today=$(TZ=Asia/Shanghai date +%F)
           created=$(gh run list --workflow=epg-update.yml --limit 20 \
             --json status,conclusion,createdAt \
             --jq '[.[] | select(.conclusion == "success")][0].createdAt // empty')
@@ -92,10 +118,10 @@ jobs:
             echo "::error::找不到任何成功的 EPG Update 运行记录"
             exit 1
           fi
-          created_date=$(TZ=Asia/Shanghai date -d "$created" +%F)
           age_h=$(( ( $(date -u +%s) - $(date -u -d "$created" +%s) ) / 3600 ))
-          echo "最近 20 次运行中最近一次成功的 EPG Update: created=$created 日期=$created_date 距今 ${age_h} 小时"
-          if [ "$created_date" != "$today" ]; then
-            echo "::error::最近 20 次运行中最近一次成功的 EPG Update 日期为 $created_date，不是今天 $today"
+          echo "最近 20 次运行中最近一次成功的 EPG Update: created=$created 距今 ${age_h} 小时"
+          # 不用"日期必须是今天"：定时任务跨过北京 00:00 时，当天数据本来就还没推送
+          if [ "$age_h" -gt 24 ]; then
+            echo "::error::最近一次成功的 EPG Update 距今 ${age_h} 小时，超过 24 小时上限"
             exit 1
           fi

@@ -9,6 +9,7 @@
 """
 import xml.etree.ElementTree as ET
 import html
+import hashlib
 import re
 import json
 import copy
@@ -528,7 +529,8 @@ def _parse_sec(t):
         return None
     return ((dt.toordinal() * 24 + dt.hour) * 60 + dt.minute) * 60 + dt.second
 
-def _write_stats(channel_count, programme_count, days_count, data_start, data_end, data_end_time='', warnings=None):
+def _write_stats(channel_count, programme_count, days_count, data_start, data_end, data_end_time='', warnings=None,
+                 source_max_date='', source_collected_at='', source_files=None):
     stats = {
         'channels': channel_count,
         'programmes': programme_count,
@@ -536,6 +538,11 @@ def _write_stats(channel_count, programme_count, days_count, data_start, data_en
         'data_start': _fmt_date(data_start),
         'data_end': _fmt_date(data_end),
         'data_end_time': data_end_time,
+        # 源数据（days/*.xml）的最大日期、最近一次内容变化的时间和内容指纹。
+        # 代码 push 触发的重算内容不变，不会刷新这几个字段，看门狗据此区分漏采与重新生成。
+        'source_max_date': _fmt_date(source_max_date),
+        'source_collected_at': source_collected_at,
+        'source_files': source_files or {},
         # 基线下降等异常降级为警告，随统计文件下发，不再中止发布
         'warnings': warnings or [],
         'updated_at': datetime.now(CN_TZ).isoformat(timespec='seconds'),
@@ -605,11 +612,14 @@ def merge_epg():
     all_programmes = []
     alias_added = 0
     entity_fixed = 0
+    # 源数据指纹：days/*.xml 的「日期 -> 内容 sha256」，用于判断本批源数据是否真的变化
+    source_files = {}
 
     for f in day_files:
         try:
-            tree = ET.parse(f)
-            root = tree.getroot()
+            with open(f, 'rb') as fh:
+                raw = fh.read()
+            root = ET.fromstring(raw)
             for channel in root.findall('channel'):
                 ch_id = channel.get('id', '')
                 if not ch_id:
@@ -633,11 +643,27 @@ def merge_epg():
             # 半个文件 / 编码损坏都会走到这里；静默跳过会发布缺数据的结果，必须让任务失败
             print(f"解析 {f} 失败: {e}", file=sys.stderr)
             return False
+        day_key = os.path.basename(f)[4:12]
+        if day_key.isdigit():
+            source_files[day_key] = hashlib.sha256(raw).hexdigest()
 
     if alias_added:
         print(f"别名并集补充了 {alias_added} 个 display-name")
     if entity_fixed:
         print(f"解码了 {entity_fixed} 处双重编码实体")
+
+    prev_stats = _load_stats()
+    # 只有 days/*.xml 内容真的有变化（新日期或某个日期文件字节变化）才算一次新的采集。
+    # 代码 push 触发的重算内容不变，沿用旧的采集时间，避免把陈旧源数据标成新鲜；
+    # 已按历史窗口清理掉的旧日期文件不参与比较，防止清理本身被误判成新采集。
+    prev_source_files = (prev_stats or {}).get('source_files') or {}
+    source_changed = any(prev_source_files.get(day) != digest for day, digest in source_files.items())
+    source_max_date = max(source_files) if source_files else ''
+    source_collected_at = (prev_stats or {}).get('source_collected_at') or ''
+    if source_changed or not source_collected_at:
+        source_collected_at = now_cn.isoformat(timespec='seconds')
+    print(f"源数据最大日期 {_fmt_date(source_max_date) or '未知'}，最近采集 {source_collected_at}"
+          f"{'（本次有更新）' if source_changed else '（源数据未变化）'}")
 
     orphan_count = 0
     orphan_samples = []
@@ -732,7 +758,6 @@ def merge_epg():
         return False
 
     # 与上次相比明显下降只记警告：频道集合本身会随采集源变化，是否真的没数据由看门狗判断
-    prev_stats = _load_stats()
     if prev_stats:
         prev_ch = prev_stats.get('channels') or 0
         prev_pg = prev_stats.get('programmes') or 0
@@ -770,7 +795,8 @@ def merge_epg():
     end_times = [(p.get('stop') or '')[:14] for p in cleaned_programmes]
     end_times = [t for t in end_times if len(t) == 14]
     data_end_time = max(end_times) if end_times else ''
-    _write_stats(len(all_channels), len(cleaned_programmes), len(day_files), data_start, data_end, data_end_time, warnings)
+    _write_stats(len(all_channels), len(cleaned_programmes), len(day_files), data_start, data_end, data_end_time, warnings,
+                 source_max_date, source_collected_at, source_files)
 
     file_size = os.path.getsize('epg.xml')
     print(f"合并完成! {len(day_files)} 个日期文件, {len(all_channels)} 个频道, {len(cleaned_programmes)} 个节目, {file_size / 1024:.1f}KB")

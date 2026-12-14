@@ -3,9 +3,11 @@
   </channel>
   <channel id="ViuTV"><display-name lang="zh">ViuTV</display-name>
   </channel>
-  <channel id="韩国娱乐"><display-name lang="zh">韩国娱乐</display-name><display-name lang="zh">韓國娛樂台 KMTV</display-name><display-name lang="zh">韩国娱乐台</display-name><display-name lang="zh">韓國娛樂台KMTV</display-name>
+  <channel id="翡翠台"><display-name lang="zh">翡翠台</display-name><display-name lang="zh">TVBJADE</display-name><display-name lang="zh">TVB翡翠台</display-name><display-name lang="zh">无线翡翠台</display-name><display-name lang="zh">翡翠台(港)</display-name>
   </channel>
   <channel id="CCTV8K"><display-name lang="zh">CCTV-8K</display-name><display-name lang="zh">CCTV8K</display-name>
+  </channel>
+  <channel id="韩国娱乐"><display-name lang="zh">韩国娱乐</display-name><display-name lang="zh">韓國娛樂台 KMTV</display-name><display-name lang="zh">韩国娱乐台</display-name><display-name lang="zh">韓國娛樂台KMTV</display-name>
   </channel>
   <channel id="靖天卡通"><display-name lang="zh">靖天卡通</display-name><display-name lang="zh">靖天卡通台</display-name><display-name lang="zh">靖天卡通台 HD</display-name>
   </channel>
@@ -251,6 +253,8 @@
   </programme>
   <programme start="20261218011000 +0800" stop="20261218030500 +0800" channel="ROCK Action"><title lang="zh">野蠻遊戲-瘋狂叢林</title><desc lang="zh">(2017) 四名高中生被吸入一款復古電玩,變身為彼此不搭的虛擬角色。為了在凶猛野獸與致命陷阱中存活並重返現實,他們必須駕馭全新身體的各種怪癖,征服終極野外冒險!</desc>
   </programme>
+  <programme start="20261218011000 +0800" stop="20261218030500 +0800" channel="ROCK Action"><title lang="zh">野蠻遊戲:瘋狂叢林</title><desc lang="zh">四名高中生被吸入一款復古電玩,變身為彼此不搭的虛擬角色.為了在凶猛野獸與致命陷阱中存活並重返現實,他們必須駕馭全新身體的各種怪癖,征服終極野外冒險!</desc>
+  </programme>
   <programme start="20261218030500 +0800" stop="20261218045500 +0800" channel="ROCK Action"><title lang="zh">騎士出任務</title><desc lang="zh">(2010) 當一對亡命鴛鴦那段光鮮亮麗卻時而致命的冒險,演變成充滿背叛、死裡逃生、虛假身分以及令人頭昏眼花的愛情糾葛迷宮時,他們才終於意識到,此時此刻唯一能指望的,就只有彼此了。</desc>
   </programme>
   <programme start="20261218045500 +0800" stop="20261218063000 +0800" channel="ROCK Action"><title lang="zh">黑塔</title><desc lang="zh">(2017) 決定宇宙存亡的終極對決爆發!最後的槍客羅蘭跨越異次元,誓死抵禦黑衣人的邪惡侵襲。一旦黑暗塔倒塌,全宇宙將徹底陷入萬劫不復的深淵!</desc>
@@ -313,11 +317,15 @@
   </programme>
   <programme start="20261218012500 +0800" stop="20261218022500 +0800" channel="tvN"><title lang="zh">慢遊韓國鄉村:8</title><desc lang="zh">演員具本承帶大家慢遊江畔的韓國鄉村，感受當地的溫暖和純淨，並展示沿江村莊的歷史與風土人情 。</desc>
   </programme>
+  <programme start="20261218012500 +0800" stop="20261218022500 +0800" channel="tvN"><title lang="zh">慢遊韓國鄉村 #8</title><desc lang="zh">演員具本承帶大家慢遊江畔的韓國鄉村,感受當地的溫暖和純淨,並展示沿江村莊的歷史與風土人情 .</desc>
+  </programme>
   <programme start="20261218022500 +0800" stop="20261218034500 +0800" channel="tvN"><title lang="zh">大逃出-都市怪談:1</title><desc lang="zh">六名膽小的密室逃脫玩家被困在令人毛骨悚然的都市傳說中！為了在這場極限冒險中生存，他們必須面對驚悚的謎團、難以預料的反轉，並克服自身的恐懼，才能順利逃脫。</desc>
   </programme>
   <programme start="20261218034500 +0800" stop="20261218051500 +0800" channel="tvN"><title lang="zh">鄉村魔髮師2:2</title><desc lang="zh">人氣理髮廳第二季強勢回歸！國家級理髮師朴寶劍攜手李相二與新血高庚杓，在海岸城市統營為鄉親帶來更升級的造型、滿滿的笑聲與最暖心的陪伴！</desc>
   </programme>
   <programme start="20261218051500 +0800" stop="20261218063000 +0800" channel="tvN"><title lang="zh">未婚男女的效率戀愛:9</title><desc lang="zh">改編自同名網路漫畫，講述一名決心投入愛情的女子，在相親過程中遇見兩位魅力截然不同的男子，在被吸引與動搖之間找尋真愛的過程。</desc>
+  </programme>
+  <programme start="20261218051500 +0800" stop="20261218063000 +0800" channel="tvN"><title lang="zh">未婚男女的效率戀愛 #9</title><desc lang="zh">改編自同名網路漫畫,講述一名決心投入愛情的女子,在相親過程中遇見兩位魅力截然不同的男子,在被吸引與動搖之間找尋真愛的過程.</desc>
   </programme>
   <programme start="20261218063000 +0800" stop="20261218083000 +0800" channel="tvN"><title lang="zh">大富翁世界旅行4:7</title><desc lang="zh">三位旅遊創作者透過擲骰子決定環遊世界的命運，並以「影展」為概念拍攝不同電影風格的旅遊紀錄，共同角逐「金雲獎」最高榮譽。</desc>
   </programme>
@@ -346,6 +354,30 @@
   <programme start="20261218060000 +0800" stop="20261218070000 +0800" channel="成人极品"><title lang="zh">開心速遞: 初次登場</title><desc>《開心速遞: 初次登場-最上紗雪》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
   <programme start="20261218070000 +0800" stop="20261218080000 +0800" channel="成人极品"><title lang="zh">令和性典: 拘束下的性高潮</title><desc>《令和性典: 巨乳人妻-春菜花》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261218015000 +0800" stop="20261218020000 +0800" channel="翡翠台"><title lang="zh">財經新聞[粵]</title><desc lang="zh">緊貼市況，逢交易日下午5時50分報道當日本港和外圍股市行情，以及重點財經新聞。</desc>
+  </programme>
+  <programme start="20261218020000 +0800" stop="20261218022500 +0800" channel="翡翠台"><title lang="zh">新聞掏寶[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc lang="zh">常言道：「今日新聞，明日歷史」。每天那麼多新聞，大家可能來不及消化，更遑論回望歷史。歷史就是一個大寶庫，少看歷史和小看歷史，很容易「走寶」。新節目《新聞掏寶》帶大家在寶庫「掏」新聞寶藏，除了昔日特輯、直播和系列報道，還有從未曝光的珍貴片段，觀眾有機會重溫李小龍出殯、寶生銀行劫案、四人幫審訊、英女王訪港、的士罷駛、中英簽訂聯合聲明、戴卓爾夫人專訪、越南難民、尤德逝世、彭定康抵港、啟德機場關閉、鄧小平逝世、九七回歸大典、華航香港空難和沙士記者會。</desc>
+  </programme>
+  <programme start="20261218022500 +0800" stop="20261218023000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261218023000 +0800" stop="20261218031500 +0800" channel="翡翠台"><title lang="zh">六點半新聞報道[粵]</title><desc lang="zh">翡翠台每日下午六點半，報道本地、兩岸及國際重要新聞。</desc>
+  </programme>
+  <programme start="20261218031500 +0800" stop="20261218032000 +0800" channel="翡翠台"><title lang="zh">世界觀[粵]</title><desc>《世界觀[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261218032000 +0800" stop="20261218032500 +0800" channel="翡翠台"><title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵]</title><desc>《農本方參苓白朮散呈獻:天氣報告[粵]》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
+  </programme>
+  <programme start="20261218032500 +0800" stop="20261218033000 +0800" channel="翡翠台"><title lang="zh">灣區零距離[粵] 及 匠心新紀元[粵]</title><desc>《匠心新紀元[粵]》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
+  </programme>
+  <programme start="20261218040000 +0800" stop="20261218043000 +0800" channel="翡翠台"><title lang="zh">黃道益活絡油呈獻：愛．回家之三代同糖#92[粵]</title><desc lang="zh">公關女皇唐萬里獨力照顧Gen Z女兒唐芯，控制欲極強。萬里的母親唐曹嘉冰半生相夫教子，忽然「覺醒」，由加拿大返港，決心尋回失落時光，更搬入萬里家中。當年嘉冰曾因萬里堅持未婚生下女兒，母女徹底鬧僵，如今嘉冰卻突然無預警殺入及擾亂萬里的生活。萬里力圖維持秩序，唐芯則周旋兩人之間，三代同堂火花四濺，矛盾不斷。職場上，富二代老闆空降「營銷大神」楊帆，與萬里平起平坐正面交鋒，萬里事業與家庭同時迎來危機……</desc>
+  </programme>
+  <programme start="20261218053000 +0800" stop="20261218060000 +0800" channel="翡翠台"><title lang="zh">CreFIT 現金貸呈獻：夫妻肺片 第2季[粵] 及 AIA Vitality 健康程式特約：健康一分鐘[粵]</title><desc lang="zh">《夫妻肺片》挾首季熱度，強勢回歸！第2季由單立文、胡蓓蔚、賴慰玲、胡諾言四位婚姻老將坐鎮，聯同星級嘉賓召開「夫妻求生訓練營」，探討浪漫愛情背後的漫長求生戰！新一季將更深入談論婚姻中的各種現實課題，拆解香港離婚率上升、「長老」同住攻防戰、同居不婚、外傭危機、婚姻保鮮訣等。節目特設「全男全女私密Talk」大爆秘密，也讓男女正面交鋒，再邀請專家即場「拆彈」，助天下夫婦從「激心」變「交心」，成功走到金婚！</desc>
+  </programme>
+  <programme start="20261218071500 +0800" stop="20261218074500 +0800" channel="翡翠台"><title lang="zh">晚間新聞[粵]</title><desc lang="zh">報道本地、兩岸、國際重要新聞以及體育消息，讓你洞悉各地大事及體壇動向。</desc>
+  </programme>
+  <programme start="20261218074500 +0800" stop="20261218075000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261218075000 +0800" stop="20261218075500 +0800" channel="翡翠台"><title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵] 及 大同之路[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc>《農本方參苓白朮散呈獻:天氣報告[粵]》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
   </programme>
   <programme start="20261218000000 +0800" stop="20261218003000 +0800" channel="靖天卡通"><title lang="zh">地球防疫戰:25</title><desc lang="zh">劇情講述邪惡主宰將外星村莊居民變異成具有超能力的病毒，意圖污染地球。一位科學家為五名男孩植入特殊DNA，使他們成為抗病毒戰士，憑藉智慧與超能力拯救世界。</desc>
   </programme>
@@ -380,6 +412,8 @@
   <programme start="20261218073000 +0800" stop="20261218080000 +0800" channel="靖天卡通"><title lang="zh">保齡球少女！:6</title><desc lang="zh">劇情描述在一刻館高中保齡球社的五位女子高中生，在經歷失敗中成長、追逐勝利的夏日青春物語，並以長野縣千曲市為背景。</desc>
   </programme>
   <programme start="20261218000000 +0800" stop="20261218003000 +0800" channel="靖天日本"><title lang="zh">山陰漫遊日常:9</title><desc lang="zh">隨著著名的搞笑藝人，Doronzu石本的腳步，一起進行鳥取‧島根的巡禮吧，透過與當地居民的互動，了解山陰魅力的"山陰漫遊日常"，藉由每次的抽卡，依照指令在山陰進行各種隨機探訪的旅程。</desc>
+  </programme>
+  <programme start="20261218000000 +0800" stop="20261218083000 +0800" channel="靖天日本"><title lang="zh">天使情緣</title><desc lang="zh">青木剛是一名日籍小說家，他帶著兒子去找在韓國做生意的哥哥青木透一起工作。到了之後卻發現他的哥哥做的工作跟所描述的不一樣，但人在異地人生地不熟的，他只好幫哥哥做一些非法生意。崔率是名歌手，她的事業與感情都不順利，靠著接一些零星通告資助家人，被公司解約後，她決定和哥哥、妹妹一同前往雙親的墓園。青木剛和崔率兩家人在火車上相遇，雖然語言不通，卻在同行的旅途中慢慢地了解彼此，也產生了好感…</desc>
   </programme>
   <programme start="20261218003000 +0800" stop="20261218010000 +0800" channel="靖天日本"><title lang="zh">山陰漫遊日常:10</title><desc lang="zh">隨著著名的搞笑藝人，Doronzu石本的腳步，一起進行鳥取‧島根的巡禮吧，透過與當地居民的互動，了解山陰魅力的"山陰漫遊日常"，藉由每次的抽卡，依照指令在山陰進行各種隨機探訪的旅程。</desc>
   </programme>

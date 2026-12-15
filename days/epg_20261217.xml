@@ -25,6 +25,8 @@
   </channel>
   <channel id="禹城综艺"><display-name lang="zh">禹城综艺</display-name>
   </channel>
+  <channel id="CCTV4K"><display-name lang="zh">CCTV-4K</display-name><display-name lang="zh">CCTV4K</display-name>
+  </channel>
   <channel id="江苏国际"><display-name lang="zh">江苏国际</display-name><display-name lang="zh">江苏国际频道</display-name><display-name lang="zh">江苏电视台国际频道</display-name>
   </channel>
   <channel id="RTHK32"><display-name lang="zh">RTHK32</display-name>
@@ -674,6 +676,8 @@
   <channel id="襄阳经济"><display-name lang="zh">襄阳经济</display-name><display-name lang="zh">襄阳经济频道</display-name><display-name lang="zh">襄阳经济生活</display-name>
   </channel>
   <channel id="黑莓电影"><display-name lang="zh">黑莓电影</display-name>
+  </channel>
+  <channel id="齐河综合"><display-name lang="zh">齐河综合</display-name>
   </channel>
   <channel id="天津公共"><display-name lang="zh">天津公共</display-name>
   </channel>
@@ -2101,6 +2105,10 @@
   </programme>
   <programme start="20261217020530 +0800" stop="20261217060000 +0800" channel="CCTV10"><title lang="zh">百家讲坛-2026-350</title><desc>中央电视台科教频道（CCTV-10）2001年7月9日开播的讲座式栏目，以“让专家、学者为百姓服务”为宗旨，在专家与百姓之间架起一座普及优秀传统文化的桥梁。选题涵盖文化、历史、军事、医学等领域，尤以中国历史解析和古籍经典解读见长，主讲人包括易中天、于丹、王立群、蒙曼、康震等知名学者。2004年转型后采用系列讲座模式，推出《清十二帝疑案》《百家讲坛》等品牌系列，2025年推出《我见青山》《天地有正气》《雄关漫道真如铁》等特别节目。首播时间每日12:45，重播23:10及次日6:40。</desc>
   </programme>
+  <programme start="20261217020530 +0800" stop="20261217024530 +0800" channel="CCTV10"><title lang="zh">百家讲坛-2026-350</title><desc>中央电视台科教频道（CCTV-10）2001年7月9日开播的讲座式栏目，以“让专家、学者为百姓服务”为宗旨，在专家与百姓之间架起一座普及优秀传统文化的桥梁。选题涵盖文化、历史、军事、医学等领域，尤以中国历史解析和古籍经典解读见长，主讲人包括易中天、于丹、王立群、蒙曼、康震等知名学者。2004年转型后采用系列讲座模式，推出《清十二帝疑案》《百家讲坛》等品牌系列，2025年推出《我见青山》《天地有正气》《雄关漫道真如铁》等特别节目。首播时间每日12:45，重播23:10及次日6:40。</desc>
+  </programme>
+  <programme start="20261217024530 +0800" stop="20261217060000 +0800" channel="CCTV10"><title lang="zh">再见</title><desc>再见！如有更多节目需要生成简介，随时可以继续。</desc>
+  </programme>
   <programme start="20261217060000 +0800" stop="20261217061000 +0800" channel="CCTV10"><title lang="zh">读书-2026-404</title><desc>中央电视台科教频道日播文化栏目，前身为《子午书简》，2011年正式更名，由李潘主持。以“读好书、好读书”为宗旨，采用访谈、朗读、讲述等多种形式，邀请爱书人士分享阅读心得，解读和推荐好书，带动民众阅读风尚。设有《李潘会客厅》《四季榜单》《总编荐书》等特色板块，定期发布“央视读书精选”年度好书榜单。播出时间每日约14:40，时长约10分钟。</desc>
   </programme>
   <programme start="20261217061000 +0800" stop="20261217062000 +0800" channel="CCTV10"><title lang="zh">百家说故事-2026-352</title><desc>中央电视台科教频道文化栏目，2022年3月7日开播，由刘芳菲主持。邀请文化学者、历史专家及知名作家讲述中国故事，每期围绕一个核心主题，从历史典故到时代变迁，以通俗易懂的讲述传递思想、智慧和正能量。首播时间每日17:30。口号：“倾听百家之声，讲述中国故事。”</desc>
@@ -2765,6 +2773,8 @@
   <programme start="20261217230400 +0800" stop="20261217235000 +0800" channel="CCTV4"><title lang="zh">米良与麦青21/26</title>
   </programme>
   <programme start="20261217235000 +0800" stop="20261218000000 +0800" channel="CCTV4"><title lang="zh">米良与麦青22/26</title>
+  </programme>
+  <programme start="20261217000000 +0800" stop="20261217060000 +0800" channel="CCTV4K"><title lang="zh">美丽中国：丝绸之旅</title><desc lang="zh">欢迎使用</desc>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217000200 +0800" channel="CCTV4欧洲"><title lang="zh">精彩音乐汇（海外版）-2026-319</title><desc>央视首档互动点歌节目，以“经典+流行”为主线，汇聚最好听的经典老歌与热门流行金曲，通过卡拉OK字幕与观众点歌TOP榜增强互动性，让观众在歌声中感受时光里的温暖印记。</desc>
   </programme>
@@ -4104,6 +4114,8 @@
   </programme>
   <programme start="20261217000000 +0800" stop="20261217002500 +0800" channel="CCTV央视台球"><title lang="zh">2023年世界斯诺克锦标赛半决赛</title>
   </programme>
+  <programme start="20261217000000 +0800" stop="20261217000001 +0800" channel="CCTV央视台球"><title lang="zh">2023年世界斯诺克锦标赛半决赛</title>
+  </programme>
   <programme start="20261217000001 +0800" stop="20261217002500 +0800" channel="CCTV央视台球"><title lang="zh">2023年世界斯诺克锦标赛半决赛</title>
   </programme>
   <programme start="20261217002500 +0800" stop="20261217004000 +0800" channel="CCTV央视台球"><title lang="zh">实况录像-精彩一刻-2025/2026斯诺克世界公开赛 奥沙利文的153</title><desc lang="zh">《精彩一刻》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
@@ -4675,6 +4687,8 @@
   <programme start="20261217092800 +0800" stop="20261217101400 +0800" channel="CCTV风云剧场"><title lang="zh">风雨送春归 37/40</title><desc>《风雨送春归》是一部电视剧作品，围绕人物关系与生活故事展开叙事，展现不同境遇下的人物选择与情感变化。</desc>
   </programme>
   <programme start="20261217101400 +0800" stop="20261217110000 +0800" channel="CCTV风云剧场"><title lang="zh">风雨送春归 38/40</title><desc>《风雨送春归》是一部电视剧作品，围绕人物关系与生活故事展开叙事，展现不同境遇下的人物选择与情感变化。</desc>
+  </programme>
+  <programme start="20261217101400 +0800" stop="20261217101900 +0800" channel="CCTV风云剧场"><title lang="zh">北上--23/38</title>
   </programme>
   <programme start="20261217110000 +0800" stop="20261217114600 +0800" channel="CCTV风云剧场"><title lang="zh">风雨送春归 39/40</title><desc>《风雨送春归》是一部电视剧作品，围绕人物关系与生活故事展开叙事，展现不同境遇下的人物选择与情感变化。</desc>
   </programme>
@@ -5826,6 +5840,8 @@
 　　非官方剧透：Harry Pearce在追踪过程中也消失了。目前演员表里第十季原班人马并没有全部回归，猜测Erin Watts应该在追捕行动中起到一定作用。该片于2015年上映。</desc>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217001000 +0800" channel="CHC动作电影"><title lang="zh">复仇者联盟-奥创纪元</title><desc lang="zh">《复仇者联盟》（The Avengers）由乔斯·韦登（Joss Whedon）编剧并执导，主要讲诉的是钢铁侠、美国队长、雷神、绿巨人、黑寡妇、鹰眼等超级英雄集结在一起，组成强大“复仇者”团队，共同惩恶扬善，为和平而战的故事。一股突如其来的强大邪恶势力对地球造成致命威胁，没有任何一个超级英雄能够单独抵挡。神盾局也措手不及，其指挥官“独眼侠”尼克·福瑞意识到他必须创建一个“史上最强”的组织，云集各方超级英雄共同战斗，才能拯救世界于水深火热，抵御黑暗势力的侵袭。于是“复仇者联盟”应运而生。</desc>
+  </programme>
+  <programme start="20261217001000 +0800" stop="20261217001500 +0800" channel="CHC动作电影"><title lang="zh">神奇女侠1984</title><desc>该片是《神奇女侠》的续集 [34]，以80年代美苏冷战时期为背景，讲述了神奇女侠戴安娜在华盛顿自然历史博物馆过着与普通人无异的生活，然而在阻止了一场看似平常的劫案后，身边一切发生了变化和两位劲敌悄然出现的故事 [3]。</desc>
   </programme>
   <programme start="20261217001500 +0800" stop="20261217014500 +0800" channel="CHC动作电影"><title lang="zh">挡马夺刀</title><desc>　该影片讲述了杨业战死幽州后，皇上御赐给杨家的九环金锋定宋宝刀落入辽邦，杨八姐与杨九妹悲愤之下前往辽国夺回宝刀，返程途中遇见流落异乡的宋将焦光普，双方不打不相识，后携手护送宝刀返回故土的故事。</desc>
   </programme>
@@ -7556,6 +7572,8 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217082600 +0800" stop="20261217090300 +0800" channel="MOONBUGKIDS"><title lang="zh">Gecko's Garage</title><desc lang="zh">Gecko&amp;#x27;s Garage is a repair shop that cares! Run by cheerful mechanic Gecko and his trusty robot sidekicks.</desc>
   </programme>
+  <programme start="20261217082600 +0800" stop="20261217170000 +0800" channel="MOONBUGKIDS"><title lang="zh">Moonbug</title>
+  </programme>
   <programme start="20261217090300 +0800" stop="20261217092500 +0800" channel="MOONBUGKIDS"><title lang="zh">Gecko's Garage</title><desc lang="zh">It&amp;#x27;s Baby Bus Mayhem! Baby Truck and Molly learn to share, a magic show goes wrong and Weasel cheats in a football match.</desc>
   </programme>
   <programme start="20261217092500 +0800" stop="20261217095700 +0800" channel="MOONBUGKIDS"><title lang="zh">Lellobee City Farm</title><desc lang="zh">It&amp;#x27;s time for singing fun! Learn your ABCs, wash your hands before you eat and get ready for a sleepover at Grandma Mei&amp;#x27;s house.</desc>
@@ -7565,6 +7583,8 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   <programme start="20261217102500 +0800" stop="20261217105800 +0800" channel="MOONBUGKIDS"><title lang="zh">CoComelon</title><desc lang="zh">The musical adventures never end! Join JJ and his friends as they find a song for every moment, from playing with animals to learning.</desc>
   </programme>
   <programme start="20261217105800 +0800" stop="20261217112600 +0800" channel="MOONBUGKIDS"><title lang="zh">CoComelon</title><desc lang="zh">The musical adventures never end! Join JJ and his friends as they find a song for every moment, from playing with animals to learning.</desc>
+  </programme>
+  <programme start="20261217105800 +0800" stop="20261217190000 +0800" channel="MOONBUGKIDS"><title lang="zh">Moonbug</title>
   </programme>
   <programme start="20261217112600 +0800" stop="20261217115600 +0800" channel="MOONBUGKIDS"><title lang="zh">CoComelon</title><desc lang="zh">The musical adventures never end! Join JJ and his friends as they find a song for every moment, from playing with animals to learning.</desc>
   </programme>
@@ -8701,41 +8721,17 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217000000 +0800" stop="20261217010947 +0800" channel="NewTV精品体育"><title lang="zh">25-26赛季NBA季后赛5月29日：雷霆VS马刺</title>
   </programme>
+  <programme start="20261217000000 +0800" stop="20261217000001 +0800" channel="NewTV精品体育"><title lang="zh">25-26赛季NBA季后赛5月29日：雷霆VS马刺</title>
+  </programme>
   <programme start="20261217000001 +0800" stop="20261217010947 +0800" channel="NewTV精品体育"><title lang="zh">25-26赛季NBA季后赛5月29日：雷霆VS马刺</title>
   </programme>
   <programme start="20261217000001 +0800" stop="20261217002605 +0800" channel="NewTV精品萌宠"><title lang="zh">04_快速成长</title><desc>《快速成长》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261217000000 +0800" stop="20261217002500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">魔法獸醫與奇幻萌寵 第1季(普)</title><desc>《魔法獸醫與奇幻萌寵》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  <programme start="20261217000000 +0800" stop="20261217002500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">魔法獸醫與奇幻萌寵 第1季(普)</title><desc lang="zh">《魔法獸醫與奇幻萌寵》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
-  <programme start="20261217002500 +0800" stop="20261217005000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">藍色小腳印與你(普)</title><desc>《藍色小腳印與你》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  <programme start="20261217042000 +0800" stop="20261217044000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc lang="zh">《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
-  <programme start="20261217005000 +0800" stop="20261217011000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
-  </programme>
-  <programme start="20261217011000 +0800" stop="20261217013500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
-  </programme>
-  <programme start="20261217013500 +0800" stop="20261217015500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
-  </programme>
-  <programme start="20261217015500 +0800" stop="20261217022000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">旋風戰車隊(普)</title><desc>《旋風戰車隊》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
-  </programme>
-  <programme start="20261217022000 +0800" stop="20261217024500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">星際小恐龍提姆(普)</title><desc>《星際小恐龍提姆》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
-  </programme>
-  <programme start="20261217024500 +0800" stop="20261217031000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
-  </programme>
-  <programme start="20261217031000 +0800" stop="20261217033000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
-  </programme>
-  <programme start="20261217033000 +0800" stop="20261217035500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
-  </programme>
-  <programme start="20261217035500 +0800" stop="20261217042000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
-  </programme>
-  <programme start="20261217042000 +0800" stop="20261217044000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
-  </programme>
-  <programme start="20261217044000 +0800" stop="20261217050500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
-  </programme>
-  <programme start="20261217050500 +0800" stop="20261217052500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
-  </programme>
-  <programme start="20261217052500 +0800" stop="20261217055000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">聖提亞哥的海洋冒險(普)</title><desc>《聖提亞哥的海洋冒險》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
-  </programme>
-  <programme start="20261217055000 +0800" stop="20261217061500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">聖提亞哥的海洋冒險(普)</title><desc>《聖提亞哥的海洋冒險》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  <programme start="20261217050500 +0800" stop="20261217052500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc lang="zh">《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
   <programme start="20261217061500 +0800" stop="20261217063000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">藍色小腳印與你(普)</title><desc>《藍色小腳印與你》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
   </programme>
@@ -8765,7 +8761,89 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217073000 +0800" stop="20261217075000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">Dora(普)</title><desc>《Dora》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
-  <programme start="20261217075000 +0800" stop="20261217080000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">Dora(普)</title><desc>《Dora》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  <programme start="20261217073000 +0800" stop="20261217154000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217075000 +0800" stop="20261217080000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">Dora(普)</title><desc lang="zh">《Dora》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217082500 +0800" stop="20261217084500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217084500 +0800" stop="20261217090000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217090000 +0800" stop="20261217092000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217092000 +0800" stop="20261217093000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217093000 +0800" stop="20261217095000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217095000 +0800" stop="20261217100500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217100500 +0800" stop="20261217102500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">聖提亞哥的海洋冒險(普)</title><desc>《聖提亞哥的海洋冒險》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217102500 +0800" stop="20261217103000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217103000 +0800" stop="20261217103500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217103500 +0800" stop="20261217104000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217104000 +0800" stop="20261217104500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217104500 +0800" stop="20261217110500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217110500 +0800" stop="20261217112000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217112000 +0800" stop="20261217114000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217114000 +0800" stop="20261217115500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217115500 +0800" stop="20261217121500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217124000 +0800" stop="20261217130000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">Dora(普)</title><desc>《Dora》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217132500 +0800" stop="20261217134500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217134500 +0800" stop="20261217141000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217160000 +0800" stop="20261217162500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217162500 +0800" stop="20261217165000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217165000 +0800" stop="20261217171000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">無敵鹿戰隊(普)</title><desc>《無敵鹿戰隊》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217171000 +0800" stop="20261217173500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">藍色小腳印與你(普)</title><desc>《藍色小腳印與你》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261217173500 +0800" stop="20261217175500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">魔法獸醫與奇幻萌寵 第1季(普)</title><desc>《魔法獸醫與奇幻萌寵》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217175500 +0800" stop="20261217182000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217182000 +0800" stop="20261217184000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217184000 +0800" stop="20261217190500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">Dora(普)</title><desc>《Dora》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217190500 +0800" stop="20261217192500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">藍色小腳印與你(普)</title><desc>《藍色小腳印與你》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261217192500 +0800" stop="20261217195000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217195000 +0800" stop="20261217201500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217201500 +0800" stop="20261217203500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217203500 +0800" stop="20261217210000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">星際小恐龍提姆(普)</title><desc>《星際小恐龍提姆》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217212000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">星際小恐龍提姆(普)</title><desc>《星際小恐龍提姆》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217212000 +0800" stop="20261217214500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">星際小恐龍提姆(普)</title><desc>《星際小恐龍提姆》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217214500 +0800" stop="20261217221000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217221000 +0800" stop="20261217223000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217223000 +0800" stop="20261217225500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217225500 +0800" stop="20261217231500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217231500 +0800" stop="20261217234000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">聖提亞哥的海洋冒險(普)</title><desc>《聖提亞哥的海洋冒險》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261217234000 +0800" stop="20261218000000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">Dora(普)</title><desc>《Dora》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
   <programme start="20261217020000 +0800" stop="20261217040000 +0800" channel="Now Sports 647"><title lang="zh">請留意下場播映賽事</title><desc>《請留意下場播映賽事》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
@@ -8900,6 +8978,8 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   <programme start="20261217083000 +0800" stop="20261217092500 +0800" channel="ROCK Action"><title lang="zh">八惡人</title><desc lang="zh">昆汀・塔倫提諾第八部作品,背景設定於寒冷的懷俄明州,八名陌生人——包括兩名賞金獵人與一名通緝犯——在暴風雪中被迫聚在一起,對抗天候,也彼此對立.</desc>
   </programme>
   <programme start="20261217092500 +0800" stop="20261217180000 +0800" channel="ROCK Action"><title lang="zh">替身殺手</title><desc lang="zh">為了換取家人在北京的平安,一名殺手接下地下世界大佬的任務,了結與一名警察之間的致命恩怨.</desc>
+  </programme>
+  <programme start="20261217092500 +0800" stop="20261217180000 +0800" channel="ROCK Action"><title lang="zh">The Replacement Killers</title><desc lang="zh">In exchange for his family's safety in Beijing, an assassin takes a job with a powerful underworld figure to settle a deadly vendetta against a police officer.</desc>
   </programme>
   <programme start="20261217111500 +0800" stop="20261217125000 +0800" channel="ROCK Action"><title lang="zh">1997衝出封鎖線</title><desc lang="zh">(1997) 在一場秘密任務失敗後,一名士兵幸運逃脫,卻不得不將摯友留在敵人手中。一年後,他冒著失去一切的風險,展開了一場扣人心弦的單槍匹馬救援行動!由湯瑪斯·伊恩·格里菲斯(Thomas Ian Griffith)主演,這是一部充滿爆發力與腎上腺素飆升的終極忠誠傳奇。</desc>
   </programme>
@@ -11642,6 +11722,10 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217234500 +0800" stop="20261218011500 +0800" channel="myTV SUPER 18台"><title lang="zh">睇排位 做功課</title><desc lang="zh">與觀眾一同為賽日做準備, 看清排位形勢、人馬配搭、馬匹配備變動, 並同時參考馬匹過去陣上走勢或近期試閘表現, 以掌握馬匹實力、了解賽事, 助計算馬匹的勝算機會。</desc>
   </programme>
+  <programme start="20261217005000 +0800" stop="20261217023500 +0800" channel="tvN"><title lang="zh">姐姐們的產地直送2:1</title><desc lang="zh">＜姐姐們的產地直送＞以第二季回歸！林智妍與李宰旭將加入陣容，探索韓國海岸並品嚐當地獨特美食。</desc>
+  </programme>
+  <programme start="20261217023500 +0800" stop="20261217043000 +0800" channel="tvN"><title lang="zh">只是異性朋友:2</title><desc lang="zh">節目邀請相識多年的演藝圈好友結伴出遊。在不受拘束的放鬆旅行中，老友們將展現私下最真實的默契與互動，暢聊生活大小事，帶領觀眾一窺他們最自然、有趣的友誼時光。</desc>
+  </programme>
   <programme start="20261217043000 +0800" stop="20261217053000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班:7</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎，但扣稅後不足以支撐退休，他決定繼續上班，將獎金視為心靈保險，以無所畏懼的新態度反擊職場。</desc>
   </programme>
   <programme start="20261217043000 +0800" stop="20261217053000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班 #7</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎,但扣稅後不足以支撐退休,他決定繼續上班,將獎金視為心靈保險,以無所畏懼的新態度反擊職場.</desc>
@@ -11656,13 +11740,19 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217053000 +0800" stop="20261217140000 +0800" channel="tvN"><title lang="zh">鄉村魔髮師2 #2</title><desc lang="zh">人氣理髮廳第二季強勢回歸!國家級理髮師朴寶劍攜手美甲師李相二與特別嘉賓,在海岸城市統營為鄉親帶來更升級的造型、滿滿的笑聲與最暖心的陪伴!</desc>
   </programme>
+  <programme start="20261217053000 +0800" stop="20261217140000 +0800" channel="tvN"><title lang="zh">The Village Barber</title><desc>《總統的理髮師 The President's …》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
   <programme start="20261217080000 +0800" stop="20261217091500 +0800" channel="tvN"><title lang="zh">未婚男女的效率戀愛:7</title><desc lang="zh">改編自同名網路漫畫，講述一名決心投入愛情的女子，在相親過程中遇見兩位魅力截然不同的男子，在被吸引與動搖之間找尋真愛的過程。</desc>
   </programme>
   <programme start="20261217080000 +0800" stop="20261217091500 +0800" channel="tvN"><title lang="zh">未婚男女的效率戀愛 #7</title><desc lang="zh">改編自同名網路漫畫,講述一名決心投入愛情的女子,在相親過程中遇見兩位魅力截然不同的男子,在被吸引與動搖之間找尋真愛的過程.</desc>
   </programme>
+  <programme start="20261217080000 +0800" stop="20261217091500 +0800" channel="tvN"><title lang="zh">Practical Guide To Love</title><desc>《Practical Guide To Love》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
   <programme start="20261217091500 +0800" stop="20261217103000 +0800" channel="tvN"><title lang="zh">未婚男女的效率戀愛:8</title><desc lang="zh">改編自同名網路漫畫，講述一名決心投入愛情的女子，在相親過程中遇見兩位魅力截然不同的男子，在被吸引與動搖之間找尋真愛的過程。</desc>
   </programme>
   <programme start="20261217091500 +0800" stop="20261217103000 +0800" channel="tvN"><title lang="zh">未婚男女的效率戀愛 #8</title><desc lang="zh">改編自同名網路漫畫,講述一名決心投入愛情的女子,在相親過程中遇見兩位魅力截然不同的男子,在被吸引與動搖之間找尋真愛的過程.</desc>
+  </programme>
+  <programme start="20261217091500 +0800" stop="20261217103000 +0800" channel="tvN"><title lang="zh">Practical Guide To Love</title><desc>《Practical Guide To Love》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261217103000 +0800" stop="20261217113000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班:7</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎，但扣稅後不足以支撐退休，他決定繼續上班，將獎金視為心靈保險，以無所畏懼的新態度反擊職場。</desc>
   </programme>
@@ -11670,43 +11760,75 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217103000 +0800" stop="20261217190000 +0800" channel="tvN"><title lang="zh">大富翁世界旅行4 #6</title><desc lang="zh">三位旅遊創作者透過擲骰子決定環遊世界的命運,並以「影展」為概念拍攝不同電影風格的旅遊紀錄,共同角逐「金雲獎」最高榮譽.</desc>
   </programme>
+  <programme start="20261217103000 +0800" stop="20261217113000 +0800" channel="tvN"><title lang="zh">The Ordinary Jackpot</title>
+  </programme>
+  <programme start="20261217103000 +0800" stop="20261217190000 +0800" channel="tvN"><title lang="zh">World Dice Tour</title><desc>《World Dice Tour》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261217113000 +0800" stop="20261217123000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班:8</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎，但扣稅後不足以支撐退休，他決定繼續上班，將獎金視為心靈保險，以無所畏懼的新態度反擊職場。</desc>
   </programme>
   <programme start="20261217113000 +0800" stop="20261217123000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班 #8</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎,但扣稅後不足以支撐退休,他決定繼續上班,將獎金視為心靈保險,以無所畏懼的新態度反擊職場.</desc>
   </programme>
+  <programme start="20261217113000 +0800" stop="20261217123000 +0800" channel="tvN"><title lang="zh">The Ordinary Jackpot</title>
+  </programme>
   <programme start="20261217140000 +0800" stop="20261217155000 +0800" channel="tvN"><title lang="zh">帳篷外是歐洲 : 意大利篇 #9</title><desc lang="zh">露營老手羅美蘭將帶領三名新手郭善英、李主儐及李世榮展開一場浪漫的露營之旅,走訪意大利不為人知的美景.</desc>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217155000 +0800" channel="tvN"><title lang="zh">Europe Outside: Italy</title><desc>《Europe Outside: Italy》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261217155000 +0800" stop="20261217165000 +0800" channel="tvN"><title lang="zh">慢遊韓國鄉村:8</title><desc lang="zh">演員具本承帶大家慢遊江畔的韓國鄉村，感受當地的溫暖和純淨，並展示沿江村莊的歷史與風土人情 。</desc>
   </programme>
   <programme start="20261217155000 +0800" stop="20261217165000 +0800" channel="tvN"><title lang="zh">慢遊韓國鄉村 #8</title><desc lang="zh">演員具本承帶大家慢遊江畔的韓國鄉村,感受當地的溫暖和純淨,並展示沿江村莊的歷史與風土人情 .</desc>
   </programme>
+  <programme start="20261217155000 +0800" stop="20261217165000 +0800" channel="tvN"><title lang="zh">Walking Through Village</title>
+  </programme>
   <programme start="20261217165000 +0800" stop="20261217190000 +0800" channel="tvN"><title lang="zh">大富翁世界旅行4:6</title><desc lang="zh">三位旅遊創作者透過擲骰子決定環遊世界的命運，並以「影展」為概念拍攝不同電影風格的旅遊紀錄，共同角逐「金雲獎」最高榮譽。</desc>
   </programme>
   <programme start="20261217165000 +0800" stop="20261218012500 +0800" channel="tvN"><title lang="zh">帳篷外是歐洲 : 意大利篇 #9</title><desc lang="zh">露營老手羅美蘭將帶領三名新手郭善英、李主儐及李世榮展開一場浪漫的露營之旅,走訪意大利不為人知的美景.</desc>
+  </programme>
+  <programme start="20261217165000 +0800" stop="20261218012500 +0800" channel="tvN"><title lang="zh">Europe Outside: Italy</title><desc>《Europe Outside: Italy》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261217190000 +0800" stop="20261217200000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班:8</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎，但扣稅後不足以支撐退休，他決定繼續上班，將獎金視為心靈保險，以無所畏懼的新態度反擊職場。</desc>
   </programme>
   <programme start="20261217190000 +0800" stop="20261217200000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班 #8</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎,但扣稅後不足以支撐退休,他決定繼續上班,將獎金視為心靈保險,以無所畏懼的新態度反擊職場.</desc>
   </programme>
+  <programme start="20261217190000 +0800" stop="20261217200000 +0800" channel="tvN"><title lang="zh">The Ordinary Jackpot</title>
+  </programme>
   <programme start="20261217200000 +0800" stop="20261217215000 +0800" channel="tvN"><title lang="zh">只是異性朋友:2</title><desc lang="zh">節目邀請相識多年的演藝圈好友結伴出遊。在不受拘束的放鬆旅行中，老友們將展現私下最真實的默契與互動，暢聊生活大小事，帶領觀眾一窺他們最自然、有趣的友誼時光。</desc>
   </programme>
   <programme start="20261217200000 +0800" stop="20261217215000 +0800" channel="tvN"><title lang="zh">只是異性朋友 #2</title><desc lang="zh">節目邀請相識多年的演藝圈好友結伴出遊.在不受拘束的放鬆旅行中,老友們將展現私下最真實的默契與互動,暢聊生活大小事,帶領觀眾一窺他們最自然、有趣的友誼時光.</desc>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217215000 +0800" channel="tvN"><title lang="zh">Just Human Friends</title>
   </programme>
   <programme start="20261217215000 +0800" stop="20261217233000 +0800" channel="tvN"><title lang="zh">姐姐們的產地直送2:1</title><desc lang="zh">＜姐姐們的產地直送＞以第二季回歸！林智妍與李宰旭將加入陣容，探索韓國海岸並品嚐當地獨特美食。</desc>
   </programme>
   <programme start="20261217215000 +0800" stop="20261217233000 +0800" channel="tvN"><title lang="zh">姐姐們的產地直送2 #1</title><desc lang="zh">姐姐們的產地直送以第二季回歸!林智妍與李宰旭將加入陣容,探索韓國海岸並品嚐當地獨特美食.</desc>
   </programme>
+  <programme start="20261217215000 +0800" stop="20261217233000 +0800" channel="tvN"><title lang="zh">Fresh Off The Sea</title><desc>《承諾大海的老師 The Teacher Who…》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
   <programme start="20261217233000 +0800" stop="20261218012500 +0800" channel="tvN"><title lang="zh">帳篷外是歐洲 - 意大利篇:9</title><desc lang="zh">露營老手羅美蘭將帶領三名新手郭善英、李主儐及李世榮展開一場浪漫的露營之旅，走訪意大利不為人知的美景。</desc>
   </programme>
   <programme start="20261217014500 +0800" stop="20261217030000 +0800" channel="wedotv Movies"><title lang="zh">外星生命(普)</title>
   </programme>
-  <programme start="20261217030000 +0800" stop="20261217044500 +0800" channel="wedotv Movies"><title lang="zh">特斯拉(護)</title>
+  <programme start="20261217030000 +0800" stop="20261217111000 +0800" channel="wedotv Movies"><title lang="zh">血薄荷(輔12)</title><desc>《血薄荷(輔12)》是一部电影类节目，围绕一部影片展开放映，内容涵盖剧情、动作或情感等不同题材。</desc>
   </programme>
   <programme start="20261217044500 +0800" stop="20261217061500 +0800" channel="wedotv Movies"><title lang="zh">彭伯利莊園(普)</title>
   </programme>
   <programme start="20261217061500 +0800" stop="20261217075000 +0800" channel="wedotv Movies"><title lang="zh">煞到妳，背叛他(輔12)</title><desc>《煞到妳，背叛他(輔12)》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261217075000 +0800" stop="20261217080000 +0800" channel="wedotv Movies"><title lang="zh">惡業(輔12)</title>
+  </programme>
+  <programme start="20261217111000 +0800" stop="20261217123500 +0800" channel="wedotv Movies"><title lang="zh">野牛皮亡命記(輔12)</title><desc>《野牛皮亡命記(輔12)》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217123500 +0800" stop="20261217140000 +0800" channel="wedotv Movies"><title lang="zh">惡靈奶奶(輔12)</title>
+  </programme>
+  <programme start="20261217173000 +0800" stop="20261217190000 +0800" channel="wedotv Movies"><title lang="zh">驚魂稻草人(護)</title><desc>《驚魂稻草人(護)》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217203500 +0800" channel="wedotv Movies"><title lang="zh">愛情經濟學(普)</title><desc>《愛情經濟學(首播)》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  </programme>
+  <programme start="20261217203500 +0800" stop="20261217220500 +0800" channel="wedotv Movies"><title lang="zh">致命知情人(護)</title><desc>《致命知情人 What The Nanny Saw》是一部影片，通过镜头语言与人物表演讲述相对完整的故事，属于电影类影视内容。</desc>
+  </programme>
+  <programme start="20261217220500 +0800" stop="20261217235000 +0800" channel="wedotv Movies"><title lang="zh">西遊記女兒國(護)</title><desc>《西遊記女兒國(護)》是一档生活体验节目，围绕饮食、旅行或地域文化展开，为观众提供生活与出行参考。</desc>
+  </programme>
+  <programme start="20261217235000 +0800" stop="20261218014000 +0800" channel="wedotv Movies"><title lang="zh">青春拉拉手(普)</title>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217004000 +0800" channel="三沙卫视"><title lang="zh">电影时间</title><desc lang="zh">此时段播出电影。</desc>
   </programme>
@@ -17852,6 +17974,8 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217073000 +0800" stop="20261217080000 +0800" channel="博斯高球1台"><title lang="zh">美巡焦點</title><desc lang="zh">美巡焦點</desc>
   </programme>
+  <programme start="20261217080000 +0800" stop="20261217123000 +0800" channel="博斯高球1台"><title lang="zh">2026 歐巡 阿布達比錦標賽 第三天(普)</title><desc>《2026 歐巡 阿布達比錦標賽 第三天》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  </programme>
   <programme start="20261217080000 +0800" stop="20261217093000 +0800" channel="博斯高球1台"><title lang="zh">LIVE 2026 PGA 夜間高球對抗賽(普)</title><desc lang="zh">《2026 FIFA U17世界盃™ LIVE》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
   <programme start="20261217110000 +0800" stop="20261217120000 +0800" channel="博斯高球1台"><title lang="zh">LIVE 2026 PGA 夜間高球對抗賽(普)</title><desc lang="zh">《2026 FIFA U17世界盃™ LIVE》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
@@ -17867,6 +17991,10 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   <programme start="20261217180000 +0800" stop="20261217190000 +0800" channel="博斯高球1台"><title lang="zh">2026 PGA總統盃官方紀錄片</title><desc lang="zh">2026 PGA總統盃官方紀錄片</desc>
   </programme>
   <programme start="20261217190000 +0800" stop="20261218053000 +0800" channel="博斯高球1台"><title lang="zh">LIVE2027 歐巡模里西斯公開賽 第一天</title><desc lang="zh">LIVE2027 歐巡模里西斯公開賽 第一天</desc>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217210000 +0800" channel="博斯高球1台"><title lang="zh">2026 PGA 總統盃官方紀錄片(普)</title><desc>《2026 PGA高球系列賽 總統盃官方紀錄片》是一档纪录纪实类节目，以真实人物、自然风貌或社会话题为素材，记录生活与时代的不同侧面。</desc>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261218000000 +0800" channel="博斯高球1台"><title lang="zh">2026 PGA 正大聯合邀請賽 第三天(普)</title><desc>《2026 PGA 正大聯合邀請賽 第三天》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217020000 +0800" channel="博斯魅力台"><title lang="zh">2026瓜達拉哈拉女網賽8強KOS vs SAM(普)</title><desc>《2026瓜達拉哈拉女網賽8強KOS vs SAM》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
@@ -20320,6 +20448,8 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217000000 +0800" stop="20261217003000 +0800" channel="天元围棋"><title lang="zh">摆谱</title><desc lang="zh">在与业余棋手摆谱的过程中，传道解惑，对恶手和俗手进行彻底的革命。</desc>
   </programme>
+  <programme start="20261217000000 +0800" stop="20261217002500 +0800" channel="天元围棋"><title lang="zh">摆谱</title><desc lang="zh">在与业余棋手摆谱的过程中，传道解惑，对恶手和俗手进行彻底的革命。</desc>
+  </programme>
   <programme start="20261217002500 +0800" stop="20261217003000 +0800" channel="天元围棋"><title lang="zh">宣传包</title><desc>《宣传包》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261217003000 +0800" stop="20261217023500 +0800" channel="天元围棋"><title lang="zh">赛事精选   2026年围甲联赛第12轮</title><desc>《赛事精选 2026年围甲联赛第12轮》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
@@ -20900,11 +21030,9 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217233000 +0800" stop="20261218000000 +0800" channel="太原百姓"><title lang="zh">第一房产</title><desc>《第一房产》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
   </programme>
-  <programme start="20261217000000 +0800" stop="20261217003000 +0800" channel="好消息"><title lang="zh">健康新煮流</title><desc>《健康新煮流》是一档健康服务节目，通过专家讲解和案例介绍普及防病保健知识，服务日常健康需求。</desc>
+  <programme start="20261217000000 +0800" stop="20261217003000 +0800" channel="好消息"><title lang="zh">健康新煮流</title><desc lang="zh">《健康新煮流》是一档健康服务节目，通过专家讲解和案例介绍普及防病保健知识，服务日常健康需求。</desc>
   </programme>
-  <programme start="20261217003000 +0800" stop="20261217010000 +0800" channel="好消息"><title lang="zh">愛＋好醫生</title><desc>《愛＋好醫生》是一档健康养生类节目，介绍疾病预防、日常保健与科学饮食等知识，倡导健康生活方式。</desc>
-  </programme>
-  <programme start="20261217010000 +0800" stop="20261217013000 +0800" channel="好消息"><title lang="zh">大家說英語</title><desc>《大家說英語》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
+  <programme start="20261217010000 +0800" stop="20261217013000 +0800" channel="好消息"><title lang="zh">大家說英語</title><desc lang="zh">《大家說英語》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
   </programme>
   <programme start="20261217013000 +0800" stop="20261217014500 +0800" channel="好消息"><title lang="zh">小珍珠與阿達叔叔</title><desc>《小珍珠與阿達叔叔》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
@@ -20912,25 +21040,71 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217020000 +0800" stop="20261217023000 +0800" channel="好消息"><title lang="zh">福氣人生</title><desc>《福氣人生》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261217023000 +0800" stop="20261217030000 +0800" channel="好消息"><title lang="zh">健康新煮流</title><desc>《健康新煮流》是一档健康服务节目，通过专家讲解和案例介绍普及防病保健知识，服务日常健康需求。</desc>
+  <programme start="20261217023000 +0800" stop="20261217030000 +0800" channel="好消息"><title lang="zh">健康新煮流</title><desc lang="zh">《健康新煮流》是一档健康服务节目，通过专家讲解和案例介绍普及防病保健知识，服务日常健康需求。</desc>
   </programme>
   <programme start="20261217030000 +0800" stop="20261217031500 +0800" channel="好消息"><title lang="zh">共享觀點</title><desc>《共享觀點》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261217031500 +0800" stop="20261217033000 +0800" channel="好消息"><title lang="zh">共享觀點</title><desc>《共享觀點》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261217033000 +0800" stop="20261217040000 +0800" channel="好消息"><title lang="zh">愛＋好醫生</title><desc>《愛＋好醫生》是一档健康养生类节目，介绍疾病预防、日常保健与科学饮食等知识，倡导健康生活方式。</desc>
+  <programme start="20261217033000 +0800" stop="20261217040000 +0800" channel="好消息"><title lang="zh">愛＋好醫生</title><desc lang="zh">《愛＋好醫生》是一档健康养生类节目，介绍疾病预防、日常保健与科学饮食等知识，倡导健康生活方式。</desc>
   </programme>
-  <programme start="20261217040000 +0800" stop="20261217045000 +0800" channel="好消息"><title lang="zh">家庭８點檔轉轉發現愛</title><desc>《家庭８點檔轉轉發現愛》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  <programme start="20261217040000 +0800" stop="20261217045000 +0800" channel="好消息"><title lang="zh">家庭８點檔轉轉發現愛</title><desc lang="zh">《家庭８點檔轉轉發現愛》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
   </programme>
   <programme start="20261217045000 +0800" stop="20261217050000 +0800" channel="好消息"><title lang="zh">機智青年生活</title><desc>《機智青年生活》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261217050000 +0800" stop="20261217050500 +0800" channel="好消息"><title lang="zh">遇見祝福</title><desc>《遇見祝福》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261217050000 +0800" stop="20261217050500 +0800" channel="好消息"><title lang="zh">遇見祝福</title><desc lang="zh">《遇見祝福》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261217050500 +0800" stop="20261217060000 +0800" channel="好消息"><title lang="zh">真情部落格</title><desc>《真情部落格》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261217050500 +0800" stop="20261217133000 +0800" channel="好消息"><title lang="zh">禱告大軍迎接復興</title><desc>《禱告大軍迎接復興》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="好消息"><title lang="zh">如何聽見神的聲音</title><desc>《如何聽見神的聲音》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261217083000 +0800" stop="20261217083500 +0800" channel="好消息"><title lang="zh">遇見祝福</title><desc>《遇見祝福》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261217070000 +0800" stop="20261217080000 +0800" channel="好消息"><title lang="zh">與天使有約</title><desc>《與天使有約》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261217100000 +0800" stop="20261217100500 +0800" channel="好消息"><title lang="zh">恩典365</title><desc>《恩典》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261217100500 +0800" stop="20261217103000 +0800" channel="好消息"><title lang="zh">經典音樂河</title><desc>《經典音樂河》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261217133000 +0800" stop="20261217140000 +0800" channel="好消息"><title lang="zh">空中聖經學院</title><desc>《空中聖經學院》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217141200 +0800" channel="好消息"><title lang="zh">來 跳讚美操</title><desc>《來 跳讚美操》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217141200 +0800" stop="20261217142500 +0800" channel="好消息"><title lang="zh">來 跳讚美操</title><desc>《來 跳讚美操》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217142500 +0800" stop="20261217143000 +0800" channel="好消息"><title lang="zh">恩典365</title><desc>《恩典》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261217143000 +0800" stop="20261217150000 +0800" channel="好消息"><title lang="zh">陸可鐸時間</title><desc>《陸可鐸時間》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217150000 +0800" stop="20261217153000 +0800" channel="好消息"><title lang="zh">禱告大軍迎接復興</title><desc>《禱告大軍迎接復興》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217153000 +0800" stop="20261217160000 +0800" channel="好消息"><title lang="zh">空中主日學</title><desc>《空中主日學》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217160000 +0800" stop="20261217163000 +0800" channel="好消息"><title lang="zh">禱告大軍迎接復興</title><desc>《禱告大軍迎接復興》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217163000 +0800" stop="20261217170000 +0800" channel="好消息"><title lang="zh">救恩之光(雙語)</title><desc>《救恩之光》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261217170000 +0800" stop="20261217170500 +0800" channel="好消息"><title lang="zh">遇見祝福</title><desc>《遇見祝福》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217170500 +0800" stop="20261217180000 +0800" channel="好消息"><title lang="zh">真情部落格</title><desc>《真情部落格》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217185000 +0800" channel="好消息"><title lang="zh">家庭８點檔轉轉發現愛</title><desc>《家庭８點檔轉轉發現愛》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261217185000 +0800" stop="20261217190000 +0800" channel="好消息"><title lang="zh">機智青年生活</title><desc>《機智青年生活》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217193000 +0800" channel="好消息"><title lang="zh">愛＋好醫生</title><desc>《愛＋好醫生》是一档健康养生类节目，介绍疾病预防、日常保健与科学饮食等知识，倡导健康生活方式。</desc>
+  </programme>
+  <programme start="20261217193000 +0800" stop="20261217200000 +0800" channel="好消息"><title lang="zh">天堂敬拜</title><desc>《天堂敬拜》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217203000 +0800" channel="好消息"><title lang="zh">福氣人生</title><desc>《福氣人生》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217203000 +0800" stop="20261217210000 +0800" channel="好消息"><title lang="zh">國度視野-好消息會客室</title><desc>《國度視野-好消息會客室》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217210500 +0800" channel="好消息"><title lang="zh">遇見祝福</title><desc>《遇見祝福》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217210500 +0800" stop="20261217220000 +0800" channel="好消息"><title lang="zh">真情部落格</title><desc>《真情部落格》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217220000 +0800" stop="20261217225000 +0800" channel="好消息"><title lang="zh">家庭８點檔轉轉發現愛</title><desc>《家庭８點檔轉轉發現愛》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261217225000 +0800" stop="20261217230000 +0800" channel="好消息"><title lang="zh">愛我們的家</title><desc>《愛我們的家》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261218000000 +0800" channel="好消息"><title lang="zh">頌泉心靈醫治特會</title><desc>《頌泉心靈醫治特會》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261217062900 +0800" stop="20261217070000 +0800" channel="威海新闻"><title lang="zh">重播希望的田野</title><desc>《重播希望的田野》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
@@ -21054,13 +21228,15 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217000000 +0800" stop="20261217002000 +0800" channel="宁夏卫视"><title lang="zh">百年巨匠:中医篇-汪逢春</title><desc lang="zh">我国第一部大规模、全方位拍摄制作的关于20世纪画坛巨匠、艺苑大师、文坛泰斗的大型人物传记纪录片。系统记录齐白石、黄宾虹、徐悲鸿、张大千等数十位文学艺术领域杰出代表的人生历程，分为美术篇、书法篇、文学篇、京剧篇、话剧篇、音乐篇等多个篇章，通过大量原作、原物、原址的全方位拍摄和亲友、当事人的叙述，还原巨匠本色与大师形象。</desc>
   </programme>
-  <programme start="20261217002000 +0800" stop="20261217004500 +0800" channel="宁夏卫视"><title lang="zh">周末旅行家</title><desc>《周末旅行家》是一档美食生活类节目，围绕食材、烹饪方法与地方饮食文化展开，呈现日常饮食的多样面貌。</desc>
+  <programme start="20261217002000 +0800" stop="20261217004500 +0800" channel="宁夏卫视"><title lang="zh">周末旅行家</title><desc lang="zh">《周末旅行家》是一档美食生活类节目，围绕食材、烹饪方法与地方饮食文化展开，呈现日常饮食的多样面貌。</desc>
   </programme>
   <programme start="20261217004500 +0800" stop="20261217010000 +0800" channel="宁夏卫视"><title lang="zh">百年巨匠:中医篇-汪逢春</title><desc lang="zh">我国第一部大规模、全方位拍摄制作的关于20世纪画坛巨匠、艺苑大师、文坛泰斗的大型人物传记纪录片。系统记录齐白石、黄宾虹、徐悲鸿、张大千等数十位文学艺术领域杰出代表的人生历程，分为美术篇、书法篇、文学篇、京剧篇、话剧篇、音乐篇等多个篇章，通过大量原作、原物、原址的全方位拍摄和亲友、当事人的叙述，还原巨匠本色与大师形象。</desc>
   </programme>
-  <programme start="20261217013300 +0800" stop="20261217020000 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217010000 +0800" stop="20261217013300 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
-  <programme start="20261217020000 +0800" stop="20261217023500 +0800" channel="宁夏卫视"><title lang="zh">静屏</title><desc>电视台播出信号中断或节目切换间隙出现的静态画面，通常包含频道标识、节目预告或公益宣传内容，用于填补播出空档、确保信号不中断。在数字化播出系统中，静屏也被用作设备调试、信号测试或应急备播画面。</desc>
+  <programme start="20261217013300 +0800" stop="20261217020000 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  </programme>
+  <programme start="20261217020000 +0800" stop="20261217023500 +0800" channel="宁夏卫视"><title lang="zh">静屏</title><desc lang="zh">电视台播出信号中断或节目切换间隙出现的静态画面，通常包含频道标识、节目预告或公益宣传内容，用于填补播出空档、确保信号不中断。在数字化播出系统中，静屏也被用作设备调试、信号测试或应急备播画面。</desc>
   </programme>
   <programme start="20261217023500 +0800" stop="20261217040000 +0800" channel="宁夏卫视"><title lang="zh">记住乡愁9</title><desc lang="zh">《记住乡愁》是一档文化纪实节目，围绕传统村落与乡土文化展开记录，呈现地方人文风貌。</desc>
   </programme>
@@ -21070,9 +21246,9 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217043500 +0800" stop="20261217052300 +0800" channel="宁夏卫视"><title lang="zh">平凡的世界(34)</title><desc lang="zh">《平凡的世界》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
   </programme>
-  <programme start="20261217052300 +0800" stop="20261217055000 +0800" channel="宁夏卫视"><title lang="zh">静屏</title><desc>电视台播出信号中断或节目切换间隙出现的静态画面，通常包含频道标识、节目预告或公益宣传内容，用于填补播出空档、确保信号不中断。在数字化播出系统中，静屏也被用作设备调试、信号测试或应急备播画面。</desc>
+  <programme start="20261217052300 +0800" stop="20261217055000 +0800" channel="宁夏卫视"><title lang="zh">静屏</title><desc lang="zh">电视台播出信号中断或节目切换间隙出现的静态画面，通常包含频道标识、节目预告或公益宣传内容，用于填补播出空档、确保信号不中断。在数字化播出系统中，静屏也被用作设备调试、信号测试或应急备播画面。</desc>
   </programme>
-  <programme start="20261217055000 +0800" stop="20261217060900 +0800" channel="宁夏卫视"><title lang="zh">纪录片</title><desc>以真实生活为创作素材，以真人真事为表现对象，通过非虚构的艺术手法，对现实进行观察、记录与思考的影视作品形式。纪录片涵盖自然地理、人文历史、社会现实、科技探索等多元题材，兼具纪实性、思想性与艺术性，是记录时代变迁、传承文化记忆的重要载体。</desc>
+  <programme start="20261217055000 +0800" stop="20261217060900 +0800" channel="宁夏卫视"><title lang="zh">纪录片</title><desc lang="zh">以真实生活为创作素材，以真人真事为表现对象，通过非虚构的艺术手法，对现实进行观察、记录与思考的影视作品形式。纪录片涵盖自然地理、人文历史、社会现实、科技探索等多元题材，兼具纪实性、思想性与艺术性，是记录时代变迁、传承文化记忆的重要载体。</desc>
   </programme>
   <programme start="20261217060900 +0800" stop="20261217063700 +0800" channel="宁夏卫视"><title lang="zh">百年巨匠</title><desc lang="zh">我国第一部大规模、全方位拍摄制作的关于20世纪画坛巨匠、艺苑大师、文坛泰斗的大型人物传记纪录片。系统记录齐白石、黄宾虹、徐悲鸿、张大千等数十位文学艺术领域杰出代表的人生历程，分为美术篇、书法篇、文学篇、京剧篇、话剧篇、音乐篇等多个篇章，通过大量原作、原物、原址的全方位拍摄和亲友、当事人的叙述，还原巨匠本色与大师形象。</desc>
   </programme>
@@ -21084,9 +21260,9 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217072800 +0800" stop="20261217073000 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
-  <programme start="20261217073000 +0800" stop="20261217073500 +0800" channel="宁夏卫视"><title lang="zh">宁夏新闻联播</title><desc>宁夏卫视日播新闻资讯栏目，承担对外宣传宁夏的职能。节目以大编辑部模式整合报纸、广播、电视及网络资讯，设置“读宁夏”“看宁夏”“网宁夏”三大板块，聚焦宁夏社会发展动态与民生政策解读，内容涵盖重点工程进展、产业规划、生态治理等领域。</desc>
+  <programme start="20261217073000 +0800" stop="20261217073500 +0800" channel="宁夏卫视"><title lang="zh">宁夏新闻联播</title><desc lang="zh">宁夏卫视日播新闻资讯栏目，承担对外宣传宁夏的职能。节目以大编辑部模式整合报纸、广播、电视及网络资讯，设置“读宁夏”“看宁夏”“网宁夏”三大板块，聚焦宁夏社会发展动态与民生政策解读，内容涵盖重点工程进展、产业规划、生态治理等领域。</desc>
   </programme>
-  <programme start="20261217073500 +0800" stop="20261217075200 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217073500 +0800" stop="20261217075200 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
   <programme start="20261217075200 +0800" stop="20261217081000 +0800" channel="宁夏卫视"><title lang="zh">这里是宁夏</title><desc lang="zh">宁夏卫视首档季播文化娱乐栏目，采用体验式真人秀形式，通过嘉宾和观众探访宁夏，展现当地历史文化、饮食风俗及社会发展，拍摄范围从宁夏延伸至全国及阿拉伯国家，是构建宁夏形象的外宣平台。</desc>
   </programme>
@@ -21094,13 +21270,13 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217082000 +0800" stop="20261217082200 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
-  <programme start="20261217082200 +0800" stop="20261217082500 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217082200 +0800" stop="20261217082500 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
-  <programme start="20261217082500 +0800" stop="20261217091100 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217082500 +0800" stop="20261217091100 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
   <programme start="20261217091100 +0800" stop="20261217091200 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
-  <programme start="20261217091200 +0800" stop="20261217091300 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217091200 +0800" stop="20261217091300 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
   <programme start="20261217100100 +0800" stop="20261217105000 +0800" channel="宁夏卫视"><title lang="zh">人世间(38)</title><desc lang="zh">二战期间，1943年末，虔心修炼的鲁斯修女在佩里格医院当护士。在那里，她遇到了马尔夏勒，一位参加了 游击队的神甫，对原来的信仰产生了深深的怀疑。对上帝的爱和对一个男人的爱，令鲁斯深深动摇，激情终 于令她离开了修道院和修女姐妹们。</desc>
   </programme>
@@ -21110,13 +21286,13 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217115600 +0800" stop="20261217121500 +0800" channel="宁夏卫视"><title lang="zh">故事</title><desc lang="zh">《故事》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
-  <programme start="20261217121500 +0800" stop="20261217121800 +0800" channel="宁夏卫视"><title lang="zh">故事</title><desc>《故事》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261217121500 +0800" stop="20261217121800 +0800" channel="宁夏卫视"><title lang="zh">故事</title><desc lang="zh">《故事》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
-  <programme start="20261217121800 +0800" stop="20261217123000 +0800" channel="宁夏卫视"><title lang="zh">品牌宁夏</title><desc>宁夏卫视品牌经济专题栏目，聚焦宁夏本土企业品牌建设与创新发展，通过品牌故事、企业家访谈等形式，展现宁夏特色产业的高质量发展实践。</desc>
+  <programme start="20261217121800 +0800" stop="20261217123000 +0800" channel="宁夏卫视"><title lang="zh">品牌宁夏</title><desc lang="zh">宁夏卫视品牌经济专题栏目，聚焦宁夏本土企业品牌建设与创新发展，通过品牌故事、企业家访谈等形式，展现宁夏特色产业的高质量发展实践。</desc>
   </programme>
   <programme start="20261217123000 +0800" stop="20261217130500 +0800" channel="宁夏卫视"><title lang="zh">航拍中国4</title><desc lang="zh">《航拍中国》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261217130500 +0800" stop="20261217131300 +0800" channel="宁夏卫视"><title lang="zh">午间新闻</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
+  <programme start="20261217130500 +0800" stop="20261217131300 +0800" channel="宁夏卫视"><title lang="zh">午间新闻</title><desc lang="zh">中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
   </programme>
   <programme start="20261217135500 +0800" stop="20261217144500 +0800" channel="宁夏卫视"><title lang="zh">津门飞鹰(8)</title><desc lang="zh">《津门飞鹰》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
@@ -21154,7 +21330,7 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217194000 +0800" stop="20261217194100 +0800" channel="宁夏卫视"><title lang="zh">品牌宁夏</title><desc lang="zh">宁夏卫视品牌经济专题栏目，聚焦宁夏本土企业品牌建设与创新发展，通过品牌故事、企业家访谈等形式，展现宁夏特色产业的高质量发展实践。</desc>
   </programme>
-  <programme start="20261217194100 +0800" stop="20261217203500 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217194100 +0800" stop="20261217203500 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
   <programme start="20261217203500 +0800" stop="20261217203700 +0800" channel="宁夏卫视"><title lang="zh">绝境铸剑(3)</title><desc lang="zh">《绝境铸剑》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
@@ -21168,11 +21344,11 @@ a golden opportunity when their car breaks down in the middle of a ghost town.</
   </programme>
   <programme start="20261217215800 +0800" stop="20261217221000 +0800" channel="宁夏卫视"><title lang="zh">拜托了磊哥10</title><desc lang="zh">《拜托了磊哥》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261217221000 +0800" stop="20261217221200 +0800" channel="宁夏卫视"><title lang="zh">新闻话题</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
+  <programme start="20261217221000 +0800" stop="20261217221200 +0800" channel="宁夏卫视"><title lang="zh">新闻话题</title><desc lang="zh">中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
   </programme>
   <programme start="20261217222500 +0800" stop="20261217225500 +0800" channel="宁夏卫视"><title lang="zh">丝路微短剧</title><desc lang="zh">国内首档聚焦微短剧领域的融媒体资讯节目，集行业资讯、主创访谈、幕后花絮及数据盘点于一体。节目致力于推动“微短剧+”跨界融合，涵盖“跟着微短剧去旅行”“微短剧里看非遗”等多个主题，并联合高校及业界推出“微短剧传播与应用评测体系——繁星指数”，构建科学的微短剧评测体系。</desc>
   </programme>
-  <programme start="20261217232700 +0800" stop="20261217232900 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217232700 +0800" stop="20261217232900 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
   <programme start="20261217232900 +0800" stop="20261217234100 +0800" channel="宁夏卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
@@ -24886,6 +25062,10 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217073300 +0800" stop="20261217084900 +0800" channel="旅游卫视"><title lang="zh">阳光剧场</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
   </programme>
+  <programme start="20261217073300 +0800" stop="20261217081100 +0800" channel="旅游卫视"><title lang="zh">阳光剧场:穆桂英挂帅36</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
+  </programme>
+  <programme start="20261217081100 +0800" stop="20261217084900 +0800" channel="旅游卫视"><title lang="zh">阳光剧场:穆桂英挂帅37</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
+  </programme>
   <programme start="20261217084900 +0800" stop="20261217093700 +0800" channel="旅游卫视"><title lang="zh">阳光剧场</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
   </programme>
   <programme start="20261217093700 +0800" stop="20261217102500 +0800" channel="旅游卫视"><title lang="zh">阳光剧场</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
@@ -24895,6 +25075,8 @@ This will be a film of a lifetime.</desc>
   <programme start="20261217111300 +0800" stop="20261217120100 +0800" channel="旅游卫视"><title lang="zh">阳光剧场</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
   </programme>
   <programme start="20261217120100 +0800" stop="20261217124900 +0800" channel="旅游卫视"><title lang="zh">阳光剧场</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
+  </programme>
+  <programme start="20261217120100 +0800" stop="20261217120200 +0800" channel="旅游卫视"><title lang="zh">阳光剧场:穆桂英挂帅41</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
   </programme>
   <programme start="20261217124900 +0800" stop="20261217133700 +0800" channel="旅游卫视"><title lang="zh">阳光剧场</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
   </programme>
@@ -24913,6 +25095,10 @@ This will be a film of a lifetime.</desc>
   <programme start="20261217180900 +0800" stop="20261217181500 +0800" channel="旅游卫视"><title lang="zh">天气预报</title><desc>天气预报，又称气象预报（测），是指使用现代科学技术对未来某一地点地球大气层的状态进行预测。史前人类就已经开始对天气进行预测，来相应地安排其工作与生活（比如农业生产、军事行动等等）</desc>
   </programme>
   <programme start="20261217181500 +0800" stop="20261217183000 +0800" channel="旅游卫视"><title lang="zh">风华正茂</title><desc>海南卫视大型生态人文纪录片，第三季以“向南渡”为主题，以333.8公里的桨板漂流为独特视角，跨越南渡江流域七市县，记录生态护林员、水库巡查队、新农人、非遗传承人等奋斗者的故事，呈现海南生态文明建设实践。</desc>
+  </programme>
+  <programme start="20261217181500 +0800" stop="20261217182200 +0800" channel="旅游卫视"><title lang="zh">风华正茂</title><desc lang="zh">海南卫视大型生态人文纪录片，第三季以“向南渡”为主题，以333.8公里的桨板漂流为独特视角，跨越南渡江流域七市县，记录生态护林员、水库巡查队、新农人、非遗传承人等奋斗者的故事，呈现海南生态文明建设实践。</desc>
+  </programme>
+  <programme start="20261217182200 +0800" stop="20261217183000 +0800" channel="旅游卫视"><title lang="zh">天气预报</title><desc>天气预报，又称气象预报（测），是指使用现代科学技术对未来某一地点地球大气层的状态进行预测。史前人类就已经开始对天气进行预测，来相应地安排其工作与生活（比如农业生产、军事行动等等）</desc>
   </programme>
   <programme start="20261217183000 +0800" stop="20261217190000 +0800" channel="旅游卫视"><title lang="zh">海南新闻联播</title><desc>海南广播电视总台制作的时政新闻栏目，每日18:30在海南卫视首播，是唯一一档在上星频道播出的省级时政新闻栏目。节目立足海南、面向全国，全面报道海南政治、经济、社会发展动态，重点聚焦海南自贸港建设进程、封关运作进展、重大政策落地等核心议题。2022年改版后增设“自贸朋友圈”板块，由“朋友圈头条+国内资讯+国际速览”三部分组成，视野拓展至国内各自贸试验区及国际财经动态。节目采用全媒演播室与虚实结合技术，推动语态创新，是展示海南形象、传递自贸港声音的重要窗口。</desc>
   </programme>
@@ -28302,9 +28488,17 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217210600 +0800" stop="20261217215000 +0800" channel="济南综合"><title lang="zh">今晚新闻版块</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
   </programme>
+  <programme start="20261217215000 +0800" stop="20261217215100 +0800" channel="济南综合"><title lang="zh">今晚新闻版块</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
+  </programme>
+  <programme start="20261217215100 +0800" stop="20261217223300 +0800" channel="济南综合"><title lang="zh">泉城时代榜样发布活动</title>
+  </programme>
   <programme start="20261217223300 +0800" stop="20261217225900 +0800" channel="济南综合"><title lang="zh">济南新闻</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
   </programme>
   <programme start="20261217225900 +0800" stop="20261217233000 +0800" channel="济南综合"><title lang="zh">有么别有病</title><desc>《有么别有病》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261217233000 +0800" stop="20261217233400 +0800" channel="济南综合"><title lang="zh">泉城时代榜样发布活动</title>
+  </programme>
+  <programme start="20261217233400 +0800" stop="20261218000000 +0800" channel="济南综合"><title lang="zh">济南新闻</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217065800 +0800" channel="济南都市"><title lang="zh">结束</title><desc>电视台播出时段结束的标识画面，通常用于节目与节目之间的过渡或全天播出结束后的休台时段。</desc>
   </programme>
@@ -32808,6 +33002,8 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217050000 +0800" stop="20261217060000 +0800" channel="爱尔达日韩"><title lang="zh">一甌春(第17集) (普)</title><desc>《一甌春》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
+  <programme start="20261217050000 +0800" stop="20261217052000 +0800" channel="爱尔达日韩"><title lang="zh">福秀回來了(第5集) (普)</title><desc lang="zh">《福秀回來了》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
   <programme start="20261217052000 +0800" stop="20261217064000 +0800" channel="爱尔达日韩"><title lang="zh">福秀回來了(第6集) (普)</title><desc>《福秀回來了》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="爱尔达日韩"><title lang="zh">一甌春(第18集) (普)</title><desc>《一甌春》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
@@ -32845,6 +33041,8 @@ This will be a film of a lifetime.</desc>
   <programme start="20261217160000 +0800" stop="20261217170000 +0800" channel="爱尔达日韩"><title lang="zh">完美先生和差不多小姐(第17集) (普)</title><desc>《完美先生和差不多小姐》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261217170000 +0800" stop="20261217180000 +0800" channel="爱尔达日韩"><title lang="zh">完美先生和差不多小姐(第18集) (普)</title><desc>《完美先生和差不多小姐》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261217170000 +0800" stop="20261217172000 +0800" channel="爱尔达日韩"><title lang="zh">福秀回來了(第5集) (普)</title><desc lang="zh">《福秀回來了》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261217172000 +0800" stop="20261217184000 +0800" channel="爱尔达日韩"><title lang="zh">福秀回來了(第6集) (普)</title><desc>《福秀回來了》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
@@ -33508,9 +33706,13 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217002000 +0800" channel="甘肃卫视"><title lang="zh">晚间剧场</title><desc lang="zh">晚间剧场是晚间一档播放各类精彩影剧作品的节目。</desc>
   </programme>
+  <programme start="20261217000000 +0800" stop="20261217000001 +0800" channel="甘肃卫视"><title lang="zh">晚间剧场</title><desc lang="zh">晚间剧场是晚间一档播放各类精彩影剧作品的节目。</desc>
+  </programme>
   <programme start="20261217000001 +0800" stop="20261217000900 +0800" channel="甘肃卫视"><title lang="zh">晚间剧场:猎鹰1949-15</title><desc>《晚间剧场》是电视台在晚间时段播出的电视剧场，通常播放热门电视剧。第一集作为剧集的开篇，主要介绍故事背景、人物关系和核心冲突，为后续剧情发展奠定基础。</desc>
   </programme>
   <programme start="20261217000900 +0800" stop="20261217002800 +0800" channel="甘肃卫视"><title lang="zh">生活服务</title><desc>《生活服务》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261217000900 +0800" stop="20261217002000 +0800" channel="甘肃卫视"><title lang="zh">晚间剧场</title><desc lang="zh">晚间剧场是晚间一档播放各类精彩影剧作品的节目。</desc>
   </programme>
   <programme start="20261217002800 +0800" stop="20261217005900 +0800" channel="甘肃卫视"><title lang="zh">晚间剧场:猎鹰1949-16</title><desc>《晚间剧场》是电视台在晚间时段播出的电视剧场，通常播放热门电视剧。第一集作为剧集的开篇，主要介绍故事背景、人物关系和核心冲突，为后续剧情发展奠定基础。</desc>
   </programme>
@@ -33563,6 +33765,8 @@ This will be a film of a lifetime.</desc>
   <programme start="20261217054000 +0800" stop="20261217060400 +0800" channel="甘肃卫视"><title lang="zh">甘肃新闻</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
   </programme>
   <programme start="20261217055200 +0800" stop="20261217062300 +0800" channel="甘肃卫视"><title lang="zh">晚间剧场:猎鹰1949-18</title><desc>《晚间剧场》是电视台在晚间时段播出的电视剧场，通常播放热门电视剧。第一集作为剧集的开篇，主要介绍故事背景、人物关系和核心冲突，为后续剧情发展奠定基础。</desc>
+  </programme>
+  <programme start="20261217055200 +0800" stop="20261217062300 +0800" channel="甘肃卫视"><title lang="zh">晚间剧场:猎鹰1949-19</title><desc>《晚间剧场》是电视台在晚间时段播出的电视剧场，通常播放热门电视剧。第一集作为剧集的开篇，主要介绍故事背景、人物关系和核心冲突，为后续剧情发展奠定基础。</desc>
   </programme>
   <programme start="20261217060400 +0800" stop="20261217062300 +0800" channel="甘肃卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
@@ -35539,31 +35743,35 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217003000 +0800" channel="翡翠台"><title lang="zh">兄弟帮</title><desc lang="zh">《兄弟帮》是由一班「好兄弟」林盛斌、梁竞徽、王梓轩、范振锋及陈国峰主持的年青人清谈节目，每集邀请歌手、艺人或不同界别人士作嘉宾，进行轻松访谈，带来时下社会热话、流行文化、潮流玩意等多元化内容。</desc>
   </programme>
+  <programme start="20261217003000 +0800" stop="20261217013000 +0800" channel="翡翠台"><title lang="zh">难兄难弟 第13集</title><desc lang="zh">一部由六十年代横跨至九十年代的时装轻喜剧，让你重温电影圈当年红极一时的两生两旦之风采，掀起一片怀旧热潮！</desc>
+  </programme>
   <programme start="20261217013000 +0800" stop="20261217015000 +0800" channel="翡翠台"><title lang="zh">警是个大佬 &amp; 今日知多D 第3集</title><desc lang="zh">社团大佬高天(林盛斌饰)遭伏击重伤昏迷，灵魂意外附身于交通警许家佑(罗子溢饰)。家佑辗转成为卧底潜入社团，黑白双雄为调查高天遇袭秘密、保护高天之女高方廷(王敏奕饰)而合作，未料方廷对家佑萌生爱意……</desc>
   </programme>
   <programme start="20261217015000 +0800" stop="20261217020000 +0800" channel="翡翠台"><title lang="zh">財經新聞[粵]</title><desc lang="zh">緊貼市況，逢交易日下午5時50分報道當日本港和外圍股市行情，以及重點財經新聞。</desc>
   </programme>
   <programme start="20261217020000 +0800" stop="20261217022500 +0800" channel="翡翠台"><title lang="zh">利嘉閣地產45 周年真盤源特約：今日有樓睇[粵] 及 潮流生活誌之健康速遞兩分鐘[粵]</title><desc lang="zh">住屋與市民生活息息相關，節目為觀眾提供最新樓市成交及市場資訊，每集均設有不同專題，請來專家分享家居保養「小貼士」、講解置業法規。</desc>
   </programme>
-  <programme start="20261217022500 +0800" stop="20261217023000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  <programme start="20261217022500 +0800" stop="20261217023000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc lang="zh">《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
   </programme>
-  <programme start="20261217023000 +0800" stop="20261217031500 +0800" channel="翡翠台"><title lang="zh">六點半新聞報道[粵]</title><desc lang="zh">翡翠台每日下午六點半，報道本地、兩岸及國際重要新聞。</desc>
+  <programme start="20261217023000 +0800" stop="20261217024000 +0800" channel="翡翠台"><title lang="zh">爱．回家之三代同糖 第91集</title><desc lang="zh">公关女皇唐万里(吴若希饰)独力照顾Gen Z女儿唐芯(李茵彤饰)，控制欲极强。</desc>
   </programme>
-  <programme start="20261217023000 +0800" stop="20261217030000 +0800" channel="翡翠台"><title lang="zh">爱．回家之三代同糖 第91集</title><desc lang="zh">公关女皇唐万里(吴若希饰)独力照顾Gen Z女儿唐芯(李茵彤饰)，控制欲极强。</desc>
+  <programme start="20261217024500 +0800" stop="20261217030000 +0800" channel="翡翠台"><title lang="zh">爱．回家之三代同糖 第91集</title><desc lang="zh">公关女皇唐万里(吴若希饰)独力照顾Gen Z女儿唐芯(李茵彤饰)，控制欲极强。</desc>
   </programme>
   <programme start="20261217030000 +0800" stop="20261217031500 +0800" channel="翡翠台"><title lang="zh">东张西望</title><desc lang="zh">《东张西望》星期一至日，紧贴追踪社会大事、趣闻逸事，并报导娱乐圈最新动态、艺人消息，以及剧集宣传和花絮。</desc>
   </programme>
-  <programme start="20261217031500 +0800" stop="20261217032000 +0800" channel="翡翠台"><title lang="zh">世界觀[粵]</title><desc>《世界觀[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261217031500 +0800" stop="20261217032000 +0800" channel="翡翠台"><title lang="zh">世界觀[粵]</title><desc lang="zh">《世界觀[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261217032000 +0800" stop="20261217032500 +0800" channel="翡翠台"><title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵]</title><desc>《農本方參苓白朮散呈獻:天氣報告[粵]》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
+  <programme start="20261217032000 +0800" stop="20261217032500 +0800" channel="翡翠台"><title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵]</title><desc lang="zh">《農本方參苓白朮散呈獻:天氣報告[粵]》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
   </programme>
   <programme start="20261217032500 +0800" stop="20261217033000 +0800" channel="翡翠台"><title lang="zh">有理說得清[粵] 及 匠心新紀元[粵]</title><desc lang="zh">兩位時事評論員屈穎妍、楊立門，同觀眾論盡天下事、國家事、香港事；大事小事，開門見山、言無不盡，《有理說得清》！</desc>
   </programme>
+  <programme start="20261217033000 +0800" stop="20261217040000 +0800" channel="翡翠台"><title lang="zh">夫妻肺片2</title><desc lang="zh">《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！</desc>
+  </programme>
+  <programme start="20261217034000 +0800" stop="20261217034500 +0800" channel="翡翠台"><title lang="zh">What's On Today</title>
+  </programme>
+  <programme start="20261217040000 +0800" stop="20261217043000 +0800" channel="翡翠台"><title lang="zh">他们的奇妙时光 第8集</title><desc lang="zh">一次普通内测，科技宅女设计师宋灵灵因意外被自己设计的游戏角色刑天控制意识，刑天因甲方萧然在内测中无意造成的“杀妻之仇”屡屡趁宋灵灵睡着时控制她的身体准备复仇，宋灵灵为此困扰。</desc>
+  </programme>
   <programme start="20261217043000 +0800" stop="20261217050000 +0800" channel="翡翠台"><title lang="zh">他们的奇妙时光 第8集</title><desc lang="zh">一次普通内测，科技宅女设计师宋灵灵因意外被自己设计的游戏角色刑天控制意识，刑天因甲方萧然在内测中无意造成的“杀妻之仇”屡屡趁宋灵灵睡着时控制她的身体准备复仇，宋灵灵为此困扰。</desc>
-  </programme>
-  <programme start="20261217050000 +0800" stop="20261217130500 +0800" channel="翡翠台"><title lang="zh">說英雄誰是英雄#20[粵/普][PG]</title><desc lang="zh">夢枕跳入秘道消失，愁飛急不及待當上樓主。接到夢枕死訊後眾人到象鼻塔暫避。愁飛驚聞小石活著，見面時愁飛說在大牢時以為小石死了而感絕望才引發一切事件，但小石仍決意替夢枕報仇。小石率眾人成立新派別"象鼻塔"。</desc>
-  </programme>
-  <programme start="20261217053000 +0800" stop="20261217060000 +0800" channel="翡翠台"><title lang="zh">CreFIT 現金貸呈獻：夫妻肺片 第2季[粵] 及 AIA Vitality 健康程式特約：健康一分鐘[粵]</title><desc lang="zh">《夫妻肺片》挾首季熱度，強勢回歸！第2季由單立文、胡蓓蔚、賴慰玲、胡諾言四位婚姻老將坐鎮，聯同星級嘉賓召開「夫妻求生訓練營」，探討浪漫愛情背後的漫長求生戰！新一季將更深入談論婚姻中的各種現實課題，拆解香港離婚率上升、「長老」同住攻防戰、同居不婚、外傭危機、婚姻保鮮訣等。節目特設「全男全女私密Talk」大爆秘密，也讓男女正面交鋒，再邀請專家即場「拆彈」，助天下夫婦從「激心」變「交心」，成功走到金婚！</desc>
   </programme>
   <programme start="20261217053000 +0800" stop="20261217054500 +0800" channel="翡翠台"><title lang="zh">CreFIT 現金貸呈獻：夫妻肺片 第2季[粵] 及 AIA Vitality 健康程式特約：健康一分鐘[粵]</title><desc lang="zh">《夫妻肺片》挾首季熱度，強勢回歸！第2季由單立文、胡蓓蔚、賴慰玲、胡諾言四位婚姻老將坐鎮，聯同星級嘉賓召開「夫妻求生訓練營」，探討浪漫愛情背後的漫長求生戰！新一季將更深入談論婚姻中的各種現實課題，拆解香港離婚率上升、「長老」同住攻防戰、同居不婚、外傭危機、婚姻保鮮訣等。節目特設「全男全女私密Talk」大爆秘密，也讓男女正面交鋒，再邀請專家即場「拆彈」，助天下夫婦從「激心」變「交心」，成功走到金婚！</desc>
   </programme>
@@ -35577,13 +35785,15 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217071500 +0800" stop="20261217074500 +0800" channel="翡翠台"><title lang="zh">晚間新聞[粵]</title><desc lang="zh">報道本地、兩岸、國際重要新聞以及體育消息，讓你洞悉各地大事及體壇動向。</desc>
   </programme>
-  <programme start="20261217074500 +0800" stop="20261217075000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  <programme start="20261217074500 +0800" stop="20261217075000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc lang="zh">《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
   </programme>
-  <programme start="20261217075000 +0800" stop="20261217075500 +0800" channel="翡翠台"><title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵] 及 潮流生活誌之健康速遞兩分鐘[粵]</title><desc>《農本方參苓白朮散呈獻:天氣報告[粵]》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
+  <programme start="20261217075000 +0800" stop="20261217075500 +0800" channel="翡翠台"><title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵] 及 潮流生活誌之健康速遞兩分鐘[粵]</title><desc lang="zh">《農本方參苓白朮散呈獻:天氣報告[粵]》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
   </programme>
   <programme start="20261217075500 +0800" stop="20261217080000 +0800" channel="翡翠台"><title lang="zh">香港早晨 及 世界观</title><desc lang="zh">报导香港、两岸及国际重要新闻。</desc>
   </programme>
   <programme start="20261217080000 +0800" stop="20261217081000 +0800" channel="翡翠台"><title lang="zh">难兄难弟 第14集</title><desc lang="zh">一部由六十年代横跨至九十年代的时装轻喜剧，让你重温电影圈当年红极一时的两生两旦之风采，掀起一片怀旧热潮！</desc>
+  </programme>
+  <programme start="20261217081000 +0800" stop="20261217090000 +0800" channel="翡翠台"><title lang="zh">难兄难弟 第14集</title><desc lang="zh">一部由六十年代横跨至九十年代的时装轻喜剧，让你重温电影圈当年红极一时的两生两旦之风采，掀起一片怀旧热潮！</desc>
   </programme>
   <programme start="20261217090000 +0800" stop="20261217093000 +0800" channel="翡翠台"><title lang="zh">爱．回家之三代同糖 第91集</title><desc lang="zh">公关女皇唐万里(吴若希饰)独力照顾Gen Z女儿唐芯(李茵彤饰)，控制欲极强。</desc>
   </programme>
@@ -35593,61 +35803,85 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217103000 +0800" stop="20261217110000 +0800" channel="翡翠台"><title lang="zh">港女野人</title><desc lang="zh">疫情下无法出外旅游，多了不少人选择亲亲大自然，发掘本地郊游、露营的乐趣。</desc>
   </programme>
+  <programme start="20261217104000 +0800" stop="20261217104500 +0800" channel="翡翠台"><title lang="zh">What's On Today</title>
+  </programme>
   <programme start="20261217114500 +0800" stop="20261217121000 +0800" channel="翡翠台"><title lang="zh">依家有喜#10[粵]</title><desc lang="zh">景思要求櫻紅偷齊彰手機內資料，櫻紅偷取齊彰記憶棒，又不忍交出，景思帶櫻紅看齊彰的「真面目」。櫻紅偷走齊彰的小膠袋後交給景思，兩人認定齊彰把「丸仔」藏於膠袋內的毛公仔中，但景思把毛公仔肢解卻找不到毒品。</desc>
   </programme>
-  <programme start="20261217121000 +0800" stop="20261217201500 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc>《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261217121000 +0800" stop="20261217123000 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261217123000 +0800" stop="20261217125500 +0800" channel="翡翠台"><title lang="zh">兄弟帮</title><desc lang="zh">《兄弟帮》是由一班「好兄弟」林盛斌、梁竞徽、王梓轩、范振锋及陈国峰主持的年青人清谈节目，每集邀请歌手、艺人或不同界别人士作嘉宾，进行轻松访谈，带来时下社会热话、流行文化、潮流玩意等多元化内容。</desc>
+  <programme start="20261217123000 +0800" stop="20261217125500 +0800" channel="翡翠台"><title lang="zh">兄弟帮 / Big Boys Club</title><desc lang="zh">《兄弟帮》是由一班「好兄弟」林盛斌、梁竞徽、王梓轩、范振锋及陈国峰主持的年青人清谈节目，每集邀请歌手、艺人或不同界别人士作嘉宾，进行轻松访谈，带来时下社会热话、流行文化、潮流玩意等多元化内容。有关爱情、两性，以致同性关系，是男男女女谈之不尽的话题，节目邀来不同界别的嘉宾「谈情说爱」，探讨两性相处之道。「异度空间」专题，请来嘉宾分享不思议事件，如见鬼、UFO、奇人奇事等刺激话题。</desc>
+  </programme>
+  <programme start="20261217125500 +0800" stop="20261217132000 +0800" channel="翡翠台"><title lang="zh">Hands Up / Hands Up 2026</title><desc lang="zh">全新儿童节目《Hands Up》鼓励小朋友勇于发问，表达自我，向目标进发！ 吉祥物「酱汁家族」成员跟一众主持演出短剧，陪伴大家度过愉快时光。另会带来多首儿歌，让孩子们边唱边学习生活知识。 小朋友走进录像厂，寓学习于娱乐。透过不同主题游戏，加强逻辑思维、锻练体能；玩转STEAM实验，脑力全开！ 节目特设表演小舞台，让小朋友展示才艺；齐集创意工作室，DIY小手工。小教「煮」环节，家长和子女共享亲子烹饪乐趣。</desc>
   </programme>
   <programme start="20261217125500 +0800" stop="20261217130000 +0800" channel="翡翠台"><title lang="zh">Hands Up</title><desc lang="zh">全新儿童节目《Hands Up》鼓励小朋友勇于发问，表达自我，向目标进发！</desc>
   </programme>
-  <programme start="20261217132000 +0800" stop="20261217140500 +0800" channel="翡翠台"><title lang="zh">流行都市</title><desc lang="zh">《流行都市》为观众介绍时令产品、健康养生、健体运动、护肤化妆、时尚服饰、婴幼儿护理、育儿知识、城中美食、饲养宠物等潮流信息，内容包罗万有！主持们亲身体验、示范或测试之外，还会邀请嘉宾带来相关专业知识。</desc>
+  <programme start="20261217130000 +0800" stop="20261217132000 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261217140500 +0800" stop="20261217143000 +0800" channel="翡翠台"><title lang="zh">爱．回家之三代同糖 第91集</title><desc lang="zh">公关女皇唐万里(吴若希饰)独力照顾Gen Z女儿唐芯(李茵彤饰)，控制欲极强。</desc>
+  <programme start="20261217132000 +0800" stop="20261217140500 +0800" channel="翡翠台"><title lang="zh">流行都市 / Big City Shop 2026</title><desc lang="zh">《流行都市》为观众介绍时令产品、健康养生、健体运动、护肤化妆、时尚服饰、婴幼儿护理、育儿知识、城中美食、饲养宠物等潮流信息，内容包罗万有！主持们亲身体验、示范或测试之外，还会邀请嘉宾带来相关专业知识。烹饪环节方面，多位手势了得的厨艺专家轮流登场，示范简单美味的健康美食、家常小菜，替大家解决煮食烦恼。</desc>
+  </programme>
+  <programme start="20261217140500 +0800" stop="20261217143000 +0800" channel="翡翠台"><title lang="zh">爱．回家之三代同糖 / Like Mother, Like Daughter</title><desc lang="zh">公关女皇唐万里(吴若希饰)独力照顾Gen Z女儿唐芯(李茵彤饰)，控制欲极强。万里的母亲唐曹嘉冰(车婉婉饰)半生相夫教子，忽然「觉醒」，由加拿大返港，决心寻回失落时光，更搬入万里家中。当年嘉冰曾因万里坚持未婚生下女儿，母女彻底闹僵，如今嘉冰却突然无预警杀入及扰乱万里的生活。万里力图维持秩序，唐芯则周旋两人之间，三代同堂火花四溅，矛盾不断。职场上，富二代老板空降「营销大神」杨帆(赵浚承饰)，与万里平起平坐正面交锋，万里事业与家庭同时迎来危机……</desc>
+  </programme>
+  <programme start="20261217143000 +0800" stop="20261217153000 +0800" channel="翡翠台"><title lang="zh">蝉 &amp; 今日知多D / The Trembling of Cicada &amp; What's On Today</title><desc lang="zh">第二十集：小陆猝死在狱中。得知这一消息的丁宁彻底爆发。另一边，杨成的女儿杨淼时隔多年回到了江柳市，找到余颂凡。余颂凡生怕她要抢走孩子，二人不欢而散。终于到了最终饭局的前夕，替毕先生做了半生恶事的赵屹杰一直在暗中打点关系，为自己和杨阿五逃离国外做铺垫。为人不知的是，背地里他也一直在配合调查小组，为丁宁除掉毕先生的计划推波助澜。如今，最后的日子将近，他不知为何找到了常宇，睡了许久未有的沉沉一觉。</desc>
   </programme>
   <programme start="20261217143000 +0800" stop="20261217144000 +0800" channel="翡翠台"><title lang="zh">蝉 &amp; 今日知多D 第20集</title><desc lang="zh">生父是绑架犯，继父是刑警的刑辩律师（钟楚曦 饰），多年前遭人报复痛失妻儿的大法官（吴镇宇 饰），善用人心，游走灰色地带的邪魅律政精英（郑云龙 饰），三个孤独的陌生人在硬核案件的刑事辩护中互相博弈，却越发惺惺相惜，是对手也似亲人，螳螂捕蝉，黄雀在后，三人间，互为猎物，亦互为猎手，究竟谁才是黄雀，谁又是那只蛰伏十二年，只为自由鸣叫，收获一季响亮夏天的蝉？</desc>
   </programme>
+  <programme start="20261217144000 +0800" stop="20261217145000 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  </programme>
   <programme start="20261217145000 +0800" stop="20261217153000 +0800" channel="翡翠台"><title lang="zh">蝉 &amp; 今日知多D 第20集</title><desc lang="zh">生父是绑架犯，继父是刑警的刑辩律师（钟楚曦 饰），多年前遭人报复痛失妻儿的大法官（吴镇宇 饰），善用人心，游走灰色地带的邪魅律政精英（郑云龙 饰），三个孤独的陌生人在硬核案件的刑事辩护中互相博弈，却越发惺惺相惜，是对手也似亲人，螳螂捕蝉，黄雀在后，三人间，互为猎物，亦互为猎手，究竟谁才是黄雀，谁又是那只蛰伏十二年，只为自由鸣叫，收获一季响亮夏天的蝉？</desc>
+  </programme>
+  <programme start="20261217153000 +0800" stop="20261217160000 +0800" channel="翡翠台"><title lang="zh">夫妻肺片2 / Lose the Battle, Win the War (Sr2)</title><desc lang="zh">《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！新一季将更深入谈论婚姻中的各种现实课题，拆解香港离婚率上升、「长老」同住攻防战、同居不婚、外佣危机、婚姻保鲜诀等。节目特设「全男全女私密Talk」大爆秘密，也让男女正面交锋，再邀请专家即场「拆弹」，助天下夫妇从「激心」变「交心」，成功走到金婚！</desc>
   </programme>
   <programme start="20261217153000 +0800" stop="20261217154000 +0800" channel="翡翠台"><title lang="zh">夫妻肺片2</title><desc lang="zh">《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！</desc>
   </programme>
-  <programme start="20261217154000 +0800" stop="20261217154500 +0800" channel="翡翠台"><title lang="zh">環球新聞檔案[粵]</title><desc>《環球新聞檔案》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  <programme start="20261217154000 +0800" stop="20261217154500 +0800" channel="翡翠台"><title lang="zh">環球新聞檔案[粵]</title><desc lang="zh">《環球新聞檔案》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
   </programme>
   <programme start="20261217154500 +0800" stop="20261217160000 +0800" channel="翡翠台"><title lang="zh">夫妻肺片2</title><desc lang="zh">《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！</desc>
   </programme>
-  <programme start="20261217160000 +0800" stop="20261217163000 +0800" channel="翡翠台"><title lang="zh">港生活．港享受</title><desc lang="zh">香港人生活多姿多采，《港生活．港享受》既呈献高贵典雅的品味生活，也会带来贴地亲民的优质享受。节目结合多元化主题，每集探索不同范畴，并请来各行各业的精英分享成功之道。</desc>
+  <programme start="20261217160000 +0800" stop="20261217163000 +0800" channel="翡翠台"><title lang="zh">港生活．港享受 / Dolce Vita 2022</title><desc lang="zh">香港人生活多姿多采，《港生活．港享受》既呈献高贵典雅的品味生活，也会带来贴地亲民的优质享受。节目结合多元化主题，每集探索不同范畴，并请来各行各业的精英分享成功之道。</desc>
   </programme>
-  <programme start="20261217161000 +0800" stop="20261217164000 +0800" channel="翡翠台"><title lang="zh">香港早晨[粵] 及 交通消息[粵]</title><desc>《香港早晨[粵] 及 交通消息[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261217161000 +0800" stop="20261217164000 +0800" channel="翡翠台"><title lang="zh">香港早晨[粵] 及 交通消息[粵]</title><desc lang="zh">《香港早晨[粵] 及 交通消息[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217163000 +0800" stop="20261217170000 +0800" channel="翡翠台"><title lang="zh">千奇百趣特工队 / Neighborhood Treasures (Sr.7)</title><desc lang="zh">森美、小仪这对奇趣拍文件再现屏幕，这次化身特务首领，将来自台湾、日本、香港的爆趣片段送给观众。每集艺人嘉宾分成两组，各自发挥想象力，与首领一起解答有关爆趣片段的超级难题，他们还可以向两位美女「趣特务」要求提示，不过情报孰真孰假，可要自行判断。表现最差的嘉宾要接受首领的「再培训」，到底有何惩罚等待一众来宾？</desc>
   </programme>
   <programme start="20261217163000 +0800" stop="20261217164000 +0800" channel="翡翠台"><title lang="zh">千奇百趣特工队</title><desc lang="zh">森美、小仪这对奇趣拍文件再现屏幕，这次化身特务首领，将来自台湾、日本、香港的爆趣片段送给观众。</desc>
   </programme>
-  <programme start="20261217164000 +0800" stop="20261217165500 +0800" channel="翡翠台"><title lang="zh">香港早晨[粵]</title><desc>《香港早晨》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261217164000 +0800" stop="20261217165500 +0800" channel="翡翠台"><title lang="zh">香港早晨[粵]</title><desc lang="zh">《香港早晨》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261217165500 +0800" stop="20261217170000 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易先機[粵]</title><desc>《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261217165500 +0800" stop="20261217170000 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易先機[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261217170000 +0800" stop="20261217173000 +0800" channel="翡翠台"><title lang="zh">兄弟帮</title><desc lang="zh">《兄弟帮》是由一班「好兄弟」林盛斌、梁竞徽、王梓轩、范振锋及陈国峰主持的年青人清谈节目，每集邀请歌手、艺人或不同界别人士作嘉宾，进行轻松访谈，带来时下社会热话、流行文化、潮流玩意等多元化内容。</desc>
+  <programme start="20261217170000 +0800" stop="20261217173000 +0800" channel="翡翠台"><title lang="zh">兄弟帮 / Big Boys Club</title><desc lang="zh">《兄弟帮》是由一班「好兄弟」林盛斌、梁竞徽、王梓轩、范振锋及陈国峰主持的年青人清谈节目，每集邀请歌手、艺人或不同界别人士作嘉宾，进行轻松访谈，带来时下社会热话、流行文化、潮流玩意等多元化内容。有关爱情、两性，以致同性关系，是男男女女谈之不尽的话题，节目邀来不同界别的嘉宾「谈情说爱」，探讨两性相处之道。「异度空间」专题，请来嘉宾分享不思议事件，如见鬼、UFO、奇人奇事等刺激话题。</desc>
+  </programme>
+  <programme start="20261217173000 +0800" stop="20261217183000 +0800" channel="翡翠台"><title lang="zh">他们的奇妙时光 / Their Wonderful Time</title><desc lang="zh">一次普通内测，科技宅女设计师宋灵灵因意外被自己设计的游戏角色刑天控制意识，刑天因甲方萧然在内测中无意造成的“杀妻之仇”屡屡趁宋灵灵睡着时控制她的身体准备复仇，宋灵灵为此困扰。多番刺杀后，萧然终于发现解除刑天意识出现的规律，为保证游戏修复进度，萧然和宋灵灵签署同居协议，开始同居生活……一个是脑洞大开、不修边幅的宅女，一个是雷厉风行、冷酷无情的霸总，两人的同居生活鸡飞狗跳…… 但随着彼此了解，互相嫌弃的两人也在相处中逐渐熟悉，彼此欣赏，情愫渐起…… 但在幸福甜蜜间，游戏却遭遇全新的困境，两人不断卷入是非争端，爱情面临重重考验。危机如何化解，相爱的两人又能否终成眷属……</desc>
   </programme>
   <programme start="20261217173000 +0800" stop="20261217175000 +0800" channel="翡翠台"><title lang="zh">他们的奇妙时光 第9集</title><desc lang="zh">一次普通内测，科技宅女设计师宋灵灵因意外被自己设计的游戏角色刑天控制意识，刑天因甲方萧然在内测中无意造成的“杀妻之仇”屡屡趁宋灵灵睡着时控制她的身体准备复仇，宋灵灵为此困扰。</desc>
   </programme>
-  <programme start="20261217180000 +0800" stop="20261217181000 +0800" channel="翡翠台"><title lang="zh">勁歌推介[粵]</title><desc>《勁歌推介[粵]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261217175000 +0800" stop="20261217180000 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217181000 +0800" channel="翡翠台"><title lang="zh">勁歌推介[粵]</title><desc lang="zh">《勁歌推介[粵]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261217181000 +0800" stop="20261217182500 +0800" channel="翡翠台"><title lang="zh">他们的奇妙时光 第9集</title><desc lang="zh">一次普通内测，科技宅女设计师宋灵灵因意外被自己设计的游戏角色刑天控制意识，刑天因甲方萧然在内测中无意造成的“杀妻之仇”屡屡趁宋灵灵睡着时控制她的身体准备复仇，宋灵灵为此困扰。</desc>
   </programme>
+  <programme start="20261217182500 +0800" stop="20261217183000 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  </programme>
+  <programme start="20261217183000 +0800" stop="20261217193500 +0800" channel="翡翠台"><title lang="zh">六点半新闻报导&amp; 世界观 &amp; 今日知多D / News At 18:30 &amp; Global View &amp; What's On Today</title><desc lang="zh">翡翠台每日下午六点半，报导本地、两岸及国际重要新闻。</desc>
+  </programme>
   <programme start="20261217183000 +0800" stop="20261217191500 +0800" channel="翡翠台"><title lang="zh">六点半新闻报导&amp; 世界观 &amp; 今日知多D</title><desc lang="zh">翡翠台每日下午六点半，报导本地、两岸及国际重要新闻。</desc>
+  </programme>
+  <programme start="20261217191500 +0800" stop="20261217193000 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
   <programme start="20261217193000 +0800" stop="20261217193500 +0800" channel="翡翠台"><title lang="zh">六点半新闻报导&amp; 世界观 &amp; 今日知多D</title><desc lang="zh">翡翠台每日下午六点半，报导本地、两岸及国际重要新闻。</desc>
   </programme>
-  <programme start="20261217193500 +0800" stop="20261217200000 +0800" channel="翡翠台"><title lang="zh">东张西望</title><desc lang="zh">《东张西望》星期一至日，紧贴追踪社会大事、趣闻逸事，并报导娱乐圈最新动态、艺人消息，以及剧集宣传和花絮。</desc>
+  <programme start="20261217193500 +0800" stop="20261217200000 +0800" channel="翡翠台"><title lang="zh">东张西望 / Scoop 2026</title><desc lang="zh">《东张西望》星期一至日，紧贴追踪社会大事、趣闻逸事，并报导娱乐圈最新动态、艺人消息，以及剧集宣传和花絮。「今日突发」环节为大家追踪即日热门新闻；专题环节，深入探讨大众关心的时事、社会及民生问题，并访问相关的专家。</desc>
   </programme>
-  <programme start="20261217200000 +0800" stop="20261217203500 +0800" channel="翡翠台"><title lang="zh">爱．回家之三代同糖 第92集</title><desc lang="zh">公关女皇唐万里(吴若希饰)独力照顾Gen Z女儿唐芯(李茵彤饰)，控制欲极强。</desc>
+  <programme start="20261217200000 +0800" stop="20261217201500 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
   <programme start="20261217203500 +0800" stop="20261217205500 +0800" channel="翡翠台"><title lang="zh">警是个大佬 第4集</title><desc lang="zh">社团大佬高天(林盛斌饰)遭伏击重伤昏迷，灵魂意外附身于交通警许家佑(罗子溢饰)。家佑辗转成为卧底潜入社团，黑白双雄为调查高天遇袭秘密、保护高天之女高方廷(王敏奕饰)而合作，未料方廷对家佑萌生爱意……</desc>
   </programme>
-  <programme start="20261217205500 +0800" stop="20261217210000 +0800" channel="翡翠台"><title lang="zh">匠心新紀元[粵]</title><desc>《匠心新紀元[粵]》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
+  <programme start="20261217205500 +0800" stop="20261217210000 +0800" channel="翡翠台"><title lang="zh">匠心新紀元[粵]</title><desc lang="zh">《匠心新紀元[粵]》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
   </programme>
-  <programme start="20261217210000 +0800" stop="20261217212000 +0800" channel="翡翠台"><title lang="zh">午間新聞[粵]</title><desc>《午間新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261217210000 +0800" stop="20261217212000 +0800" channel="翡翠台"><title lang="zh">午間新聞[粵]</title><desc lang="zh">《午間新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261217212000 +0800" stop="20261217212500 +0800" channel="翡翠台"><title lang="zh">大同之路[粵]</title><desc>《大同之路[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261217212000 +0800" stop="20261217212500 +0800" channel="翡翠台"><title lang="zh">大同之路[粵]</title><desc lang="zh">《大同之路[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261217212500 +0800" stop="20261217213000 +0800" channel="翡翠台"><title lang="zh">警是个大佬 第4集</title><desc lang="zh">社团大佬高天(林盛斌饰)遭伏击重伤昏迷，灵魂意外附身于交通警许家佑(罗子溢饰)。家佑辗转成为卧底潜入社团，黑白双雄为调查高天遇袭秘密、保护高天之女高方廷(王敏奕饰)而合作，未料方廷对家佑萌生爱意……</desc>
   </programme>
@@ -35655,13 +35889,15 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217223000 +0800" stop="20261217224000 +0800" channel="翡翠台"><title lang="zh">夫妻肺片2</title><desc lang="zh">《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！</desc>
   </programme>
-  <programme start="20261217224000 +0800" stop="20261217225000 +0800" channel="翡翠台"><title lang="zh">港協暨奧委會呈獻：攜手並進75載[粵]</title><desc>《港協暨奧委會呈獻：攜手並進75載[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261217224000 +0800" stop="20261217225000 +0800" channel="翡翠台"><title lang="zh">港協暨奧委會呈獻：攜手並進75載[粵]</title><desc lang="zh">《港協暨奧委會呈獻：攜手並進75載[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261217225000 +0800" stop="20261217230000 +0800" channel="翡翠台"><title lang="zh">夫妻肺片2</title><desc lang="zh">《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！</desc>
   </programme>
   <programme start="20261217230000 +0800" stop="20261217231500 +0800" channel="翡翠台"><title lang="zh">娱乐头条</title><desc lang="zh">每晚紧贴香港娱乐圈的消息，以至世界各地的影视娱乐新闻，报导艺人最新动态、剧集和电影宣传、演唱会精华、颁奖礼盛况等，甚至远赴外地采访娱乐盛事、追踪各地影星，专访观众熟悉的歌、影、视红人，让大家瞬间掌握影视娱乐圈的动态和最新消息。</desc>
   </programme>
   <programme start="20261217231500 +0800" stop="20261217234500 +0800" channel="翡翠台"><title lang="zh">晚间新闻</title><desc lang="zh">报导香港、两岸、国际重要新闻以及体育消息，让你洞悉各地大事及体坛动向</desc>
+  </programme>
+  <programme start="20261217234500 +0800" stop="20261217235000 +0800" channel="翡翠台"><title lang="zh">晚间新闻</title><desc lang="zh">报导香港、两岸、国际重要新闻以及体育消息，让你洞悉各地大事及体坛动向</desc>
   </programme>
   <programme start="20261217235000 +0800" stop="20261218000000 +0800" channel="翡翠台"><title lang="zh">世界观</title><desc lang="zh">由资深新闻工作者负责的《世界观》，带你用世界观、观世界，更阔更广看新闻、长知识。</desc>
   </programme>
@@ -36990,6 +37226,8 @@ This will be a film of a lifetime.</desc>
   <programme start="20261217000001 +0800" stop="20261217002500 +0800" channel="足球频道"><title lang="zh">赛场实况</title><desc>《赛场实况》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
   <programme start="20261217000001 +0800" stop="20261217002800 +0800" channel="辽宁卫视"><title lang="zh">欢乐点点</title><desc>《欢乐点点》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261217000001 +0800" stop="20261217001600 +0800" channel="辽宁卫视"><title lang="zh">欢乐点点</title><desc lang="zh">《欢乐点点》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
   <programme start="20261217001600 +0800" stop="20261217002800 +0800" channel="辽宁卫视"><title lang="zh">欢乐点点</title><desc lang="zh">小品剧《欢乐饭米粒儿》爆笑上演。独创小品剧概念，沿袭辽视的喜剧王牌经验，打造纯正东北喜剧！全剧贯穿的人物角色、一条微而不断的故事线索、小品的快节奏，密集的包袱点。集各种“碰撞”于一个小家庭中，并随机邀请明星进行客串演出，顶级喜剧阵容、大有看头。</desc>
   </programme>
@@ -39553,37 +39791,69 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217230000 +0800" stop="20261218000000 +0800" channel="靖天育乐"><title lang="zh">MIT台灣誌(92)(普)</title><desc>《MIT台灣誌》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261217000000 +0800" stop="20261217003000 +0800" channel="靖洋卡通"><title lang="zh">月刊妄想科學(普)</title><desc>《月刊妄想科學》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
+  <programme start="20261217000000 +0800" stop="20261217003000 +0800" channel="靖洋卡通"><title lang="zh">月刊妄想科學(普)</title><desc lang="zh">《月刊妄想科學》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
   </programme>
-  <programme start="20261217003000 +0800" stop="20261217010000 +0800" channel="靖洋卡通"><title lang="zh">月刊妄想科學(普)</title><desc>《月刊妄想科學》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
+  <programme start="20261217003000 +0800" stop="20261217010000 +0800" channel="靖洋卡通"><title lang="zh">月刊妄想科學(普)</title><desc lang="zh">《月刊妄想科學》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
   </programme>
-  <programme start="20261217010000 +0800" stop="20261217013000 +0800" channel="靖洋卡通"><title lang="zh">機甲戰龍2(普)</title><desc>《機甲戰龍》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  <programme start="20261217010000 +0800" stop="20261217013000 +0800" channel="靖洋卡通"><title lang="zh">機甲戰龍2(普)</title><desc lang="zh">《機甲戰龍》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
-  <programme start="20261217013000 +0800" stop="20261217020000 +0800" channel="靖洋卡通"><title lang="zh">機甲戰龍2(普)</title><desc>《機甲戰龍》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  <programme start="20261217013000 +0800" stop="20261217020000 +0800" channel="靖洋卡通"><title lang="zh">機甲戰龍2(普)</title><desc lang="zh">《機甲戰龍》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
-  <programme start="20261217020000 +0800" stop="20261217023000 +0800" channel="靖洋卡通"><title lang="zh">頑皮豹2(普)</title><desc>《頑皮豹》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  <programme start="20261217020000 +0800" stop="20261217023000 +0800" channel="靖洋卡通"><title lang="zh">頑皮豹2(普)</title><desc lang="zh">《頑皮豹》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
   </programme>
-  <programme start="20261217023000 +0800" stop="20261217030000 +0800" channel="靖洋卡通"><title lang="zh">神明渴求著遊戲。(普)</title><desc>《神明渴求著遊戲》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  <programme start="20261217023000 +0800" stop="20261217030000 +0800" channel="靖洋卡通"><title lang="zh">神明渴求著遊戲。(普)</title><desc lang="zh">《神明渴求著遊戲》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
-  <programme start="20261217030000 +0800" stop="20261217033000 +0800" channel="靖洋卡通"><title lang="zh">月刊妄想科學(普)</title><desc>《月刊妄想科學》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
+  <programme start="20261217030000 +0800" stop="20261217033000 +0800" channel="靖洋卡通"><title lang="zh">月刊妄想科學(普)</title><desc lang="zh">《月刊妄想科學》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
   </programme>
-  <programme start="20261217033000 +0800" stop="20261217040000 +0800" channel="靖洋卡通"><title lang="zh">動物發明家(普)</title><desc>《動物發明家》是一档纪录纪实类节目，以真实人物、自然风貌或社会话题为素材，记录生活与时代的不同侧面。</desc>
+  <programme start="20261217033000 +0800" stop="20261217040000 +0800" channel="靖洋卡通"><title lang="zh">動物發明家(普)</title><desc lang="zh">《動物發明家》是一档纪录纪实类节目，以真实人物、自然风貌或社会话题为素材，记录生活与时代的不同侧面。</desc>
   </programme>
-  <programme start="20261217040000 +0800" stop="20261217043000 +0800" channel="靖洋卡通"><title lang="zh">喜喜公主(普)</title><desc>《喜喜公主》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  <programme start="20261217040000 +0800" stop="20261217043000 +0800" channel="靖洋卡通"><title lang="zh">喜喜公主(普)</title><desc lang="zh">《喜喜公主》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
   </programme>
-  <programme start="20261217043000 +0800" stop="20261217050000 +0800" channel="靖洋卡通"><title lang="zh">喜喜公主(普)</title><desc>《喜喜公主》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  <programme start="20261217043000 +0800" stop="20261217050000 +0800" channel="靖洋卡通"><title lang="zh">喜喜公主(普)</title><desc lang="zh">《喜喜公主》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
   </programme>
-  <programme start="20261217050000 +0800" stop="20261217053000 +0800" channel="靖洋卡通"><title lang="zh">華Doll(普)</title><desc>《華Doll》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  <programme start="20261217050000 +0800" stop="20261217053000 +0800" channel="靖洋卡通"><title lang="zh">華Doll(普)</title><desc lang="zh">《華Doll》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
   </programme>
-  <programme start="20261217053000 +0800" stop="20261217060000 +0800" channel="靖洋卡通"><title lang="zh">華Doll(普)</title><desc>《華Doll》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  <programme start="20261217053000 +0800" stop="20261217060000 +0800" channel="靖洋卡通"><title lang="zh">華Doll(普)</title><desc lang="zh">《華Doll》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
   </programme>
-  <programme start="20261217060000 +0800" stop="20261217063000 +0800" channel="靖洋卡通"><title lang="zh">月刊妄想科學(普)</title><desc>《月刊妄想科學》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
+  <programme start="20261217060000 +0800" stop="20261217063000 +0800" channel="靖洋卡通"><title lang="zh">月刊妄想科學(普)</title><desc lang="zh">《月刊妄想科學》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
   </programme>
-  <programme start="20261217063000 +0800" stop="20261217070000 +0800" channel="靖洋卡通"><title lang="zh">動物發明家(普)</title><desc>《動物發明家》是一档纪录纪实类节目，以真实人物、自然风貌或社会话题为素材，记录生活与时代的不同侧面。</desc>
+  <programme start="20261217063000 +0800" stop="20261217070000 +0800" channel="靖洋卡通"><title lang="zh">動物發明家(普)</title><desc lang="zh">《動物發明家》是一档纪录纪实类节目，以真实人物、自然风貌或社会话题为素材，记录生活与时代的不同侧面。</desc>
   </programme>
-  <programme start="20261217070000 +0800" stop="20261217073000 +0800" channel="靖洋卡通"><title lang="zh">黏土變變樂(普)</title><desc>《黏土變變樂》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  <programme start="20261217070000 +0800" stop="20261217073000 +0800" channel="靖洋卡通"><title lang="zh">黏土變變樂(普)</title><desc lang="zh">《黏土變變樂》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
-  <programme start="20261217073000 +0800" stop="20261217080000 +0800" channel="靖洋卡通"><title lang="zh">黏土變變樂(普)</title><desc>《黏土變變樂》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  <programme start="20261217073000 +0800" stop="20261217080000 +0800" channel="靖洋卡通"><title lang="zh">黏土變變樂(普)</title><desc lang="zh">《黏土變變樂》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217160000 +0800" stop="20261217163000 +0800" channel="靖洋卡通"><title lang="zh">黏土變變樂(普)</title><desc>《黏土變變樂》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217163000 +0800" stop="20261217170000 +0800" channel="靖洋卡通"><title lang="zh">黏土變變樂(普)</title><desc>《黏土變變樂》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217170000 +0800" stop="20261217173000 +0800" channel="靖洋卡通"><title lang="zh">頑皮豹2(普)</title><desc>《頑皮豹》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261217173000 +0800" stop="20261217180000 +0800" channel="靖洋卡通"><title lang="zh">神明渴求著遊戲。(普)</title><desc>《神明渴求著遊戲》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217183000 +0800" channel="靖洋卡通"><title lang="zh">喜喜公主(普)</title><desc>《喜喜公主》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261217183000 +0800" stop="20261217190000 +0800" channel="靖洋卡通"><title lang="zh">喜喜公主(普)</title><desc>《喜喜公主》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217193000 +0800" channel="靖洋卡通"><title lang="zh">華Doll(普)</title><desc>《華Doll》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261217193000 +0800" stop="20261217200000 +0800" channel="靖洋卡通"><title lang="zh">華Doll(普)</title><desc>《華Doll》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217203000 +0800" channel="靖洋卡通"><title lang="zh">月刊妄想科學(普)</title><desc>《月刊妄想科學》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
+  </programme>
+  <programme start="20261217203000 +0800" stop="20261217210000 +0800" channel="靖洋卡通"><title lang="zh">動物發明家(普)</title><desc>《動物發明家》是一档纪录纪实类节目，以真实人物、自然风貌或社会话题为素材，记录生活与时代的不同侧面。</desc>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217213000 +0800" channel="靖洋卡通"><title lang="zh">機甲戰龍2(普)</title><desc>《機甲戰龍》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217213000 +0800" stop="20261217220000 +0800" channel="靖洋卡通"><title lang="zh">機甲戰龍2(普)</title><desc>《機甲戰龍》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217220000 +0800" stop="20261217223000 +0800" channel="靖洋卡通"><title lang="zh">頑皮豹2(普)</title><desc>《頑皮豹》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261217223000 +0800" stop="20261217230000 +0800" channel="靖洋卡通"><title lang="zh">神明渴求著遊戲。(普)</title><desc>《神明渴求著遊戲》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261217233000 +0800" channel="靖洋卡通"><title lang="zh">黏土變變樂(普)</title><desc>《黏土變變樂》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261217233000 +0800" stop="20261218000000 +0800" channel="靖洋卡通"><title lang="zh">黏土變變樂(普)</title><desc>《黏土變變樂》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217010000 +0800" channel="靖洋戏剧"><title lang="zh">孽吻(13)(護)</title><desc>《孽吻(護)》是一档戏曲曲艺类节目，呈现传统戏曲选段、名家唱腔或曲艺表演，展现传统艺术魅力。</desc>
   </programme>
@@ -40469,35 +40739,41 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217021508 +0800" channel="黑莓动画"><title lang="zh">01_一念永恒合集篇</title>
   </programme>
+  <programme start="20261217000000 +0800" stop="20261217000001 +0800" channel="黑莓动画"><title lang="zh">01_一念永恒合集篇</title>
+  </programme>
   <programme start="20261217000001 +0800" stop="20261217021508 +0800" channel="黑莓动画"><title lang="zh">01_一念永恒合集篇</title>
   </programme>
   <programme start="20261217000000 +0800" stop="20261217010611 +0800" channel="黑莓电影"><title lang="zh">献王虫谷</title>
+  </programme>
+  <programme start="20261217000000 +0800" stop="20261217000001 +0800" channel="黑莓电影"><title lang="zh">献王虫谷</title>
   </programme>
   <programme start="20261217000001 +0800" stop="20261217010611 +0800" channel="黑莓电影"><title lang="zh">献王虫谷</title>
   </programme>
   <programme start="20261217002900 +0800" stop="20261217003100 +0800" channel="黑龙江卫视"><title lang="zh">纪录片</title><desc lang="zh">以真实生活为创作素材，以真人真事为表现对象，通过非虚构的艺术手法，对现实进行观察、记录与思考的影视作品形式。纪录片涵盖自然地理、人文历史、社会现实、科技探索等多元题材，兼具纪实性、思想性与艺术性，是记录时代变迁、传承文化记忆的重要载体。</desc>
   </programme>
-  <programme start="20261217003100 +0800" stop="20261217010100 +0800" channel="黑龙江卫视"><title lang="zh">青春中国</title><desc>大型青春励志纪录电影，由中央新闻纪录电影制片厂出品，以中国参加亚丁湾维和部队的海军陆战队女队员宋玺、科技博主何世杰、贵州省赤水县乡村教师杨文平、十九大代表刘仔才等六位青年人的故事为主线，串联起新中国七十年的发展历程，并结合大量珍贵历史影像，展现一代代中国青年用奋斗书写青春的时代主题。</desc>
+  <programme start="20261217003100 +0800" stop="20261217010100 +0800" channel="黑龙江卫视"><title lang="zh">青春中国</title><desc lang="zh">大型青春励志纪录电影，由中央新闻纪录电影制片厂出品，以中国参加亚丁湾维和部队的海军陆战队女队员宋玺、科技博主何世杰、贵州省赤水县乡村教师杨文平、十九大代表刘仔才等六位青年人的故事为主线，串联起新中国七十年的发展历程，并结合大量珍贵历史影像，展现一代代中国青年用奋斗书写青春的时代主题。</desc>
   </programme>
   <programme start="20261217010100 +0800" stop="20261217010400 +0800" channel="黑龙江卫视"><title lang="zh">纪录片</title><desc lang="zh">以真实生活为创作素材，以真人真事为表现对象，通过非虚构的艺术手法，对现实进行观察、记录与思考的影视作品形式。纪录片涵盖自然地理、人文历史、社会现实、科技探索等多元题材，兼具纪实性、思想性与艺术性，是记录时代变迁、传承文化记忆的重要载体。</desc>
+  </programme>
+  <programme start="20261217010400 +0800" stop="20261217014400 +0800" channel="黑龙江卫视"><title lang="zh">幸福驿站</title><desc>黑龙江卫视人文情感类节目，以“讲好中国故事、传播中国价值、传递中国精神”为宗旨，每期邀请一位平凡人物走进演播室，通过真情讲述和情感互动，挖掘主人公追寻幸福、坚守信念的感人故事。节目曾记录援非医生的仁爱担当、花甲老人的环球探险、三代完达山人的垦荒坚守、消防员护航亚冬的幕后奉献等真实故事，以“小成本、大情怀、正能量”的创作理念，传递“奋斗出来的幸福”的价值追求。</desc>
   </programme>
   <programme start="20261217015200 +0800" stop="20261217022700 +0800" channel="黑龙江卫视"><title lang="zh">幸福驿站</title><desc lang="zh">黑龙江卫视人文情感类节目，以“讲好中国故事、传播中国价值、传递中国精神”为宗旨，每期邀请一位平凡人物走进演播室，通过真情讲述和情感互动，挖掘主人公追寻幸福、坚守信念的感人故事。节目曾记录援非医生的仁爱担当、花甲老人的环球探险、三代完达山人的垦荒坚守、消防员护航亚冬的幕后奉献等真实故事，以“小成本、大情怀、正能量”的创作理念，传递“奋斗出来的幸福”的价值追求。</desc>
   </programme>
   <programme start="20261217022700 +0800" stop="20261217030500 +0800" channel="黑龙江卫视"><title lang="zh">劳动最光荣</title><desc lang="zh">黑龙江卫视首创的劳动体验纪实节目，主持人体验员拜各行业劳动者为师，全程参与冬捕渔工、煤矿工人、特警、护林员等职业的日常工作，在真实的汗水与坚守中展现“幸福生活要靠劳动来创造”的主题。</desc>
   </programme>
-  <programme start="20261217030500 +0800" stop="20261217034600 +0800" channel="黑龙江卫视"><title lang="zh">新青年新思想</title><desc>全国首档青年理论宣讲节目，由中共黑龙江省委宣传部策划监制、黑龙江广播电视台制作。节目邀请科技、文化、扶贫、公益等各领域青年榜样作为“青春分享人”，以演讲形式讲述亲身经历的奋斗故事，同时邀请清华大学马克思主义学院院长艾四林等理论专家作为“青春护航人”进行现场解读。分享主题涵盖大兴机场建设、国漫崛起、南极科考、扶贫攻坚等时代热点，通过“感性分享+理性解读”的双向互动，展现新时代中国青年践行社会主义核心价值观的责任担当。</desc>
+  <programme start="20261217030500 +0800" stop="20261217034600 +0800" channel="黑龙江卫视"><title lang="zh">新青年新思想</title><desc lang="zh">全国首档青年理论宣讲节目，由中共黑龙江省委宣传部策划监制、黑龙江广播电视台制作。节目邀请科技、文化、扶贫、公益等各领域青年榜样作为“青春分享人”，以演讲形式讲述亲身经历的奋斗故事，同时邀请清华大学马克思主义学院院长艾四林等理论专家作为“青春护航人”进行现场解读。分享主题涵盖大兴机场建设、国漫崛起、南极科考、扶贫攻坚等时代热点，通过“感性分享+理性解读”的双向互动，展现新时代中国青年践行社会主义核心价值观的责任担当。</desc>
   </programme>
-  <programme start="20261217034600 +0800" stop="20261217040400 +0800" channel="黑龙江卫视"><title lang="zh">劳动最光荣</title><desc>黑龙江卫视首创的劳动体验纪实节目，主持人体验员拜各行业劳动者为师，全程参与冬捕渔工、煤矿工人、特警、护林员等职业的日常工作，在真实的汗水与坚守中展现“幸福生活要靠劳动来创造”的主题。</desc>
+  <programme start="20261217034600 +0800" stop="20261217040400 +0800" channel="黑龙江卫视"><title lang="zh">劳动最光荣</title><desc lang="zh">黑龙江卫视首创的劳动体验纪实节目，主持人体验员拜各行业劳动者为师，全程参与冬捕渔工、煤矿工人、特警、护林员等职业的日常工作，在真实的汗水与坚守中展现“幸福生活要靠劳动来创造”的主题。</desc>
   </programme>
   <programme start="20261217040400 +0800" stop="20261217041600 +0800" channel="黑龙江卫视"><title lang="zh">这就是黑龙江</title><desc lang="zh">黑龙江卫视全英新闻播报节目，前身为2003年6月开播的《英语新闻》，是东北地区唯一一档英文新闻资讯节目。面向在华外籍人士、大中专院校师生及北美地区观众，从政治、经济、文化、社会等视角，以易于外籍受众接受的方式展示老工业基地振兴和黑龙江省的发展局面。</desc>
   </programme>
-  <programme start="20261217041600 +0800" stop="20261217042400 +0800" channel="黑龙江卫视"><title lang="zh">劳动最光荣</title><desc>黑龙江卫视首创的劳动体验纪实节目，主持人体验员拜各行业劳动者为师，全程参与冬捕渔工、煤矿工人、特警、护林员等职业的日常工作，在真实的汗水与坚守中展现“幸福生活要靠劳动来创造”的主题。</desc>
+  <programme start="20261217041600 +0800" stop="20261217042400 +0800" channel="黑龙江卫视"><title lang="zh">劳动最光荣</title><desc lang="zh">黑龙江卫视首创的劳动体验纪实节目，主持人体验员拜各行业劳动者为师，全程参与冬捕渔工、煤矿工人、特警、护林员等职业的日常工作，在真实的汗水与坚守中展现“幸福生活要靠劳动来创造”的主题。</desc>
   </programme>
-  <programme start="20261217042400 +0800" stop="20261217043600 +0800" channel="黑龙江卫视"><title lang="zh">这就是黑龙江</title><desc>黑龙江卫视全英新闻播报节目，前身为2003年6月开播的《英语新闻》，是东北地区唯一一档英文新闻资讯节目。面向在华外籍人士、大中专院校师生及北美地区观众，从政治、经济、文化、社会等视角，以易于外籍受众接受的方式展示老工业基地振兴和黑龙江省的发展局面。</desc>
+  <programme start="20261217042400 +0800" stop="20261217043600 +0800" channel="黑龙江卫视"><title lang="zh">这就是黑龙江</title><desc lang="zh">黑龙江卫视全英新闻播报节目，前身为2003年6月开播的《英语新闻》，是东北地区唯一一档英文新闻资讯节目。面向在华外籍人士、大中专院校师生及北美地区观众，从政治、经济、文化、社会等视角，以易于外籍受众接受的方式展示老工业基地振兴和黑龙江省的发展局面。</desc>
   </programme>
-  <programme start="20261217043600 +0800" stop="20261217051900 +0800" channel="黑龙江卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217043600 +0800" stop="20261217051900 +0800" channel="黑龙江卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
-  <programme start="20261217051900 +0800" stop="20261217054600 +0800" channel="黑龙江卫视"><title lang="zh">电视剧</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217051900 +0800" stop="20261217054600 +0800" channel="黑龙江卫视"><title lang="zh">电视剧</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
   <programme start="20261217054600 +0800" stop="20261217060500 +0800" channel="黑龙江卫视"><title lang="zh">凌晨剧场</title><desc lang="zh">吉林卫视午夜时段电视剧场，前身为“星河剧场”，播出时间为凌晨时段。主要播出刑侦、悬疑、谍战等类型剧集，多采用多集连播模式，满足夜班族及深夜收视群体的观剧需求。</desc>
   </programme>
@@ -40511,7 +40787,7 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217070000 +0800" stop="20261217070300 +0800" channel="黑龙江卫视"><title lang="zh">中华人民共和国国歌</title><desc lang="zh">《 义勇军进行曲 》是1935年5月在 中国 上海 上映的 华语电影 《 风云儿女 》的 主题歌 。此歌先有歌词再配以乐曲， 田汉 作词、 聂耳 谱上 人声主旋律 、 阿隆·阿甫夏洛穆夫 编写 管弦乐 总谱。</desc>
   </programme>
-  <programme start="20261217070300 +0800" stop="20261217080000 +0800" channel="黑龙江卫视"><title lang="zh">电视剧:铁血玫瑰</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217070300 +0800" stop="20261217080000 +0800" channel="黑龙江卫视"><title lang="zh">电视剧:铁血玫瑰</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
   <programme start="20261217080000 +0800" stop="20261217084300 +0800" channel="黑龙江卫视"><title lang="zh">动画片</title><desc lang="zh">《动画片1》是一部面向儿童的动画节目，通过生动有趣的故事和精美的画面，向孩子们传递友谊、勇气和正能量。该节目旨在为孩子们提供娱乐和教育内容，促进儿童的身心健康发展。</desc>
   </programme>
@@ -40531,9 +40807,9 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217145400 +0800" stop="20261217150500 +0800" channel="黑龙江卫视"><title lang="zh">阳光剧场:铁血玫瑰</title><desc lang="zh">《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
   </programme>
-  <programme start="20261217150500 +0800" stop="20261217153800 +0800" channel="黑龙江卫视"><title lang="zh">开课啦</title><desc>黑龙江卫视大型音乐文化真人秀，由伍洲彤主持，邀请知名音乐人走进中小学校园，与学生共同完成一堂音乐主题的公开课。节目打破传统课堂界限，通过音乐知识讲解、现场弹唱互动、校园乐队展示等形式，将音乐教育与综艺元素融合，让孩子们在轻松氛围中感受音乐的魅力与力量，激发艺术兴趣与创造力。</desc>
+  <programme start="20261217150500 +0800" stop="20261217153800 +0800" channel="黑龙江卫视"><title lang="zh">开课啦</title><desc lang="zh">黑龙江卫视大型音乐文化真人秀，由伍洲彤主持，邀请知名音乐人走进中小学校园，与学生共同完成一堂音乐主题的公开课。节目打破传统课堂界限，通过音乐知识讲解、现场弹唱互动、校园乐队展示等形式，将音乐教育与综艺元素融合，让孩子们在轻松氛围中感受音乐的魅力与力量，激发艺术兴趣与创造力。</desc>
   </programme>
-  <programme start="20261217153800 +0800" stop="20261217160000 +0800" channel="黑龙江卫视"><title lang="zh">电视剧:铁血玫瑰</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217153800 +0800" stop="20261217160000 +0800" channel="黑龙江卫视"><title lang="zh">电视剧:铁血玫瑰</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
   <programme start="20261217160000 +0800" stop="20261217164000 +0800" channel="黑龙江卫视"><title lang="zh">阳光剧场:铁血玫瑰</title><desc lang="zh">《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
   </programme>
@@ -40541,7 +40817,7 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217174300 +0800" stop="20261217180200 +0800" channel="黑龙江卫视"><title lang="zh">阳光剧场:铁血玫瑰</title><desc lang="zh">《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
   </programme>
-  <programme start="20261217180200 +0800" stop="20261217181800 +0800" channel="黑龙江卫视"><title lang="zh">剧好看</title><desc>黑龙江卫视电视剧宣介栏目，以“好剧抢先看，精彩不错过”为宗旨，每期聚焦黑龙江卫视热播及即将播出的重点剧目，通过精彩片花、剧情解析、主创访谈、幕后揭秘等形式，全方位呈现剧集亮点。栏目涵盖古装、年代、谍战、情感、家庭等多元题材，为观众提供追剧指南与观剧参考。</desc>
+  <programme start="20261217180200 +0800" stop="20261217181800 +0800" channel="黑龙江卫视"><title lang="zh">剧好看</title><desc lang="zh">黑龙江卫视电视剧宣介栏目，以“好剧抢先看，精彩不错过”为宗旨，每期聚焦黑龙江卫视热播及即将播出的重点剧目，通过精彩片花、剧情解析、主创访谈、幕后揭秘等形式，全方位呈现剧集亮点。栏目涵盖古装、年代、谍战、情感、家庭等多元题材，为观众提供追剧指南与观剧参考。</desc>
   </programme>
   <programme start="20261217181800 +0800" stop="20261217182400 +0800" channel="黑龙江卫视"><title lang="zh">于硕说天气</title><desc lang="zh">黑龙江卫视全国首创以主持人名字命名的天气服务类节目，于硕以清新自然、轻松亲切的风格，通过室外亲身感受与现场直播相结合的方式传递阴晴冷暖，同时融入出行、旅游、生活常识等实用信息，成为龙江观众最喜爱的气象节目之一。</desc>
   </programme>
@@ -40563,9 +40839,9 @@ This will be a film of a lifetime.</desc>
   </programme>
   <programme start="20261217202000 +0800" stop="20261217202100 +0800" channel="黑龙江卫视"><title lang="zh">电视剧:若你安好便是晴天(26)</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
-  <programme start="20261217202100 +0800" stop="20261217211200 +0800" channel="黑龙江卫视"><title lang="zh">电视剧:若你安好便是晴天(26)</title><desc>电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
+  <programme start="20261217202100 +0800" stop="20261217211200 +0800" channel="黑龙江卫视"><title lang="zh">电视剧:若你安好便是晴天(26)</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
-  <programme start="20261217211200 +0800" stop="20261217211300 +0800" channel="黑龙江卫视"><title lang="zh">幸福驿站</title><desc>黑龙江卫视人文情感类节目，以“讲好中国故事、传播中国价值、传递中国精神”为宗旨，每期邀请一位平凡人物走进演播室，通过真情讲述和情感互动，挖掘主人公追寻幸福、坚守信念的感人故事。节目曾记录援非医生的仁爱担当、花甲老人的环球探险、三代完达山人的垦荒坚守、消防员护航亚冬的幕后奉献等真实故事，以“小成本、大情怀、正能量”的创作理念，传递“奋斗出来的幸福”的价值追求。</desc>
+  <programme start="20261217211200 +0800" stop="20261217211300 +0800" channel="黑龙江卫视"><title lang="zh">幸福驿站</title><desc lang="zh">黑龙江卫视人文情感类节目，以“讲好中国故事、传播中国价值、传递中国精神”为宗旨，每期邀请一位平凡人物走进演播室，通过真情讲述和情感互动，挖掘主人公追寻幸福、坚守信念的感人故事。节目曾记录援非医生的仁爱担当、花甲老人的环球探险、三代完达山人的垦荒坚守、消防员护航亚冬的幕后奉献等真实故事，以“小成本、大情怀、正能量”的创作理念，传递“奋斗出来的幸福”的价值追求。</desc>
   </programme>
   <programme start="20261217211300 +0800" stop="20261217211400 +0800" channel="黑龙江卫视"><title lang="zh">电视剧:若你安好便是晴天(26)</title><desc lang="zh">电视剧在各地有着不同的称呼，在美国，以电影方式制作的电视剧称作“ 电视电影 ”，按照传统 戏剧 拍摄制作的电视剧称作“电视戏剧”。在苏联称作“电视故事片”，在日本称作“电视小说”。“电视剧”早期在中国大陆类似的概念为“电视小戏”，1958年直播《 一口菜饼子 》时，当时的编导认为这类型电视节目不同于过往的“电视小戏”，也不同于苏联的“电视故事片”，所以称呼这类电视节目为“电视剧”。台湾、香港、澳门也沿用了这个说法 [ 1 ] 。</desc>
   </programme>
@@ -40834,6 +41110,28 @@ This will be a film of a lifetime.</desc>
   <programme start="20261217222600 +0800" stop="20261217231500 +0800" channel="黑龙江都市"><title lang="zh">午夜剧场</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
   </programme>
   <programme start="20261217231500 +0800" stop="20261218000000 +0800" channel="黑龙江都市"><title lang="zh">午夜剧场</title><desc>《午后剧场》是电视台在午后时段播出的电视剧场，通常播放热门电视剧。该剧场为观众提供了丰富的电视剧内容，满足不同观众的观看需求。</desc>
+  </programme>
+  <programme start="20261217063000 +0800" stop="20261217064000 +0800" channel="齐河综合"><title lang="zh">彩条ok</title><desc>《彩条ok》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217064000 +0800" stop="20261217065000 +0800" channel="齐河综合"><title lang="zh">彩条ok</title><desc>《彩条ok》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217065000 +0800" stop="20261217070000 +0800" channel="齐河综合"><title lang="zh">彩条ok</title><desc>《彩条ok》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261217070000 +0800" stop="20261217071200 +0800" channel="齐河综合"><title lang="zh">齐河新闻</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
+  </programme>
+  <programme start="20261217120300 +0800" stop="20261217121500 +0800" channel="齐河综合"><title lang="zh">齐河新闻</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
+  </programme>
+  <programme start="20261217183000 +0800" stop="20261217185700 +0800" channel="齐河综合"><title lang="zh">山东新闻</title><desc>《山东新闻联播》是山东省级频道中最重要的主流新闻节目，内容涵盖山东社会政治经济生活的各个层面，权威性强，影响力大。节目高度获得党政官员及社会主流人群的关注。</desc>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217193500 +0800" channel="齐河综合"><title lang="zh">中央新闻</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
+  </programme>
+  <programme start="20261217194900 +0800" stop="20261217201900 +0800" channel="齐河综合"><title lang="zh">德州新闻</title><desc>《德州新闻》是山东省德州市的本地新闻节目，主要报道德州市的政治、经济、社会、文化等方面的新闻事件和动态。该节目旨在为观众提供及时、准确的本地新闻信息，帮助观众了解德州的发展变化。</desc>
+  </programme>
+  <programme start="20261217203400 +0800" stop="20261217204600 +0800" channel="齐河综合"><title lang="zh">齐河新闻</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
+  </programme>
+  <programme start="20261217223800 +0800" stop="20261217225000 +0800" channel="齐河综合"><title lang="zh">齐河新闻</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
+  </programme>
+  <programme start="20261217233800 +0800" stop="20261218063000 +0800" channel="齐河综合"><title lang="zh">彩条ok</title><desc>《彩条ok》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261217000001 +0800" stop="20261217060000 +0800" channel="齐齐哈尔综合"><title lang="zh">子夜剧场3集</title><desc>《子夜剧场3集》是一部电视剧作品，围绕人物关系与生活故事展开叙事，展现不同境遇下的人物选择与情感变化。</desc>
   </programme>

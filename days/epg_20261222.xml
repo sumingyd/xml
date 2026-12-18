@@ -3,6 +3,8 @@
   </channel>
   <channel id="ViuTV"><display-name lang="zh">ViuTV</display-name>
   </channel>
+  <channel id="翡翠台"><display-name lang="zh">翡翠台</display-name><display-name lang="zh">TVBJADE</display-name><display-name lang="zh">TVB翡翠台</display-name><display-name lang="zh">无线翡翠台</display-name><display-name lang="zh">翡翠台(港)</display-name>
+  </channel>
   <channel id="韩国娱乐"><display-name lang="zh">韩国娱乐</display-name><display-name lang="zh">韓國娛樂台 KMTV</display-name><display-name lang="zh">韩国娱乐台</display-name><display-name lang="zh">韓國娛樂台KMTV</display-name>
   </channel>
   <channel id="靖天卡通"><display-name lang="zh">靖天卡通</display-name><display-name lang="zh">靖天卡通台</display-name><display-name lang="zh">靖天卡通台 HD</display-name>
@@ -19,6 +21,8 @@
   </channel>
   <channel id="ROCK Action"><display-name lang="zh">ROCK Action</display-name><display-name lang="zh">ROCKACTION(HD)</display-name><display-name lang="zh">ROCK Action HD</display-name><display-name lang="zh">Rock Action</display-name>
   </channel>
+  <channel id="华视教育"><display-name lang="zh">华视教育</display-name><display-name lang="zh">華視教育體育文化台</display-name>
+  </channel>
   <programme start="20261222005500 +0800" stop="20261222030500 +0800" channel="ROCK Action"><title lang="zh">白宮末日</title><desc lang="zh">(2013) 當重裝雇傭兵圍攻白宮,一名面試特勤局失敗的特警必須衝破封鎖線,奮力營救總統、拯救被扣為人質的女兒,並阻止第三次世界大戰爆發。</desc>
   </programme>
   <programme start="20261222030500 +0800" stop="20261222045500 +0800" channel="ROCK Action"><title lang="zh">騎士出任務</title><desc lang="zh">(2010) 當一對亡命鴛鴦那段光鮮亮麗卻時而致命的冒險,演變成充滿背叛、死裡逃生、虛假身分以及令人頭昏眼花的愛情糾葛迷宮時,他們才終於意識到,此時此刻唯一能指望的,就只有彼此了。</desc>
@@ -26,6 +30,8 @@
   <programme start="20261222045500 +0800" stop="20261222063500 +0800" channel="ROCK Action"><title lang="zh">捍衛任務</title><desc lang="zh">(2014) 當暴徒襲擊前刺客約翰·維克(基努·李維 飾)時,他們完全不知道自己招惹了一位黑道傳奇。維克將紐約市變成彈痕累累的戰場,展開一場毫不留情的追殺與復仇。</desc>
   </programme>
   <programme start="20261222063500 +0800" stop="20261222081500 +0800" channel="ROCK Action"><title lang="zh">功夫皇帝方世玉</title><desc lang="zh">(1993) 武林高手加入紅蓮花會,圖謀推翻暴君。總督追捕會眾,一名武者在爭奪商人之女的比武招親中墜入愛河,性別角色顛倒的武俠喜劇就此展開。</desc>
+  </programme>
+  <programme start="20261222063500 +0800" stop="20261222081500 +0800" channel="ROCK Action"><title lang="zh">方世玉</title><desc lang="zh">武林高手加入紅蓮花會,圖謀推翻暴君.總督追捕會眾,一名武者在爭奪商人之女的比武招親中墜入愛河,性別角色顛倒的武俠喜劇就此展開.</desc>
   </programme>
   <programme start="20261222015000 +0800" stop="20261222041000 +0800" channel="STAR Gold"><title lang="zh">Dulhan Hum Le Jayenge</title><desc lang="zh">Sapna and Raja meet while touring Europe and fall in love. Raja sets out to impress all three of her uncles and marry her with their consent. Release Year: 2000 Director: David Dhawan</desc>
   </programme>
@@ -65,15 +71,29 @@
   </programme>
   <programme start="20261222004000 +0800" stop="20261222021000 +0800" channel="tvN"><title lang="zh">宇宙年糕店:4</title><desc lang="zh">&lt;蹦蹦地球娛樂室&gt;的衍生節目,以全新的背景-年糕店為舞台,成員們將再次集結,展現不一樣的化學反應和綜藝魅力。</desc>
   </programme>
+  <programme start="20261222004000 +0800" stop="20261222021000 +0800" channel="tvN"><title lang="zh">宇宙年糕店 #4</title><desc lang="zh">《蹦蹦地球娛樂室》的衍生節目,以全新的背景-年糕店為舞台,成員們將再次集結,展現不一樣的化學反應和綜藝魅力.</desc>
+  </programme>
+  <programme start="20261222004000 +0800" stop="20261222085000 +0800" channel="tvN"><title lang="zh">帳篷外是歐洲 : 意大利篇 #10</title><desc lang="zh">露營老手羅美蘭將帶領三名新手郭善英、李主儐及李世榮展開一場浪漫的露營之旅,走訪意大利不為人知的美景.</desc>
+  </programme>
   <programme start="20261222021000 +0800" stop="20261222022500 +0800" channel="tvN"><title lang="zh">Sam Kim名廚煮意:10</title><desc lang="zh">從意大利面到西班牙料理，從主菜到甜品，大廚Sam Kim都會一一教你做！快跟著Sam Kim一起製作簡單易做的料理，享受下廚的樂趣！</desc>
+  </programme>
+  <programme start="20261222021000 +0800" stop="20261222022500 +0800" channel="tvN"><title lang="zh">Sam Kim名廚煮意 #10</title><desc lang="zh">從意大利面到西班牙料理,從主菜到甜品,大廚Sam Kim都會一一教你做!快跟著Sam Kim一起製作簡單易做的料理,享受下廚的樂趣!</desc>
   </programme>
   <programme start="20261222022500 +0800" stop="20261222040000 +0800" channel="tvN"><title lang="zh">大逃出-都市怪談:2</title><desc lang="zh">六名膽小的密室逃脫玩家被困在令人毛骨悚然的都市傳說中！為了在這場極限冒險中生存，他們必須面對驚悚的謎團、難以預料的反轉，並克服自身的恐懼，才能順利逃脫。</desc>
   </programme>
+  <programme start="20261222022500 +0800" stop="20261222040000 +0800" channel="tvN"><title lang="zh">大逃出:都市怪談 #2</title><desc lang="zh">玩家被困在令人毛骨悚然的都市傳說中!為了在這場極限冒險中生存,他們必須面對驚悚的謎團、難以預料的反轉,並克服自身的恐懼,才能順利逃脫.</desc>
+  </programme>
   <programme start="20261222040000 +0800" stop="20261222052000 +0800" channel="tvN"><title lang="zh">未婚男女的效率戀愛:9</title><desc lang="zh">改編自同名網路漫畫，講述一名決心投入愛情的女子，在相親過程中遇見兩位魅力截然不同的男子，在被吸引與動搖之間找尋真愛的過程。</desc>
+  </programme>
+  <programme start="20261222040000 +0800" stop="20261222052000 +0800" channel="tvN"><title lang="zh">未婚男女的效率戀愛 #9</title><desc lang="zh">改編自同名網路漫畫,講述一名決心投入愛情的女子,在相親過程中遇見兩位魅力截然不同的男子,在被吸引與動搖之間找尋真愛的過程.</desc>
   </programme>
   <programme start="20261222052000 +0800" stop="20261222063000 +0800" channel="tvN"><title lang="zh">未婚男女的效率戀愛:10</title><desc lang="zh">改編自同名網路漫畫，講述一名決心投入愛情的女子，在相親過程中遇見兩位魅力截然不同的男子，在被吸引與動搖之間找尋真愛的過程。</desc>
   </programme>
+  <programme start="20261222052000 +0800" stop="20261222063000 +0800" channel="tvN"><title lang="zh">未婚男女的效率戀愛 #10</title><desc lang="zh">改編自同名網路漫畫,講述一名決心投入愛情的女子,在相親過程中遇見兩位魅力截然不同的男子,在被吸引與動搖之間找尋真愛的過程.</desc>
+  </programme>
   <programme start="20261222063000 +0800" stop="20261222070000 +0800" channel="tvN"><title lang="zh">香港解鎖:1</title><desc lang="zh">四位好奇的東南亞參賽者展開一場充滿活力的解鎖旅程，深入香港標誌性景點與隱世角落，親身破解這座城市的趣聞與文化謎團。</desc>
+  </programme>
+  <programme start="20261222063000 +0800" stop="20261222070000 +0800" channel="tvN"><title lang="zh">香港解鎖 #1</title><desc lang="zh">四位好奇的東南亞參賽者展開一場充滿活力的解鎖旅程,深入香港標誌性景點與隱世角落,親身破解這座城市的趣聞與文化謎團.</desc>
   </programme>
   <programme start="20261222070000 +0800" stop="20261222085000 +0800" channel="tvN"><title lang="zh">帳篷外是歐洲 - 意大利篇:10</title><desc lang="zh">露營老手羅美蘭將帶領三名新手郭善英、李主儐及李世榮展開一場浪漫的露營之旅，走訪意大利不為人知的美景。</desc>
   </programme>
@@ -82,6 +102,28 @@
   <programme start="20261222030000 +0800" stop="20261222060000 +0800" channel="冰火频道"><title lang="zh">Madonna 熟女: 肉體契約</title><desc>《Madonna 熟女: 人妻瘋狂失控》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261222060000 +0800" stop="20261222080000 +0800" channel="冰火频道"><title lang="zh">櫻美櫻: 白衣天使的告別</title><desc>《櫻美櫻: 白衣天使的告別》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222003000 +0800" channel="华视教育"><title lang="zh">健身活力Show</title><desc lang="zh">不同的運動對身體都有著不同的訓練效果，健身活力Show 視頻是由中華民國健身運動協會針對不同需求的收視族群而製作的健身活力Show 居家運動，單元長度共分為5、10、15及30分鐘。您可以依照自己的喜好及需求挑選自己喜歡的運動影片隨時做運動。不論您是哪個年齡層都可以試著針對自己的運動能力跟著老師一起動一下。</desc>
+  </programme>
+  <programme start="20261222003000 +0800" stop="20261222010000 +0800" channel="华视教育"><title lang="zh">希望系列－健康新知</title><desc lang="zh">健康生活等新知。</desc>
+  </programme>
+  <programme start="20261222010000 +0800" stop="20261222013000 +0800" channel="华视教育"><title lang="zh">Ｎｅｗｓ學生週報（國中）</title><desc lang="zh">Ｎｅｗｓ學生週報（國中）</desc>
+  </programme>
+  <programme start="20261222013000 +0800" stop="20261222020000 +0800" channel="华视教育"><title lang="zh">Ｎｅｗｓ學生週報（國中）</title><desc lang="zh">Ｎｅｗｓ學生週報（國中）</desc>
+  </programme>
+  <programme start="20261222020000 +0800" stop="20261222050000 +0800" channel="华视教育"><title lang="zh">馬叔禮國學講座－易經</title><desc lang="zh">馬叔禮國學講座－易經</desc>
+  </programme>
+  <programme start="20261222050000 +0800" stop="20261222053000 +0800" channel="华视教育"><title lang="zh">時哉時哉－國學講座</title><desc lang="zh">時哉時哉－國學講座</desc>
+  </programme>
+  <programme start="20261222053000 +0800" stop="20261222060000 +0800" channel="华视教育"><title lang="zh">金融管理（商專）</title><desc lang="zh">金融管理（商專）</desc>
+  </programme>
+  <programme start="20261222060000 +0800" stop="20261222063000 +0800" channel="华视教育"><title lang="zh">英文（一）（商專）</title><desc lang="zh">英文（一）（商專）</desc>
+  </programme>
+  <programme start="20261222063000 +0800" stop="20261222070000 +0800" channel="华视教育"><title lang="zh">金融法規（商專）</title><desc lang="zh">金融法規（商專）</desc>
+  </programme>
+  <programme start="20261222070000 +0800" stop="20261222073000 +0800" channel="华视教育"><title lang="zh">投資學（商專）</title><desc lang="zh">投資學（商專）</desc>
+  </programme>
+  <programme start="20261222073000 +0800" stop="20261222080000 +0800" channel="华视教育"><title lang="zh">衍生性金融商品（商專）</title><desc lang="zh">衍生性金融商品（商專）</desc>
   </programme>
   <programme start="20261222000000 +0800" stop="20261222030000 +0800" channel="博斯高球1台"><title lang="zh">2026 PGA奧斯丁錦標賽 第四天</title><desc lang="zh">2026 PGA奧斯丁錦標賽 第四天</desc>
   </programme>
@@ -106,6 +148,30 @@
   <programme start="20261222060000 +0800" stop="20261222070000 +0800" channel="成人极品"><title lang="zh">開心速遞: 絕頂巨乳痴女</title><desc>《開心速遞: 初次登場-最上紗雪》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
   <programme start="20261222070000 +0800" stop="20261222080000 +0800" channel="成人极品"><title lang="zh">令和性典: 禁慾720小時</title><desc>《令和性典: 巨乳人妻-春菜花》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261222015000 +0800" stop="20261222020000 +0800" channel="翡翠台"><title lang="zh">財經新聞[粵]</title><desc lang="zh">緊貼市況，逢交易日下午5時50分報道當日本港和外圍股市行情，以及重點財經新聞。</desc>
+  </programme>
+  <programme start="20261222020000 +0800" stop="20261222022500 +0800" channel="翡翠台"><title lang="zh">利嘉閣地產45 周年真盤源特約：今日有樓睇[粵] 及 潮流生活誌[粵]</title><desc lang="zh">住屋與市民生活息息相關，節目為觀眾提供最新樓市成交及市場資訊，每集均設有不同專題，請來專家分享家居保養「小貼士」、講解置業法規。</desc>
+  </programme>
+  <programme start="20261222022500 +0800" stop="20261222023000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261222023000 +0800" stop="20261222031500 +0800" channel="翡翠台"><title lang="zh">六點半新聞報道[粵]</title><desc lang="zh">翡翠台每日下午六點半，報道本地、兩岸及國際重要新聞。</desc>
+  </programme>
+  <programme start="20261222031500 +0800" stop="20261222032000 +0800" channel="翡翠台"><title lang="zh">世界觀[粵]</title><desc>《世界觀[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261222032000 +0800" stop="20261222032500 +0800" channel="翡翠台"><title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵]</title><desc>《農本方參苓白朮散呈獻:天氣報告[粵]》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
+  </programme>
+  <programme start="20261222032500 +0800" stop="20261222033000 +0800" channel="翡翠台"><title lang="zh">有理說得清[粵]</title><desc lang="zh">兩位時事評論員屈穎妍、楊立門，同觀眾論盡天下事、國家事、香港事；大事小事，開門見山、言無不盡，《有理說得清》！</desc>
+  </programme>
+  <programme start="20261222053000 +0800" stop="20261222053300 +0800" channel="翡翠台"><title lang="zh">警是個大佬 SUPER 3 分鐘 [粵]</title><desc lang="zh">社團大佬高天遭伏擊重傷昏迷，靈魂意外附身於交通警許家佑。家佑輾轉成為臥底潛入社團，黑白雙雄為調查高天遇襲秘密、保護高天之女高方廷而合作，未料方廷對家佑萌生愛意……高天本望兒子高方杰接任話事人，方杰卻圖謀弒父並嫁禍家佑，方廷為穩住社團、挽救家人，被迫入局周旋。隨着母親離世的真相浮面，方廷似被仇恨侵蝕，逐步走向黑暗深淵。高天決心聯同家佑撥亂反正，要阻止真兇作惡，對方廷展開救贖，縱耗盡能量也在所不惜……</desc>
+  </programme>
+  <programme start="20261222053300 +0800" stop="20261222060000 +0800" channel="翡翠台"><title lang="zh">CreFIT 現金貸呈獻：夫妻肺片 第2季[粵]</title><desc lang="zh">《夫妻肺片》挾首季熱度，強勢回歸！第2季由單立文、胡蓓蔚、賴慰玲、胡諾言四位婚姻老將坐鎮，聯同星級嘉賓召開「夫妻求生訓練營」，探討浪漫愛情背後的漫長求生戰！新一季將更深入談論婚姻中的各種現實課題，拆解香港離婚率上升、「長老」同住攻防戰、同居不婚、外傭危機、婚姻保鮮訣等。節目特設「全男全女私密Talk」大爆秘密，也讓男女正面交鋒，再邀請專家即場「拆彈」，助天下夫婦從「激心」變「交心」，成功走到金婚！</desc>
+  </programme>
+  <programme start="20261222071500 +0800" stop="20261222074500 +0800" channel="翡翠台"><title lang="zh">晚間新聞[粵]</title><desc lang="zh">報道本地、兩岸、國際重要新聞以及體育消息，讓你洞悉各地大事及體壇動向。</desc>
+  </programme>
+  <programme start="20261222074500 +0800" stop="20261222075000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261222075000 +0800" stop="20261222075500 +0800" channel="翡翠台"><title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵] 及 潮流生活誌[粵]</title><desc>《農本方參苓白朮散呈獻:天氣報告[粵]》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
   </programme>
   <programme start="20261222000000 +0800" stop="20261222003000 +0800" channel="靖天卡通"><title lang="zh">地球防疫戰</title><desc lang="zh">劇情講述邪惡主宰將外星村莊居民變異成具有超能力的病毒，意圖污染地球。一位科學家為五名男孩植入特殊DNA，使他們成為抗病毒戰士，憑藉智慧與超能力拯救世界。</desc>
   </programme>
@@ -140,6 +206,8 @@
   <programme start="20261222073000 +0800" stop="20261222080000 +0800" channel="靖天卡通"><title lang="zh">保齡球少女！</title><desc lang="zh">劇情描述在一刻館高中保齡球社的五位女子高中生，在經歷失敗中成長、追逐勝利的夏日青春物語，並以長野縣千曲市為背景。</desc>
   </programme>
   <programme start="20261222000000 +0800" stop="20261222003000 +0800" channel="靖天日本"><title lang="zh">山陰漫遊日常:11</title><desc lang="zh">隨著著名的搞笑藝人，Doronzu石本的腳步，一起進行鳥取‧島根的巡禮吧，透過與當地居民的互動，了解山陰魅力的"山陰漫遊日常"，藉由每次的抽卡，依照指令在山陰進行各種隨機探訪的旅程。</desc>
+  </programme>
+  <programme start="20261222000000 +0800" stop="20261222083000 +0800" channel="靖天日本"><title lang="zh">剛好想起你</title><desc lang="zh">故事透過每年7月26日這天所發生的事情，以倒敘的方式描繪一段六年的感情，從結束到開始。7月26日是佐伯照生的生日，照生是一名舞者，因受傷而放棄舞蹈生涯，野原葉是個計程車司機，在他們倆每年一起度過7月26日的這一天，有時候是特別的，有時則是平凡的，但那些都是過去的甜蜜回憶，現在已回不去了。</desc>
   </programme>
   <programme start="20261222003000 +0800" stop="20261222010000 +0800" channel="靖天日本"><title lang="zh">山陰漫遊日常:12</title><desc lang="zh">隨著著名的搞笑藝人，Doronzu石本的腳步，一起進行鳥取‧島根的巡禮吧，透過與當地居民的互動，了解山陰魅力的"山陰漫遊日常"，藉由每次的抽卡，依照指令在山陰進行各種隨機探訪的旅程。</desc>
   </programme>

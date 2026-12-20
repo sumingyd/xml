@@ -3,9 +3,11 @@
   </channel>
   <channel id="ViuTV"><display-name lang="zh">ViuTV</display-name>
   </channel>
-  <channel id="韩国娱乐"><display-name lang="zh">韩国娱乐</display-name><display-name lang="zh">韓國娛樂台 KMTV</display-name><display-name lang="zh">韩国娱乐台</display-name><display-name lang="zh">韓國娛樂台KMTV</display-name>
+  <channel id="翡翠台"><display-name lang="zh">翡翠台</display-name><display-name lang="zh">TVBJADE</display-name><display-name lang="zh">TVB翡翠台</display-name><display-name lang="zh">无线翡翠台</display-name><display-name lang="zh">翡翠台(港)</display-name>
   </channel>
   <channel id="CCTV8K"><display-name lang="zh">CCTV-8K</display-name><display-name lang="zh">CCTV8K</display-name>
+  </channel>
+  <channel id="韩国娱乐"><display-name lang="zh">韩国娱乐</display-name><display-name lang="zh">韓國娛樂台 KMTV</display-name><display-name lang="zh">韩国娱乐台</display-name><display-name lang="zh">韓國娛樂台KMTV</display-name>
   </channel>
   <channel id="靖天卡通"><display-name lang="zh">靖天卡通</display-name><display-name lang="zh">靖天卡通台</display-name><display-name lang="zh">靖天卡通台 HD</display-name>
   </channel>
@@ -347,9 +349,17 @@
   </programme>
   <programme start="20261224002000 +0800" stop="20261224021000 +0800" channel="tvN"><title lang="zh">宇宙年糕店:12</title><desc lang="zh">&lt;蹦蹦地球娛樂室&gt;的衍生節目,以全新的背景-年糕店為舞台,成員們將再次集結,展現不一樣的化學反應和綜藝魅力。</desc>
   </programme>
+  <programme start="20261224021000 +0800" stop="20261224022500 +0800" channel="tvN"><title lang="zh">Sam Kim名廚煮意 #9</title><desc lang="zh">從意大利面到西班牙料理,從主菜到甜品,大廚Sam Kim都會一一教你做!快跟著Sam Kim一起製作簡單易做的料理,享受下廚的樂趣!</desc>
+  </programme>
+  <programme start="20261224022500 +0800" stop="20261224025000 +0800" channel="tvN"><title lang="zh">香港解鎖 #1</title><desc lang="zh">四位好奇的東南亞參賽者展開一場充滿活力的解鎖旅程,深入香港標誌性景點與隱世角落,親身破解這座城市的趣聞與文化謎團.</desc>
+  </programme>
   <programme start="20261224043000 +0800" stop="20261224053000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班:9</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎，但扣稅後不足以支撐退休，他決定繼續上班，將獎金視為心靈保險，以無所畏懼的新態度反擊職場。</desc>
   </programme>
+  <programme start="20261224043000 +0800" stop="20261224053000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班 #9</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎,但扣稅後不足以支撐退休,他決定繼續上班,將獎金視為心靈保險,以無所畏懼的新態度反擊職場.</desc>
+  </programme>
   <programme start="20261224053000 +0800" stop="20261224063000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班:10</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎，但扣稅後不足以支撐退休，他決定繼續上班，將獎金視為心靈保險，以無所畏懼的新態度反擊職場。</desc>
+  </programme>
+  <programme start="20261224053000 +0800" stop="20261224063000 +0800" channel="tvN"><title lang="zh">中頭獎還是要上班 #10</title><desc lang="zh">一名普通上班族意外中了13億韓元樂透頭獎,但扣稅後不足以支撐退休,他決定繼續上班,將獎金視為心靈保險,以無所畏懼的新態度反擊職場.</desc>
   </programme>
   <programme start="20261224063000 +0800" stop="20261224080000 +0800" channel="tvN"><title lang="zh">鄉村魔髮師2:3</title><desc lang="zh">人氣理髮廳第二季強勢回歸！國家級理髮師朴寶劍攜手李相二與新血高庚杓，在海岸城市統營為鄉親帶來更升級的造型、滿滿的笑聲與最暖心的陪伴！</desc>
   </programme>
@@ -411,6 +421,30 @@
   </programme>
   <programme start="20261224070000 +0800" stop="20261224080000 +0800" channel="成人极品"><title lang="zh">令和性典: 酒吧美女服務員</title><desc>《令和性典: 巨乳人妻-春菜花》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
+  <programme start="20261224015000 +0800" stop="20261224020000 +0800" channel="翡翠台"><title lang="zh">財經新聞[粵]</title><desc lang="zh">緊貼市況，逢交易日下午5時50分報道當日本港和外圍股市行情，以及重點財經新聞。</desc>
+  </programme>
+  <programme start="20261224020000 +0800" stop="20261224022500 +0800" channel="翡翠台"><title lang="zh">利嘉閣地產45 周年真盤源特約：今日有樓睇[粵] 及 潮流生活誌[粵]</title><desc lang="zh">住屋與市民生活息息相關，節目為觀眾提供最新樓市成交及市場資訊，每集均設有不同專題，請來專家分享家居保養「小貼士」、講解置業法規。</desc>
+  </programme>
+  <programme start="20261224022500 +0800" stop="20261224023000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261224023000 +0800" stop="20261224031500 +0800" channel="翡翠台"><title lang="zh">六點半新聞報道[粵]</title><desc lang="zh">翡翠台每日下午六點半，報道本地、兩岸及國際重要新聞。</desc>
+  </programme>
+  <programme start="20261224031500 +0800" stop="20261224032000 +0800" channel="翡翠台"><title lang="zh">世界觀[粵]</title><desc>《世界觀[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261224032000 +0800" stop="20261224032500 +0800" channel="翡翠台"><title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵]</title><desc>《農本方參苓白朮散呈獻:天氣報告[粵]》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
+  </programme>
+  <programme start="20261224032500 +0800" stop="20261224033000 +0800" channel="翡翠台"><title lang="zh">有理說得清[粵]</title><desc lang="zh">兩位時事評論員屈穎妍、楊立門，同觀眾論盡天下事、國家事、香港事；大事小事，開門見山、言無不盡，《有理說得清》！</desc>
+  </programme>
+  <programme start="20261224053000 +0800" stop="20261224053300 +0800" channel="翡翠台"><title lang="zh">警是個大佬 SUPER 3 分鐘 [粵]</title><desc lang="zh">社團大佬高天遭伏擊重傷昏迷，靈魂意外附身於交通警許家佑。家佑輾轉成為臥底潛入社團，黑白雙雄為調查高天遇襲秘密、保護高天之女高方廷而合作，未料方廷對家佑萌生愛意……高天本望兒子高方杰接任話事人，方杰卻圖謀弒父並嫁禍家佑，方廷為穩住社團、挽救家人，被迫入局周旋。隨着母親離世的真相浮面，方廷似被仇恨侵蝕，逐步走向黑暗深淵。高天決心聯同家佑撥亂反正，要阻止真兇作惡，對方廷展開救贖，縱耗盡能量也在所不惜……</desc>
+  </programme>
+  <programme start="20261224053300 +0800" stop="20261224060000 +0800" channel="翡翠台"><title lang="zh">CreFIT 現金貸呈獻：夫妻肺片 第2季[粵]</title><desc lang="zh">《夫妻肺片》挾首季熱度，強勢回歸！第2季由單立文、胡蓓蔚、賴慰玲、胡諾言四位婚姻老將坐鎮，聯同星級嘉賓召開「夫妻求生訓練營」，探討浪漫愛情背後的漫長求生戰！新一季將更深入談論婚姻中的各種現實課題，拆解香港離婚率上升、「長老」同住攻防戰、同居不婚、外傭危機、婚姻保鮮訣等。節目特設「全男全女私密Talk」大爆秘密，也讓男女正面交鋒，再邀請專家即場「拆彈」，助天下夫婦從「激心」變「交心」，成功走到金婚！</desc>
+  </programme>
+  <programme start="20261224071500 +0800" stop="20261224074500 +0800" channel="翡翠台"><title lang="zh">晚間新聞[粵]</title><desc lang="zh">報道本地、兩岸、國際重要新聞以及體育消息，讓你洞悉各地大事及體壇動向。</desc>
+  </programme>
+  <programme start="20261224074500 +0800" stop="20261224075000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261224075000 +0800" stop="20261224075500 +0800" channel="翡翠台"><title lang="zh">農本方參苓白朮散呈獻:天氣報告[粵] 及 潮流生活誌[粵]</title><desc>《農本方參苓白朮散呈獻:天氣報告[粵]》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
+  </programme>
   <programme start="20261224000000 +0800" stop="20261224003000 +0800" channel="靖天卡通"><title lang="zh">地球防疫戰</title><desc lang="zh">劇情講述邪惡主宰將外星村莊居民變異成具有超能力的病毒，意圖污染地球。一位科學家為五名男孩植入特殊DNA，使他們成為抗病毒戰士，憑藉智慧與超能力拯救世界。</desc>
   </programme>
   <programme start="20261224003000 +0800" stop="20261224010000 +0800" channel="靖天卡通"><title lang="zh">地球防疫戰</title><desc lang="zh">劇情講述邪惡主宰將外星村莊居民變異成具有超能力的病毒，意圖污染地球。一位科學家為五名男孩植入特殊DNA，使他們成為抗病毒戰士，憑藉智慧與超能力拯救世界。</desc>
@@ -444,6 +478,8 @@
   <programme start="20261224073000 +0800" stop="20261224080000 +0800" channel="靖天卡通"><title lang="zh">保齡球少女！</title><desc lang="zh">劇情描述在一刻館高中保齡球社的五位女子高中生，在經歷失敗中成長、追逐勝利的夏日青春物語，並以長野縣千曲市為背景。</desc>
   </programme>
   <programme start="20261224000000 +0800" stop="20261224003000 +0800" channel="靖天日本"><title lang="zh">山陰漫遊日常:13</title><desc lang="zh">隨著著名的搞笑藝人，Doronzu石本的腳步，一起進行鳥取‧島根的巡禮吧，透過與當地居民的互動，了解山陰魅力的"山陰漫遊日常"，藉由每次的抽卡，依照指令在山陰進行各種隨機探訪的旅程。</desc>
+  </programme>
+  <programme start="20261224000000 +0800" stop="20261224083000 +0800" channel="靖天日本"><title lang="zh">每天上班總是累得要死</title><desc lang="zh">伊澤春男在超市梅屋擔任組長工作了25年。即便如此，信任他的店長上田至今仍然激勵著春男！在工作時，他反覆妄想能夠升職成為店長，然而期待已久的日子和現實之間的喜怒哀樂，使他的大腦就像是戰場。這位中年上班族，每天都懷抱著甜蜜、嫉妒、怨恨和遺憾的堅強心態在奮鬥。不過，他到底是為了什麼在努力？到底在追求什麼？</desc>
   </programme>
   <programme start="20261224003000 +0800" stop="20261224010000 +0800" channel="靖天日本"><title lang="zh">山陰漫遊日常:14</title><desc lang="zh">隨著著名的搞笑藝人，Doronzu石本的腳步，一起進行鳥取‧島根的巡禮吧，透過與當地居民的互動，了解山陰魅力的"山陰漫遊日常"，藉由每次的抽卡，依照指令在山陰進行各種隨機探訪的旅程。</desc>
   </programme>

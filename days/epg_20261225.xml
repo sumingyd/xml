@@ -141,6 +141,8 @@
   </channel>
   <channel id="重庆卫视"><display-name lang="zh">重庆卫视</display-name><display-name lang="zh">重庆卫视高清</display-name><display-name lang="zh">重庆卫视4K</display-name><display-name lang="zh">CQTV</display-name><display-name lang="zh">重庆电视台</display-name><display-name lang="zh">重庆台</display-name>
   </channel>
+  <channel id="湖北垄上"><display-name lang="zh">湖北垄上</display-name><display-name lang="zh">湖北垄上频道</display-name>
+  </channel>
   <channel id="公视"><display-name lang="zh">公视</display-name>
   </channel>
   <channel id="乐游"><display-name lang="zh">乐游</display-name><display-name lang="zh">乐游频道</display-name>
@@ -535,6 +537,8 @@
   </channel>
   <channel id="CCTV8K"><display-name lang="zh">CCTV-8K</display-name><display-name lang="zh">CCTV8K</display-name>
   </channel>
+  <channel id="湖北教育"><display-name lang="zh">湖北教育</display-name><display-name lang="zh">湖北教育频道</display-name>
+  </channel>
   <channel id="广东卫视"><display-name lang="zh">广东卫视</display-name><display-name lang="zh">广东卫视高清</display-name><display-name lang="zh">广东卫视4K</display-name><display-name lang="zh">GDTV</display-name><display-name lang="zh">广东电视台</display-name><display-name lang="zh">广东台</display-name>
   </channel>
   <channel id="梅州客家生活"><display-name lang="zh">梅州客家生活</display-name><display-name lang="zh">梅州客家生活频道</display-name><display-name lang="zh">客家生活</display-name>
@@ -737,6 +741,8 @@
   </channel>
   <channel id="CNA新聞"><display-name lang="zh">CNA新闻</display-name><display-name lang="zh">CNA新聞</display-name>
   </channel>
+  <channel id="Nick Jr. 尼克儿童频道"><display-name lang="zh">Nick Jr. 尼克儿童频道</display-name><display-name lang="zh">Nick Jr. 兒童頻道</display-name>
+  </channel>
   <channel id="江苏休闲体育"><display-name lang="zh">江苏体育休闲</display-name><display-name lang="zh">江苏休闲体育频道</display-name><display-name lang="zh">江苏体育</display-name><display-name lang="zh">江苏休闲体育</display-name>
   </channel>
   <channel id="ANIPLUS HD"><display-name lang="zh">ANIPLUS</display-name><display-name lang="zh">ANIPLUS HD</display-name>
@@ -841,6 +847,8 @@
   </channel>
   <channel id="山西卫视"><display-name lang="zh">山西卫视</display-name><display-name lang="zh">山西卫视高清</display-name><display-name lang="zh">SXTV</display-name><display-name lang="zh">山西电视台</display-name><display-name lang="zh">山西台</display-name>
   </channel>
+  <channel id="湖北经济"><display-name lang="zh">湖北经济</display-name><display-name lang="zh">湖北经济频道</display-name>
+  </channel>
   <channel id="辽宁卫视"><display-name lang="zh">辽宁卫视</display-name><display-name lang="zh">辽宁卫视高清</display-name><display-name lang="zh">辽宁卫视4K</display-name><display-name lang="zh">LNTV</display-name><display-name lang="zh">辽宁电视台</display-name><display-name lang="zh">辽宁台</display-name>
   </channel>
   <channel id="武汉影视"><display-name lang="zh">武汉影视</display-name><display-name lang="zh">武汉电视剧</display-name><display-name lang="zh">武汉电视剧频道</display-name>
@@ -850,6 +858,8 @@
   <channel id="ASTROFAMTIME"><display-name lang="zh">ASTROFAMTIME</display-name>
   </channel>
   <channel id="广东新闻"><display-name lang="zh">广东新闻</display-name><display-name lang="zh">广东新闻频道</display-name>
+  </channel>
+  <channel id="湖北影视"><display-name lang="zh">湖北影视</display-name><display-name lang="zh">湖北影视频道</display-name>
   </channel>
   <channel id="ROCK Action"><display-name lang="zh">ROCK Action</display-name><display-name lang="zh">ROCKACTION(HD)</display-name><display-name lang="zh">ROCK Action HD</display-name><display-name lang="zh">Rock Action</display-name>
   </channel>
@@ -2812,15 +2822,23 @@
   </programme>
   <programme start="20261225233500 +0800" stop="20261226000000 +0800" channel="CCTV5+"><title lang="zh">2026/2027德国足球甲级联赛-第14轮集锦(4K)</title><desc>《2026/2027英格兰足球超级联赛-第14轮…》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
-  <programme start="20261225001000 +0800" stop="20261225001500 +0800" channel="CCTV6"><title lang="zh">香港合集5分</title><desc>《香港合集5分》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261225001000 +0800" stop="20261225001500 +0800" channel="CCTV6"><title lang="zh">香港合集5分</title><desc lang="zh">《香港合集5分》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261225001500 +0800" stop="20261225002100 +0800" channel="CCTV6"><title lang="zh">半個喜劇</title><desc lang="zh">三個年輕人各懷心思:有人急著脫單,有人想在婚前放蕩,有人想在大城市站穩腳。因為一次出軌,三人扭結成了一團“嬉笑怒駡的亂麻。當價值觀碰撞在一起,當需要平衡親情友情與愛情,他們慌亂的生活,就像半個喜劇。</desc>
   </programme>
-  <programme start="20261225002100 +0800" stop="20261225002900 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc>中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
+  <programme start="20261225001600 +0800" stop="20261225002300 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc>中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
+  </programme>
+  <programme start="20261225002100 +0800" stop="20261225002900 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc lang="zh">中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
+  </programme>
+  <programme start="20261225002300 +0800" stop="20261225015600 +0800" channel="CCTV6"><title lang="zh"> 飞虎神爪</title>
+  </programme>
+  <programme start="20261225002900 +0800" stop="20261225020400 +0800" channel="CCTV6"><title lang="zh"> 飞虎神爪</title>
   </programme>
   <programme start="20261225002900 +0800" stop="20261225020200 +0800" channel="CCTV6"><title lang="zh">半個喜劇</title><desc lang="zh">三個年輕人各懷心思:有人急著脫單,有人想在婚前放蕩,有人想在大城市站穩腳。因為一次出軌,三人扭結成了一團“嬉笑怒駡的亂麻。當價值觀碰撞在一起,當需要平衡親情友情與愛情,他們慌亂的生活,就像半個喜劇。</desc>
   </programme>
-  <programme start="20261225020200 +0800" stop="20261225020300 +0800" channel="CCTV6"><title lang="zh">香港武俠篇</title><desc>《香港武俠篇》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261225015600 +0800" stop="20261225020100 +0800" channel="CCTV6"><title lang="zh"> 院线上新:贺岁档</title><desc>中央电视台电影频道院线资讯栏目，每周五晚在《中国电影报道》时段播出。聚焦一周内地院线新片动态，集纳影院排片、票房数据、观众口碑，通过主创专访、预告片剪辑等形式，为观众提供周末观影指南。口号：院线新片，快人一步。</desc>
+  </programme>
+  <programme start="20261225020200 +0800" stop="20261225020300 +0800" channel="CCTV6"><title lang="zh">香港武俠篇</title><desc lang="zh">《香港武俠篇》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261225020300 +0800" stop="20261225020400 +0800" channel="CCTV6"><title lang="zh">楊家將</title><desc lang="zh">北宋雍熙年間,宋軍在金沙灘與遼軍大戰,宋軍副帥楊業迅速將遼軍打退。但遼軍大批增兵,宋軍孤立無援。遼帥耶律奇親自出馬,直取楊業。在形勢不利的情況下,楊業只好命令分路撤軍。五郎回營途中,被一和尚擋住,說朝中有奸臣當道,勸他出家暫避。五郎自然未答..</desc>
   </programme>
@@ -2830,15 +2848,23 @@
   </programme>
   <programme start="20261225033300 +0800" stop="20261225035500 +0800" channel="CCTV6"><title lang="zh">公證人之大衛之死</title>
   </programme>
-  <programme start="20261225035500 +0800" stop="20261225040300 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc>中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
+  <programme start="20261225035300 +0800" stop="20261225040100 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc>中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
+  </programme>
+  <programme start="20261225035500 +0800" stop="20261225040300 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc lang="zh">中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
+  </programme>
+  <programme start="20261225040100 +0800" stop="20261225055000 +0800" channel="CCTV6"><title lang="zh"> 门前宝地</title>
+  </programme>
+  <programme start="20261225040300 +0800" stop="20261225055300 +0800" channel="CCTV6"><title lang="zh"> 门前宝地</title>
   </programme>
   <programme start="20261225040300 +0800" stop="20261225045700 +0800" channel="CCTV6"><title lang="zh">公證人之大衛之死</title>
   </programme>
   <programme start="20261225045700 +0800" stop="20261225055300 +0800" channel="CCTV6"><title lang="zh">周恩來的四個晝夜</title><desc lang="zh">影片以50年代末,60年代初大躍進為背景,講述了周恩來到革命老區調研四個晝夜的故事。</desc>
   </programme>
+  <programme start="20261225055000 +0800" stop="20261225055500 +0800" channel="CCTV6"><title lang="zh"> 院线上新:贺岁档</title><desc>中央电视台电影频道院线资讯栏目，每周五晚在《中国电影报道》时段播出。聚焦一周内地院线新片动态，集纳影院排片、票房数据、观众口碑，通过主创专访、预告片剪辑等形式，为观众提供周末观影指南。口号：院线新片，快人一步。</desc>
+  </programme>
   <programme start="20261225055300 +0800" stop="20261225055800 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc>中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
   </programme>
-  <programme start="20261225055800 +0800" stop="20261225061600 +0800" channel="CCTV6"><title lang="zh"> 中国电影报道(358)</title><desc>《中国电影报道》 是 广电总局 电视节目中心通过 中国中央电视台 放送的一档电影娱乐资讯节目。每天在 CCTV-6 播出，作为CCTV-6的一档标志性栏目，该节目主要向观众提供 大中华区 的各类电影娱乐资讯。</desc>
+  <programme start="20261225055500 +0800" stop="20261225060000 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc>中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
   </programme>
   <programme start="20261225055800 +0800" stop="20261225060000 +0800" channel="CCTV6"><title lang="zh">周恩來的四個晝夜</title><desc lang="zh">影片以50年代末,60年代初大躍進為背景,講述了周恩來到革命老區調研四個晝夜的故事。</desc>
   </programme>
@@ -2852,7 +2878,7 @@
   </programme>
   <programme start="20261225064000 +0800" stop="20261225064300 +0800" channel="CCTV6"><title lang="zh">周恩來的四個晝夜</title><desc lang="zh">影片以50年代末,60年代初大躍進為背景,講述了周恩來到革命老區調研四個晝夜的故事。</desc>
   </programme>
-  <programme start="20261225064300 +0800" stop="20261225064400 +0800" channel="CCTV6"><title lang="zh">香港愛情篇</title><desc>《香港愛情篇》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261225064300 +0800" stop="20261225064400 +0800" channel="CCTV6"><title lang="zh">香港愛情篇</title><desc lang="zh">《香港愛情篇》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261225064400 +0800" stop="20261225065700 +0800" channel="CCTV6"><title lang="zh">八千里路雲和月</title><desc lang="zh">大學生江玲玉隻身來到上海,並不顧姨父母及表兄
 的阻撓,毅然參加了救亡演劇隊。演劇隊沿鐵路沿線一帶
@@ -2864,6 +2890,8 @@
   </programme>
   <programme start="20261225065900 +0800" stop="20261225083500 +0800" channel="CCTV6"><title lang="zh">陆小凤传奇之决战前后</title><desc lang="zh">陆小凤传奇之决战前后</desc>
   </programme>
+  <programme start="20261225070000 +0800" stop="20261225070100 +0800" channel="CCTV6"><title lang="zh"> 中国体育彩票阳光开奖</title><desc>《中国体育彩票阳光开奖》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  </programme>
   <programme start="20261225070000 +0800" stop="20261225070130 +0800" channel="CCTV6"><title lang="zh">中国体育彩票阳光开奖2026-12-24</title><desc>《中国体育彩票阳光开奖2026-12》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
   <programme start="20261225070130 +0800" stop="20261225081500 +0800" channel="CCTV6"><title lang="zh">八千里路雲和月</title><desc lang="zh">大學生江玲玉隻身來到上海,並不顧姨父母及表兄
@@ -2872,13 +2900,15 @@
 也與青年音樂家高禮彬在艱難的鬥爭中產生了愛情。而後
 此時江玲玉的表兄周家榮卻大發戰..</desc>
   </programme>
+  <programme start="20261225081600 +0800" stop="20261225082100 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc>中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
+  </programme>
   <programme start="20261225082100 +0800" stop="20261225084600 +0800" channel="CCTV6"><title lang="zh">八千里路雲和月</title><desc lang="zh">大學生江玲玉隻身來到上海,並不顧姨父母及表兄
 的阻撓,毅然參加了救亡演劇隊。演劇隊沿鐵路沿線一帶
 的城鎮進行抗日宣傳,百姓們看後紛紛起來抗日。江玲玉
 也與青年音樂家高禮彬在艱難的鬥爭中產生了愛情。而後
 此時江玲玉的表兄周家榮卻大發戰..</desc>
   </programme>
-  <programme start="20261225084600 +0800" stop="20261225084700 +0800" channel="CCTV6"><title lang="zh">香港傳承篇</title><desc>《香港傳承篇》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261225084600 +0800" stop="20261225084700 +0800" channel="CCTV6"><title lang="zh">香港傳承篇</title><desc lang="zh">《香港傳承篇》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261225101300 +0800" stop="20261225101400 +0800" channel="CCTV6"><title lang="zh">香港動作篇</title><desc>《香港動作篇》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
@@ -2900,13 +2930,17 @@
   </programme>
   <programme start="20261225143900 +0800" stop="20261225144000 +0800" channel="CCTV6"><title lang="zh"> 中华人民共和国国歌</title><desc>《 义勇军进行曲 》是1935年5月在 中国 上海 上映的 华语电影 《 风云儿女 》的 主题歌 。此歌先有歌词再配以乐曲， 田汉 作词、 聂耳 谱上 人声主旋律 、 阿隆·阿甫夏洛穆夫 编写 管弦乐 总谱。</desc>
   </programme>
+  <programme start="20261225144000 +0800" stop="20261225144800 +0800" channel="CCTV6"><title lang="zh"> 人猴情</title>
+  </programme>
   <programme start="20261225144800 +0800" stop="20261225144900 +0800" channel="CCTV6"><title lang="zh">香港武俠篇</title><desc>《香港武俠篇》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261225144900 +0800" stop="20261226000000 +0800" channel="CCTV6"><title lang="zh"> 人猴情</title>
   </programme>
   <programme start="20261225161500 +0800" stop="20261225162100 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc>中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
   </programme>
-  <programme start="20261225180500 +0800" stop="20261225181700 +0800" channel="CCTV6"><title lang="zh">《M指数》2026-043</title><desc>中央电视台电影频道推出的电影评价类周播栏目，由《今日影评》栏目组研发孵化，2024年8月6日开播，主持人蓝羽。每周二19:45档播出，从市场、口碑、传播、社会影响力、专业推荐及观影团推荐6个维度综合评估影片表现并发布权威榜单，为观众提供观影指引。</desc>
+  <programme start="20261225162100 +0800" stop="20261226013100 +0800" channel="CCTV6"><title lang="zh"> 猎妖记</title>
+  </programme>
+  <programme start="20261225180500 +0800" stop="20261225181700 +0800" channel="CCTV6"><title lang="zh">《M指数》2026-043</title><desc lang="zh">中央电视台电影频道推出的电影评价类周播栏目，由《今日影评》栏目组研发孵化，2024年8月6日开播，主持人蓝羽。每周二19:45档播出，从市场、口碑、传播、社会影响力、专业推荐及观影团推荐6个维度综合评估影片表现并发布权威榜单，为观众提供观影指引。</desc>
   </programme>
   <programme start="20261225190800 +0800" stop="20261225192400 +0800" channel="CCTV6"><title lang="zh">我的女大佬</title><desc lang="zh">我的女大佬</desc>
   </programme>
@@ -2914,15 +2948,19 @@
   </programme>
   <programme start="20261225192500 +0800" stop="20261225200400 +0800" channel="CCTV6"><title lang="zh">我的女大佬</title><desc lang="zh">我的女大佬</desc>
   </programme>
-  <programme start="20261225201300 +0800" stop="20261225203800 +0800" channel="CCTV6"><title lang="zh">我的女大佬</title><desc lang="zh">我的女大佬</desc>
+  <programme start="20261225201300 +0800" stop="20261225203100 +0800" channel="CCTV6"><title lang="zh">我的女大佬</title><desc lang="zh">我的女大佬</desc>
   </programme>
   <programme start="20261225203100 +0800" stop="20261225203700 +0800" channel="CCTV6"><title lang="zh"> 光影星播客</title><desc>中央电视台电影频道电影资讯推介栏目，由频道当家花旦瑶淼、李蜜、经纬等轮番主持。每期邀请当期热点影片主创或知名演员担任“星播客”，以脱口秀形式推荐即将上映的院线新片、频道首播电影，穿插幕后花絮、拍摄秘闻，营造轻松活泼的电影推介氛围。</desc>
   </programme>
   <programme start="20261225203700 +0800" stop="20261225204300 +0800" channel="CCTV6"><title lang="zh"> 音乐电影欣赏</title><desc>中央电视台音乐频道影视音乐赏析栏目《影视留声机》的周末特别版，以“乐鉴光影”为主题，通过经典电影配乐的解析与演奏展现音乐在影视艺术中的叙事功能与情感表达。每期围绕一部经典电影或影视剧，由主持人杨柳、孟盛楠穿插解说，结合影片片段回放与音乐分析，既解读音乐的风格特点、配器手法，也讲述作曲家与导演的创作动机。曾推出《红楼梦》《少林寺》《三体》等影视音乐专题，涵盖黄梅调、武侠配乐、科幻电子乐等多种风格。口号：“音乐响起，和我们想起的一切都属于你。”</desc>
   </programme>
+  <programme start="20261225203700 +0800" stop="20261225203800 +0800" channel="CCTV6"><title lang="zh">我的女大佬</title><desc lang="zh">我的女大佬</desc>
+  </programme>
   <programme start="20261225203800 +0800" stop="20261225205900 +0800" channel="CCTV6"><title lang="zh">万物有灵</title><desc lang="zh">万物有灵</desc>
   </programme>
   <programme start="20261225203843 +0800" stop="20261225204458 +0800" channel="CCTV6"><title lang="zh">音乐电影欣赏</title><desc>中央电视台音乐频道影视音乐赏析栏目《影视留声机》的周末特别版，以“乐鉴光影”为主题，通过经典电影配乐的解析与演奏展现音乐在影视艺术中的叙事功能与情感表达。每期围绕一部经典电影或影视剧，由主持人杨柳、孟盛楠穿插解说，结合影片片段回放与音乐分析，既解读音乐的风格特点、配器手法，也讲述作曲家与导演的创作动机。曾推出《红楼梦》《少林寺》《三体》等影视音乐专题，涵盖黄梅调、武侠配乐、科幻电子乐等多种风格。口号：“音乐响起，和我们想起的一切都属于你。”</desc>
+  </programme>
+  <programme start="20261225204458 +0800" stop="20261225205900 +0800" channel="CCTV6"><title lang="zh">万物有灵</title><desc lang="zh">万物有灵</desc>
   </programme>
   <programme start="20261225205900 +0800" stop="20261225210000 +0800" channel="CCTV6"><title lang="zh">香港傳承篇</title><desc>《香港傳承篇》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
@@ -3350,6 +3388,8 @@
   </programme>
   <programme start="20261225150235 +0800" stop="20261225150355 +0800" channel="CCTV8K"><title lang="zh">中国科技创新盛典-宣传片（8K）</title>
   </programme>
+  <programme start="20261225150235 +0800" stop="20261225230320 +0800" channel="CCTV8K"><title lang="zh">中国科技创新盛典-宣传片（8K）</title>
+  </programme>
   <programme start="20261225150355 +0800" stop="20261225150645 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
   </programme>
   <programme start="20261225150645 +0800" stop="20261225150815 +0800" channel="CCTV8K"><title lang="zh">品牌强国工程-2026形象宣传片4（8K）</title>
@@ -3426,6 +3466,8 @@
   </programme>
   <programme start="20261225170815 +0800" stop="20261225171804 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-我最难忘的今宵（8K）</title><desc>《2026年春节联欢晚会-我最难忘的今宵》以综艺娱乐为主要内容，包含表演、互动与游戏等环节，为观众提供轻松的观看体验。</desc>
   </programme>
+  <programme start="20261225170815 +0800" stop="20261226011614 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-我最难忘的今宵（8K）</title><desc>《2026年春节联欢晚会-我最难忘的今宵》以综艺娱乐为主要内容，包含表演、互动与游戏等环节，为观众提供轻松的观看体验。</desc>
+  </programme>
   <programme start="20261225171804 +0800" stop="20261225172125 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-别来无恙（8K）</title><desc>《2026年春节联欢晚会-别来无恙》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
   <programme start="20261225172125 +0800" stop="20261225173237 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-又来了（8K）</title><desc>《2026年春节联欢晚会-又来了》以综艺娱乐为主要内容，包含表演、互动与游戏等环节，为观众提供轻松的观看体验。</desc>
@@ -3494,6 +3536,8 @@
   </programme>
   <programme start="20261225190420 +0800" stop="20261225190455 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-冬至2026</title><desc>《8K超高清万象-莲·荷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
+  <programme start="20261225190420 +0800" stop="20261226030450 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
+  </programme>
   <programme start="20261225190455 +0800" stop="20261225190745 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
   </programme>
   <programme start="20261225190745 +0800" stop="20261225191024 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-归</title><desc>《中央广播电视总台2026年中秋晚会-8K-归》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
@@ -3518,6 +3562,8 @@
   </programme>
   <programme start="20261225194036 +0800" stop="20261225194330 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-美丽中国 北上广</title><desc>2007年，花街运河边，少年谢望和因成绩下滑被母亲训斥。他的邻居马思艺家搬来花街，这个混血女孩的出现引起众人关注。谢望和与伙伴夏凤华、邵星池在运河边玩耍时，意外发现一条搁浅的船，船上藏着神秘的信件。周宴临在运河边经营“运河人家”饭店，女儿周海阔与伙伴们一起长大。区长顾阿莲为儿子陈睿转学到花街，六个少年因运河结缘。</desc>
   </programme>
+  <programme start="20261225194036 +0800" stop="20261226034220 +0800" channel="CCTV8K"><title lang="zh">我们的村节-2（8K）</title><desc>《我们的村节》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
   <programme start="20261225194330 +0800" stop="20261225195200 +0800" channel="CCTV8K"><title lang="zh">千秋诗颂-小儿垂钓（8K）新</title><desc>《千秋诗颂-小儿垂钓新》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261225195200 +0800" stop="20261225200000 +0800" channel="CCTV8K"><title lang="zh">美丽中国-新疆2（8K）</title><desc>《美丽中国-新疆》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
@@ -3538,9 +3584,17 @@
   </programme>
   <programme start="20261225200655 +0800" stop="20261225203620 +0800" channel="CCTV8K"><title lang="zh">美丽中国说-4（8K）</title><desc>《美丽中国说》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
+  <programme start="20261225200655 +0800" stop="20261225200705 +0800" channel="CCTV8K"><title lang="zh">美丽中国说-4（8K）</title><desc lang="zh">《美丽中国说》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261225203522 +0800" stop="20261225203620 +0800" channel="CCTV8K"><title lang="zh">美丽中国说-4（8K）</title><desc lang="zh">《美丽中国说》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
   <programme start="20261225203620 +0800" stop="20261225203815 +0800" channel="CCTV8K"><title lang="zh">国博文物展示-大盂鼎</title><desc>《国博文物展示-大盂鼎》是一档纪录纪实类节目，以真实人物、自然风貌或社会话题为素材，记录生活与时代的不同侧面。</desc>
   </programme>
   <programme start="20261225203815 +0800" stop="20261225204815 +0800" channel="CCTV8K"><title lang="zh">中华古树-罗田古柿树群（8K）</title><desc>《中华古树》深度聚焦中华大地上具有典型代表性的古树名木，首次完整建立中华古树国家级影像档案，首次系统阐释中华古树重要文化价值，首次全景展现中华古树生存状态与保护举措，深度探寻古树跨越千年的生命传奇与人文故事，生动展现东方生态智慧的深邃与瑰丽。</desc>
+  </programme>
+  <programme start="20261225203815 +0800" stop="20261225203839 +0800" channel="CCTV8K"><title lang="zh">中华古树-罗田古柿树群（8K）</title><desc lang="zh">《中华古树》深度聚焦中华大地上具有典型代表性的古树名木，首次完整建立中华古树国家级影像档案，首次系统阐释中华古树重要文化价值，首次全景展现中华古树生存状态与保护举措，深度探寻古树跨越千年的生命传奇与人文故事，生动展现东方生态智慧的深邃与瑰丽。</desc>
+  </programme>
+  <programme start="20261225204804 +0800" stop="20261225204815 +0800" channel="CCTV8K"><title lang="zh">中华古树-罗田古柿树群（8K）</title><desc lang="zh">《中华古树》深度聚焦中华大地上具有典型代表性的古树名木，首次完整建立中华古树国家级影像档案，首次系统阐释中华古树重要文化价值，首次全景展现中华古树生存状态与保护举措，深度探寻古树跨越千年的生命传奇与人文故事，生动展现东方生态智慧的深邃与瑰丽。</desc>
   </programme>
   <programme start="20261225204815 +0800" stop="20261225205055 +0800" channel="CCTV8K"><title lang="zh">国博文物展示-错金银云纹铜犀尊（8K）</title><desc>《国博文物展示-错金银云纹铜犀尊》是一档纪录纪实类节目，以真实人物、自然风貌或社会话题为素材，记录生活与时代的不同侧面。</desc>
   </programme>
@@ -3569,6 +3623,10 @@
   <programme start="20261225211614 +0800" stop="20261225211935 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-别来无恙（8K）</title><desc>《2026年春节联欢晚会-别来无恙》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
   <programme start="20261225211935 +0800" stop="20261225213047 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-又来了（8K）</title><desc>《2026年春节联欢晚会-又来了》以综艺娱乐为主要内容，包含表演、互动与游戏等环节，为观众提供轻松的观看体验。</desc>
+  </programme>
+  <programme start="20261225211935 +0800" stop="20261225212630 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-又来了（8K）</title><desc lang="zh">《2026年春节联欢晚会-又来了》以综艺娱乐为主要内容，包含表演、互动与游戏等环节，为观众提供轻松的观看体验。</desc>
+  </programme>
+  <programme start="20261225213035 +0800" stop="20261225213047 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-又来了（8K）</title><desc lang="zh">《2026年春节联欢晚会-又来了》以综艺娱乐为主要内容，包含表演、互动与游戏等环节，为观众提供轻松的观看体验。</desc>
   </programme>
   <programme start="20261225213047 +0800" stop="20261225213331 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-快乐小马（8K）</title><desc>《2026年春节联欢晚会-快乐小马》以综艺娱乐为主要内容，包含表演、互动与游戏等环节，为观众提供轻松的观看体验。</desc>
   </programme>
@@ -3610,6 +3668,8 @@
   </programme>
   <programme start="20261225222633 +0800" stop="20261225223805 +0800" channel="CCTV8K"><title lang="zh">2025重阳特别节目-霞光满天山河颂(8K)-6</title><desc>《2025重阳特别节目-霞光满天山河颂》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
+  <programme start="20261225222633 +0800" stop="20261226062735 +0800" channel="CCTV8K"><title lang="zh">二十四节气总宣-宣传片（8K）</title>
+  </programme>
   <programme start="20261225223805 +0800" stop="20261225224356 +0800" channel="CCTV8K"><title lang="zh">2025重阳特别节目-霞光满天山河颂(8K)-7</title><desc>《2025重阳特别节目-霞光满天山河颂》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261225224356 +0800" stop="20261225224820 +0800" channel="CCTV8K"><title lang="zh">2025重阳特别节目-霞光满天山河颂(8K)-8</title><desc>《2025重阳特别节目-霞光满天山河颂》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
@@ -3636,9 +3696,9 @@
   </programme>
   <programme start="20261225230455 +0800" stop="20261225230745 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
   </programme>
-  <programme start="20261225230745 +0800" stop="20261225231024 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-归</title><desc>《中央广播电视总台2026年中秋晚会-8K-归》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  <programme start="20261225230745 +0800" stop="20261225231024 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-归</title><desc lang="zh">《中央广播电视总台2026年中秋晚会-8K-归》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
-  <programme start="20261225231024 +0800" stop="20261225231326 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-霜晨月</title><desc>《中央广播电视总台2026年中秋晚会-8K-霜晨月》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  <programme start="20261225231024 +0800" stop="20261225231326 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-霜晨月</title><desc lang="zh">《中央广播电视总台2026年中秋晚会-8K-霜晨月》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
   <programme start="20261225231326 +0800" stop="20261225231625 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-永远不回头</title><desc>《中央广播电视总台2026年中秋晚会-8K-永远…》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
@@ -3658,9 +3718,9 @@
   </programme>
   <programme start="20261225234036 +0800" stop="20261225234330 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-美丽中国 北上广</title><desc>2007年，花街运河边，少年谢望和因成绩下滑被母亲训斥。他的邻居马思艺家搬来花街，这个混血女孩的出现引起众人关注。谢望和与伙伴夏凤华、邵星池在运河边玩耍时，意外发现一条搁浅的船，船上藏着神秘的信件。周宴临在运河边经营“运河人家”饭店，女儿周海阔与伙伴们一起长大。区长顾阿莲为儿子陈睿转学到花街，六个少年因运河结缘。</desc>
   </programme>
-  <programme start="20261225234330 +0800" stop="20261225235200 +0800" channel="CCTV8K"><title lang="zh">千秋诗颂-小儿垂钓（8K）新</title><desc>《千秋诗颂-小儿垂钓新》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261225234330 +0800" stop="20261225235200 +0800" channel="CCTV8K"><title lang="zh">千秋诗颂-小儿垂钓（8K）新</title><desc lang="zh">《千秋诗颂-小儿垂钓新》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
-  <programme start="20261225235200 +0800" stop="20261226000000 +0800" channel="CCTV8K"><title lang="zh">美丽中国-新疆2（8K）</title><desc>《美丽中国-新疆》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261225235200 +0800" stop="20261226000000 +0800" channel="CCTV8K"><title lang="zh">美丽中国-新疆2（8K）</title><desc lang="zh">《美丽中国-新疆》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261225000000 +0800" stop="20261225003100 +0800" channel="CCTV9"><title lang="zh">寰宇视野</title><desc>中央电视台纪录频道（CCTV-9）晚间黄金时段（21:00首播）的纪录片栏目，2011年随频道开播设立。以“荟聚全球精品蓝筹纪录片”为定位，与BBC、国家地理频道、探索频道等国际机构同步播出全球顶级大片。内容涵盖自然地理、科学技术、历史文化等多元题材，代表作品包括《地球脉动》《生命》《冰冻星球》《人类星球》等。口号：“探寻失落的世界，体验野性的自然”。</desc>
   </programme>
@@ -7491,6 +7551,68 @@
   </programme>
   <programme start="20261225234900 +0800" stop="20261226003700 +0800" channel="NewTV古装剧场"><title lang="zh">鐵將軍阿貴14</title>
   </programme>
+  <programme start="20261225000000 +0800" stop="20261225002500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">魔法獸醫與奇幻萌寵 第1季(普)</title><desc>《魔法獸醫與奇幻萌寵》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261225002500 +0800" stop="20261225005000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">藍色小腳印與你(普)</title><desc>《藍色小腳印與你》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261225005000 +0800" stop="20261225011000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261225011000 +0800" stop="20261225013500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261225013500 +0800" stop="20261225015500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261225015500 +0800" stop="20261225022000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">星際小恐龍提姆(普)</title><desc>《星際小恐龍提姆》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225022000 +0800" stop="20261225024500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">星際小恐龍提姆(普)</title><desc>《星際小恐龍提姆》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225024500 +0800" stop="20261225031000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225031000 +0800" stop="20261225033000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225033000 +0800" stop="20261225035500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261225035500 +0800" stop="20261225042000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261225042000 +0800" stop="20261225044000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261225044000 +0800" stop="20261225050500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261225050500 +0800" stop="20261225052500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261225052500 +0800" stop="20261225055000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">聖提亞哥的海洋冒險(普)</title><desc>《聖提亞哥的海洋冒險》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225055000 +0800" stop="20261225061500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">聖提亞哥的海洋冒險(普)</title><desc>《聖提亞哥的海洋冒險》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225061500 +0800" stop="20261225063000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">藍色小腳印與你(普)</title><desc>《藍色小腳印與你》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261225063000 +0800" stop="20261225063500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225063500 +0800" stop="20261225064000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225064000 +0800" stop="20261225064500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225064500 +0800" stop="20261225065000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225065000 +0800" stop="20261225065500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225065500 +0800" stop="20261225070000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225070000 +0800" stop="20261225070500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225070500 +0800" stop="20261225071000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225071000 +0800" stop="20261225071500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225071500 +0800" stop="20261225072000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225072000 +0800" stop="20261225072500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225072500 +0800" stop="20261225073000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225073000 +0800" stop="20261225075000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">Dora(普)</title><desc>《Dora》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261225075000 +0800" stop="20261225080000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">Dora(普)</title><desc>《Dora》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
   <programme start="20261225020000 +0800" stop="20261225040000 +0800" channel="Now Sports 647"><title lang="zh">請留意下場播映賽事</title><desc>《請留意下場播映賽事》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
   <programme start="20261225040000 +0800" stop="20261225060000 +0800" channel="Now Sports 647"><title lang="zh">請留意下場播映賽事</title><desc>《請留意下場播映賽事》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
@@ -9217,6 +9339,8 @@
   </programme>
   <programme start="20261225160000 +0800" stop="20261225163000 +0800" channel="TFC"><title lang="zh">The Iron Heart</title><desc lang="zh">The Iron Heart follows Apollo Adelantar, an undercover operative with a traumatic past who is assigned to infiltrate a powerful crime syndicate. As he goes deeper into his dangerous mission, Apollo is forced to confront painful truths about his identity, loyalty, and family-especially when trusted allies turn into enemies. Fueled by vengeance, justice, and his desire to protect the innocent, Apoll</desc>
   </programme>
+  <programme start="20261225160000 +0800" stop="20261226002000 +0800" channel="TFC"><title lang="zh">Tandem Ng Bayan[直播]</title><desc lang="zh">Teleradyo Program</desc>
+  </programme>
   <programme start="20261225163000 +0800" stop="20261225170000 +0800" channel="TFC"><title lang="zh">La Vida Lena</title><desc lang="zh">La Vida Lena is a revenge drama about Magda, a talented young woman who is bullied because of a facial scar. After creating a successful beauty soap formula, she becomes the target of the powerful Narciso family. Betrayed and stripped of everything she loves, she returns with a new identity and appearance, determined to exact revenge on those who destroyed her life.</desc>
   </programme>
   <programme start="20261225170000 +0800" stop="20261225173000 +0800" channel="TFC"><title lang="zh">Got To Believe[直播]</title><desc lang="zh">Got to Believe is a romantic comedy-drama about childhood friends Chichay and Joaquin, who are separated after a tragic accident and reunited years later without realizing their shared past. As they grow closer, they face challenges involving family secrets, social differences, and personal struggles, ultimately discovering the power of love, friendship, and believing in magic.</desc>
@@ -9233,7 +9357,7 @@
   </programme>
   <programme start="20261225224000 +0800" stop="20261225231500 +0800" channel="TFC"><title lang="zh">Radyo Patrol Balita</title><desc lang="zh">Teleradyo Program</desc>
   </programme>
-  <programme start="20261225231500 +0800" stop="20261226002000 +0800" channel="TFC"><title lang="zh">Tandem Ng Bayan[直播]</title><desc lang="zh">Teleradyo Program</desc>
+  <programme start="20261225231500 +0800" stop="20261226081500 +0800" channel="TFC"><title lang="zh">It's Showtime[直播]</title><desc lang="zh">The venue for Pinoys to strut and display their unique talents for all the world to see.  Led by a powerhouse cast of popular celebrities - Vhong Navarro, Anne Curtis, Ogie Alcasid, Karylle, Jhong Hilario and Vice Ganda to name a few.</desc>
   </programme>
   <programme start="20261225001500 +0800" stop="20261225021500 +0800" channel="THEFILIPINOCHANNEL"><title lang="zh">It's Showtime ®</title><desc lang="zh">It's Showtime ®</desc>
   </programme>
@@ -10134,6 +10258,9 @@
   </programme>
   <programme start="20261225130000 +0800" stop="20261225140000 +0800" channel="ViuTV"><title lang="zh">臨江仙 第8集</title><desc lang="zh">應娘子苦苦哀求白九思和李青月捉拿妖怪，並提及徐應生前常去攬月樓。白九思和李青月來到攬月樓，看到了紅蓮此刻竟成為了最紅的花魁…</desc>
   </programme>
+  <programme start="20261225140000 +0800" stop="20261226000000 +0800" channel="ViuTV"><title lang="zh">FWD富衛保險呈獻: CHILL CLUB 推介榜年度推介 25/26</title><desc lang="zh">《CHILL CLUB 推介榜年度推介 25/26》
+每年春季的香港樂壇盛事。由全港樂迷投票選出過去一年香港樂壇人氣最高的歌曲、歌手、樂隊、組合。再加上由CHILL CLUB製作組與本地樂壇精英合力泡製，歌手與樂手Crossover的表演環節，向全港以至全世界的觀眾展示，當年度香港最強音樂勢力。</desc>
+  </programme>
   <programme start="20261225170000 +0800" stop="20261225173000 +0800" channel="ViuTV"><title lang="zh">國識商通 第190集</title><desc lang="zh">《國識商通》每集會邀請不同界別的嘉賓，從經濟、社會、文化、教育等不同範疇，了解內地最新發展和機遇，香港如何把握及運用優勢。</desc>
   </programme>
   <programme start="20261225173000 +0800" stop="20261225180000 +0800" channel="ViuTV"><title lang="zh">環保發現號 第88集 </title><desc lang="zh">可持續發展目標的概念與內容廣泛，如何將其化為易懂的教材，培養下一代環保意識？今集聽聽創辦人的分享。</desc>
@@ -10148,10 +10275,7 @@
   </programme>
   <programme start="20261225193000 +0800" stop="20261225200000 +0800" channel="ViuTV"><title lang="zh">Lyman 舞士道 第2集 -跳高/舞女神</title><desc lang="zh">大學年代，命運叫楊文蔚放棄跳舞，成就為跳高女神。Lyman決心為她圓夢，善用跳高練來的強勁腹肌，設計出腰力及魅力十足的舞蹈，火熱程度令人意想不到。</desc>
   </programme>
-  <programme start="20261225200000 +0800" stop="20261225203000 +0800" channel="ViuTV"><title lang="zh">午間新聞</title><desc>《午間新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
-  </programme>
-  <programme start="20261225203000 +0800" stop="20261226000000 +0800" channel="ViuTV"><title lang="zh">FWD富衛保險呈獻: CHILL CLUB 推介榜年度推介 25/26</title><desc lang="zh">《CHILL CLUB 推介榜年度推介 25/26》
-每年春季的香港樂壇盛事。由全港樂迷投票選出過去一年香港樂壇人氣最高的歌曲、歌手、樂隊、組合。再加上由CHILL CLUB製作組與本地樂壇精英合力泡製，歌手與樂手Crossover的表演環節，向全港以至全世界的觀眾展示，當年度香港最強音樂勢力。</desc>
+  <programme start="20261225200000 +0800" stop="20261225203000 +0800" channel="ViuTV"><title lang="zh">午間新聞</title><desc lang="zh">《午間新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
   <programme start="20261225002500 +0800" stop="20261225005500 +0800" channel="Wild Stuff"><title lang="zh">Super Senses E6</title><desc lang="zh">There’s a whole world and more than one spectrum of sensations that animals are aware of, yet which just pass humans by. And yet, while it’s widely known that, for example, a dog’s sense of smell is dozens of times more acute than humans’, or that goats have close on a 360 degree field of vision, there’s a kind of “sixth sense” that some animals have which still defies explanation. Call it extra-sensory perception – animal abilities we can’t entirely explain but which leave us wondering - and in awe.</desc>
   </programme>
@@ -13599,13 +13723,25 @@
   </programme>
   <programme start="20261225103000 +0800" stop="20261225123000 +0800" channel="冰火频道"><title lang="zh">藤咲舞: 24小時口交女護</title><desc>《藤咲舞: 24小時口交女護》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
+  <programme start="20261225103000 +0800" stop="20261225113000 +0800" channel="冰火频道"><title lang="zh">藤咲舞: 24小時口交女護</title><desc lang="zh">《藤咲舞: 24小時口交女護》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261225113000 +0800" stop="20261225120000 +0800" channel="冰火频道"><title lang="zh">30分鐘啪啪啪 - 夢乃愛華</title>
+  </programme>
+  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="冰火频道"><title lang="zh">藤咲舞: 24小時口交女護</title><desc lang="zh">《藤咲舞: 24小時口交女護》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
   <programme start="20261225170000 +0800" stop="20261225193000 +0800" channel="冰火频道"><title lang="zh">Madonna 熟女: 28歳人妻Av出道</title><desc>《Madonna 熟女: 人妻瘋狂失控》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261225193000 +0800" stop="20261225200000 +0800" channel="冰火频道"><title lang="zh">30分鐘啪啪啪 </title>
   </programme>
   <programme start="20261225200000 +0800" stop="20261225223000 +0800" channel="冰火频道"><title lang="zh">望乃留衣: 超柔軟美巨乳初體驗絕頂3本番</title>
   </programme>
+  <programme start="20261225200000 +0800" stop="20261226050000 +0800" channel="冰火频道"><title lang="zh">葉月渚: 美巨乳新人的騎乘位</title><desc>《葉月渚: 美巨乳新人的騎乘位》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
   <programme start="20261225223000 +0800" stop="20261226003000 +0800" channel="冰火频道"><title lang="zh">藤咲舞: 24小時口交女護</title><desc>《藤咲舞: 24小時口交女護》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261225223000 +0800" stop="20261225233000 +0800" channel="冰火频道"><title lang="zh">藤咲舞: 24小時口交女護</title><desc lang="zh">《藤咲舞: 24小時口交女護》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="冰火频道"><title lang="zh">30分鐘啪啪啪 - 夢乃愛華</title>
   </programme>
   <programme start="20261225000000 +0800" stop="20261225005700 +0800" channel="凤凰中文"><title lang="zh">凤凰洲际快车</title><desc>《凤凰洲际快车》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
@@ -26488,6 +26624,206 @@
   <programme start="20261225230000 +0800" stop="20261225233000 +0800" channel="湖北卫视"><title lang="zh">长江新闻号</title><desc>中央电视台新闻频道深度评论栏目，2008年3月24日开播，由白岩松、董倩等担任评论员。栏目以“时事政策、公共话题、突发事件”为选题范围，采取一位主持人、一位新闻观察员在演播室对话的形式，并配以短片、现场报道、电话连线等多种手段，对当天最新、最热、最快的新闻话题进行深度解读，还原新闻全貌，剖析事件真相。首播时间：周一至周五21:30，每期约25分钟。</desc>
   </programme>
   <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="湖北卫视"><title lang="zh">飞哥大英雄</title><desc>《飞哥大英雄》是一部以抗日战争为背景的战争剧，讲述了飞行员梁飞在抗日战争中的英勇事迹。第2集继续讲述梁飞的抗日故事，通过紧张的剧情和生动的人物形象，展现了中国人民在抗日战争中的英勇斗争和民族精神。</desc>
+  </programme>
+  <programme start="20261225000900 +0800" stop="20261225004700 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225004700 +0800" stop="20261225011700 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225011700 +0800" stop="20261225021700 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225021700 +0800" stop="20261225025400 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225025400 +0800" stop="20261225032300 +0800" channel="湖北垄上"><title lang="zh">垄上行</title><desc>《垄上行》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261225032300 +0800" stop="20261225042300 +0800" channel="湖北垄上"><title lang="zh">垄上看戏游击兵工厂</title>
+  </programme>
+  <programme start="20261225042300 +0800" stop="20261225052400 +0800" channel="湖北垄上"><title lang="zh">垄上看戏游击兵工厂</title>
+  </programme>
+  <programme start="20261225052400 +0800" stop="20261225062500 +0800" channel="湖北垄上"><title lang="zh">游击兵工厂</title>
+  </programme>
+  <programme start="20261225062500 +0800" stop="20261225072600 +0800" channel="湖北垄上"><title lang="zh">游击兵工厂</title>
+  </programme>
+  <programme start="20261225072600 +0800" stop="20261225081700 +0800" channel="湖北垄上"><title lang="zh">游击兵工厂</title>
+  </programme>
+  <programme start="20261225081700 +0800" stop="20261225091000 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225091000 +0800" stop="20261225100300 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225100300 +0800" stop="20261225105600 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225105600 +0800" stop="20261225120100 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225120100 +0800" stop="20261225125500 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225125500 +0800" stop="20261225135000 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225135000 +0800" stop="20261225144500 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225144500 +0800" stop="20261225154900 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225154900 +0800" stop="20261225164300 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225164300 +0800" stop="20261225174100 +0800" channel="湖北垄上"><title lang="zh">黑狐</title>
+  </programme>
+  <programme start="20261225174100 +0800" stop="20261225182200 +0800" channel="湖北垄上"><title lang="zh">黑狐</title>
+  </programme>
+  <programme start="20261225182200 +0800" stop="20261225190400 +0800" channel="湖北垄上"><title lang="zh">黑狐</title>
+  </programme>
+  <programme start="20261225190400 +0800" stop="20261225200000 +0800" channel="湖北垄上"><title lang="zh">黑狐</title>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225205300 +0800" channel="湖北垄上"><title lang="zh">垄上行</title><desc>《垄上行》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261225205300 +0800" stop="20261225211500 +0800" channel="湖北垄上"><title lang="zh">寻医问药</title><desc>《寻医问药》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225211500 +0800" stop="20261225212600 +0800" channel="湖北垄上"><title lang="zh">栏目:直通湖北</title><desc>生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+  <programme start="20261225212600 +0800" stop="20261225222700 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225222700 +0800" stop="20261225231800 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225231800 +0800" stop="20261226000000 +0800" channel="湖北垄上"><title lang="zh">垄上故事会</title><desc>《垄上故事会》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261225000500 +0800" stop="20261225004500 +0800" channel="湖北影视"><title lang="zh">虎刺红</title><desc>《《《虎刺红》（二轮）》19（2026版）》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225004500 +0800" stop="20261225012500 +0800" channel="湖北影视"><title lang="zh">虎刺红</title><desc>《《《虎刺红》（二轮）》19（2026版）》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225012500 +0800" stop="20261225020500 +0800" channel="湖北影视"><title lang="zh">虎刺红</title><desc>《《《虎刺红》（二轮）》19（2026版）》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225020500 +0800" stop="20261225024500 +0800" channel="湖北影视"><title lang="zh">虎刺红</title><desc>《《《虎刺红》（二轮）》19（2026版）》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225024500 +0800" stop="20261225032500 +0800" channel="湖北影视"><title lang="zh">虎刺红</title><desc>《《《虎刺红》（二轮）》19（2026版）》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225032500 +0800" stop="20261225040500 +0800" channel="湖北影视"><title lang="zh">虎刺红</title><desc>《《《虎刺红》（二轮）》19（2026版）》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225040500 +0800" stop="20261225044500 +0800" channel="湖北影视"><title lang="zh">虎刺红</title><desc>《《《虎刺红》（二轮）》19（2026版）》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225044500 +0800" stop="20261225064000 +0800" channel="湖北影视"><title lang="zh">影视智斗星</title><desc>《影视智斗星》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225064000 +0800" stop="20261225073000 +0800" channel="湖北影视"><title lang="zh">铁血独立营</title>
+  </programme>
+  <programme start="20261225073000 +0800" stop="20261225082000 +0800" channel="湖北影视"><title lang="zh">长城红</title>
+  </programme>
+  <programme start="20261225082000 +0800" stop="20261225091500 +0800" channel="湖北影视"><title lang="zh">长城红</title>
+  </programme>
+  <programme start="20261225091500 +0800" stop="20261225101000 +0800" channel="湖北影视"><title lang="zh">长城红</title>
+  </programme>
+  <programme start="20261225101000 +0800" stop="20261225111500 +0800" channel="湖北影视"><title lang="zh">长城红</title>
+  </programme>
+  <programme start="20261225111500 +0800" stop="20261225132500 +0800" channel="湖北影视"><title lang="zh">影视智斗星</title><desc>《影视智斗星》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225132500 +0800" stop="20261225140000 +0800" channel="湖北影视"><title lang="zh">影视智斗星</title><desc>《影视智斗星》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225140000 +0800" stop="20261225143000 +0800" channel="湖北影视"><title lang="zh">影视大民星</title><desc>《影视大民星》是一部电视剧，通过多集连续的故事铺陈人物命运与时代背景，适合喜欢剧情类节目的观众。</desc>
+  </programme>
+  <programme start="20261225143000 +0800" stop="20261225152500 +0800" channel="湖北影视"><title lang="zh">终极对决</title><desc>2014年耿明吉、马书立执导的抗战剧，徐僧、陈洁领衔主演。1936年，太行山杂技之乡来了一支日本杂技团“大和班”，表面切磋技艺，实则借机羞辱中国国技，并为日军毒气部队进驻做准备。抗日战争爆发后，永春班的龙战海与华勇班的凤姑、刘奎等人摒弃前嫌，联手与大和班多次较量，最终战胜对手，捍卫中国杂技的荣誉，并配合八路军粉碎了日军的阴谋。</desc>
+  </programme>
+  <programme start="20261225152500 +0800" stop="20261225162000 +0800" channel="湖北影视"><title lang="zh">终极对决</title><desc>2014年耿明吉、马书立执导的抗战剧，徐僧、陈洁领衔主演。1936年，太行山杂技之乡来了一支日本杂技团“大和班”，表面切磋技艺，实则借机羞辱中国国技，并为日军毒气部队进驻做准备。抗日战争爆发后，永春班的龙战海与华勇班的凤姑、刘奎等人摒弃前嫌，联手与大和班多次较量，最终战胜对手，捍卫中国杂技的荣誉，并配合八路军粉碎了日军的阴谋。</desc>
+  </programme>
+  <programme start="20261225162000 +0800" stop="20261225172000 +0800" channel="湖北影视"><title lang="zh">终极对决</title><desc>2014年耿明吉、马书立执导的抗战剧，徐僧、陈洁领衔主演。1936年，太行山杂技之乡来了一支日本杂技团“大和班”，表面切磋技艺，实则借机羞辱中国国技，并为日军毒气部队进驻做准备。抗日战争爆发后，永春班的龙战海与华勇班的凤姑、刘奎等人摒弃前嫌，联手与大和班多次较量，最终战胜对手，捍卫中国杂技的荣誉，并配合八路军粉碎了日军的阴谋。</desc>
+  </programme>
+  <programme start="20261225172000 +0800" stop="20261225182500 +0800" channel="湖北影视"><title lang="zh">剧场</title><desc>电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
+  </programme>
+  <programme start="20261225182500 +0800" stop="20261225191000 +0800" channel="湖北影视"><title lang="zh">剧场</title><desc>电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
+  </programme>
+  <programme start="20261225191000 +0800" stop="20261225200000 +0800" channel="湖北影视"><title lang="zh">剧场</title><desc>电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225205000 +0800" channel="湖北影视"><title lang="zh">剧场</title><desc>电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
+  </programme>
+  <programme start="20261225205000 +0800" stop="20261225213000 +0800" channel="湖北影视"><title lang="zh">剧场</title><desc>电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
+  </programme>
+  <programme start="20261225213000 +0800" stop="20261225223000 +0800" channel="湖北影视"><title lang="zh">剧场</title><desc>电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
+  </programme>
+  <programme start="20261225223000 +0800" stop="20261225232500 +0800" channel="湖北影视"><title lang="zh">我是红军</title>
+  </programme>
+  <programme start="20261225232500 +0800" stop="20261226000000 +0800" channel="湖北影视"><title lang="zh">我是红军</title>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225064100 +0800" channel="湖北教育"><title lang="zh">长江讲坛</title><desc>《长江讲坛》是一档知识文化节目，围绕历史、科学或人文话题展开介绍，兼具知识性与观赏性。</desc>
+  </programme>
+  <programme start="20261225064100 +0800" stop="20261225101400 +0800" channel="湖北教育"><title lang="zh">栏目:育见新知</title><desc>生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+  <programme start="20261225101400 +0800" stop="20261225111400 +0800" channel="湖北教育"><title lang="zh">雪狼谷</title><desc>《雪狼谷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261225111400 +0800" stop="20261225121600 +0800" channel="湖北教育"><title lang="zh">雪狼谷</title><desc>《雪狼谷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261225121600 +0800" stop="20261225131700 +0800" channel="湖北教育"><title lang="zh">三十里铺</title>
+  </programme>
+  <programme start="20261225131700 +0800" stop="20261225141700 +0800" channel="湖北教育"><title lang="zh">金陵秘事</title>
+  </programme>
+  <programme start="20261225141700 +0800" stop="20261225151800 +0800" channel="湖北教育"><title lang="zh">金陵秘事</title>
+  </programme>
+  <programme start="20261225151800 +0800" stop="20261225161900 +0800" channel="湖北教育"><title lang="zh">金陵秘事</title>
+  </programme>
+  <programme start="20261225161900 +0800" stop="20261225172000 +0800" channel="湖北教育"><title lang="zh">金陵秘事</title>
+  </programme>
+  <programme start="20261225172000 +0800" stop="20261225181000 +0800" channel="湖北教育"><title lang="zh">金陵秘事</title>
+  </programme>
+  <programme start="20261225181000 +0800" stop="20261225190200 +0800" channel="湖北教育"><title lang="zh">三十里铺</title>
+  </programme>
+  <programme start="20261225190200 +0800" stop="20261225204600 +0800" channel="湖北教育"><title lang="zh">三十里铺</title>
+  </programme>
+  <programme start="20261225204600 +0800" stop="20261225211000 +0800" channel="湖北教育"><title lang="zh">栏目:育见新知</title><desc>生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+  <programme start="20261225211000 +0800" stop="20261225222200 +0800" channel="湖北教育"><title lang="zh">栏目:育见新知</title><desc>生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+  <programme start="20261225222200 +0800" stop="20261225231300 +0800" channel="湖北教育"><title lang="zh">栏目:育见新知</title><desc>生活服务类广告栏目，以健康、养生栏目等形式变相发布医疗、药品、医疗器械、保健食品等服务类广告节目。</desc>
+  </programme>
+  <programme start="20261225231300 +0800" stop="20261226000000 +0800" channel="湖北教育"><title lang="zh">狼烟</title><desc>《狼烟》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261225000800 +0800" stop="20261225005200 +0800" channel="湖北经济"><title lang="zh">不惑之旅</title>
+  </programme>
+  <programme start="20261225005200 +0800" stop="20261225012500 +0800" channel="湖北经济"><title lang="zh">经视直播</title><desc>《经视》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  </programme>
+  <programme start="20261225012500 +0800" stop="20261225040000 +0800" channel="湖北经济"><title lang="zh">桃花精编版</title><desc>《桃花精编版》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225043000 +0800" channel="湖北经济"><title lang="zh">咵天</title><desc>《咵天》是一档财经商业类节目，关注市场动态、消费趋势与企业经营话题，提供经济生活参考信息。</desc>
+  </programme>
+  <programme start="20261225043000 +0800" stop="20261225060500 +0800" channel="湖北经济"><title lang="zh">桃花精编版</title><desc>《桃花精编版》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  </programme>
+  <programme start="20261225060500 +0800" stop="20261225063900 +0800" channel="湖北经济"><title lang="zh">经视直播</title><desc>《经视》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  </programme>
+  <programme start="20261225063900 +0800" stop="20261225065900 +0800" channel="湖北经济"><title lang="zh">科普大讲堂</title><desc>《科普大讲堂》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
+  </programme>
+  <programme start="20261225065900 +0800" stop="20261225072700 +0800" channel="湖北经济"><title lang="zh">桃花朵朵开</title><desc>《桃花朵朵开》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225072700 +0800" stop="20261225081800 +0800" channel="湖北经济"><title lang="zh">桃花朵朵开</title><desc>《桃花朵朵开》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225081800 +0800" stop="20261225085300 +0800" channel="湖北经济"><title lang="zh">桃花朵朵开</title><desc>《桃花朵朵开》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225085300 +0800" stop="20261225094400 +0800" channel="湖北经济"><title lang="zh">桃花朵朵开</title><desc>《桃花朵朵开》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225094400 +0800" stop="20261225104400 +0800" channel="湖北经济"><title lang="zh">桃花朵朵开</title><desc>《桃花朵朵开》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225104400 +0800" stop="20261225114700 +0800" channel="湖北经济"><title lang="zh">桃花朵朵开</title><desc>《桃花朵朵开》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225114700 +0800" stop="20261225124500 +0800" channel="湖北经济"><title lang="zh">桃花朵朵开</title><desc>《桃花朵朵开》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225124500 +0800" stop="20261225134200 +0800" channel="湖北经济"><title lang="zh">铁血海棠</title>
+  </programme>
+  <programme start="20261225134200 +0800" stop="20261225141800 +0800" channel="湖北经济"><title lang="zh">铁血海棠</title>
+  </programme>
+  <programme start="20261225141800 +0800" stop="20261225151300 +0800" channel="湖北经济"><title lang="zh">铁血海棠</title>
+  </programme>
+  <programme start="20261225151300 +0800" stop="20261225160400 +0800" channel="湖北经济"><title lang="zh">铁血海棠</title>
+  </programme>
+  <programme start="20261225160400 +0800" stop="20261225170000 +0800" channel="湖北经济"><title lang="zh">铁血海棠</title>
+  </programme>
+  <programme start="20261225170000 +0800" stop="20261225174100 +0800" channel="湖北经济"><title lang="zh">咵天</title><desc>《咵天》是一档财经商业类节目，关注市场动态、消费趋势与企业经营话题，提供经济生活参考信息。</desc>
+  </programme>
+  <programme start="20261225174100 +0800" stop="20261225180000 +0800" channel="湖北经济"><title lang="zh">经视欢乐送</title><desc>《经视欢乐送》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261225180000 +0800" stop="20261225185000 +0800" channel="湖北经济"><title lang="zh">经视直播</title><desc>《经视》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  </programme>
+  <programme start="20261225185000 +0800" stop="20261225191100 +0800" channel="湖北经济"><title lang="zh">提案追踪</title>
+  </programme>
+  <programme start="20261225191100 +0800" stop="20261225194900 +0800" channel="湖北经济"><title lang="zh">经视故事会</title><desc>《经视故事会》是一档财经商业类节目，关注市场动态、消费趋势与企业经营话题，提供经济生活参考信息。</desc>
+  </programme>
+  <programme start="20261225194900 +0800" stop="20261225204800 +0800" channel="湖北经济"><title lang="zh">经视故事会</title><desc>《经视故事会》是一档财经商业类节目，关注市场动态、消费趋势与企业经营话题，提供经济生活参考信息。</desc>
+  </programme>
+  <programme start="20261225204800 +0800" stop="20261225222500 +0800" channel="湖北经济"><title lang="zh">桃花朵朵开</title><desc>《桃花朵朵开》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261225222500 +0800" stop="20261225230500 +0800" channel="湖北经济"><title lang="zh">科普大讲堂</title><desc>《科普大讲堂》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
+  </programme>
+  <programme start="20261225230500 +0800" stop="20261226000000 +0800" channel="湖北经济"><title lang="zh">桃花朵朵开</title><desc>《桃花朵朵开》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
   </programme>
   <programme start="20261225000000 +0800" stop="20261225013000 +0800" channel="湖南卫视"><title lang="zh">声生不息·天涯共此时</title><desc>芒果TV、湖南卫视、TVB香港回归25周年特别献礼《声生不息》，节目召集来自两地热爱港乐的16位歌手，分为男女两队，通过6场主题公演的对抗，与观众共创一张『声生不息』港乐时代唱片，共著一部『唱出来的港乐史』。</desc>
   </programme>

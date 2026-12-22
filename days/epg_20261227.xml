@@ -1,0 +1,328 @@
+<tv generator-info-name="EPG采集系统" generator-info-url="https://github.com/yourusername/epg3">
+  <channel id="冰火频道"><display-name lang="zh">冰火</display-name><display-name lang="zh">冰火频道</display-name>
+  </channel>
+  <channel id="TFC"><display-name lang="zh">TFC</display-name>
+  </channel>
+  <channel id="成人极品"><display-name lang="zh">成人极品</display-name><display-name lang="zh">成人极品台</display-name>
+  </channel>
+  <channel id="STAR Gold"><display-name lang="zh">STAR Gold</display-name><display-name lang="zh">Star Gold</display-name><display-name lang="zh">STAR GOLD HD</display-name><display-name lang="zh">STAR GOLD</display-name>
+  </channel>
+  <channel id="ViuTV"><display-name lang="zh">ViuTV</display-name>
+  </channel>
+  <channel id="CCTV8K"><display-name lang="zh">CCTV-8K</display-name><display-name lang="zh">CCTV8K</display-name>
+  </channel>
+  <programme start="20261227000000 +0800" stop="20261227000030 +0800" channel="CCTV8K"><title lang="zh">非遗里的中国第五季-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227000030 +0800" stop="20261227000100 +0800" channel="CCTV8K"><title lang="zh">食安中国-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227000100 +0800" stop="20261227000130 +0800" channel="CCTV8K"><title lang="zh">周末一起看电影-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227000130 +0800" stop="20261227000200 +0800" channel="CCTV8K"><title lang="zh">宗师列传-先秦诸子传-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227000200 +0800" stop="20261227000450 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227000450 +0800" stop="20261227000620 +0800" channel="CCTV8K"><title lang="zh">品牌强国工程-2026形象宣传片4（8K）</title>
+  </programme>
+  <programme start="20261227000620 +0800" stop="20261227000655 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-冬至2026</title><desc>《8K超高清万象-莲·荷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227000655 +0800" stop="20261227000820 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-等春来（8K）</title><desc>《8K超高清万象-等春来》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227000820 +0800" stop="20261227001820 +0800" channel="CCTV8K"><title lang="zh">千秋诗颂-游子吟（8K）新</title><desc>《千秋诗颂-游子吟新》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261227001820 +0800" stop="20261227002250 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-美丽中国 四季</title><desc>《8K超高清万象-美丽中国 四季》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227002250 +0800" stop="20261227002549 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-手到福来（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227002549 +0800" stop="20261227003337 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-合肥分会场（8K）</title>
+  </programme>
+  <programme start="20261227003337 +0800" stop="20261227003637 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-梦底（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227003637 +0800" stop="20261227003954 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-绘新春（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227003954 +0800" stop="20261227004313 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-山海寻梦（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227004313 +0800" stop="20261227004544 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-串门指南（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227004544 +0800" stop="20261227004919 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-追影（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227004919 +0800" stop="20261227005308 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-难忘今宵（8K）</title><desc>《难忘今宵》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227005308 +0800" stop="20261227005602 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-美丽中国 北上广</title><desc>2007年，花街运河边，少年谢望和因成绩下滑被母亲训斥。他的邻居马思艺家搬来花街，这个混血女孩的出现引起众人关注。谢望和与伙伴夏凤华、邵星池在运河边玩耍时，意外发现一条搁浅的船，船上藏着神秘的信件。周宴临在运河边经营“运河人家”饭店，女儿周海阔与伙伴们一起长大。区长顾阿莲为儿子陈睿转学到花街，六个少年因运河结缘。</desc>
+  </programme>
+  <programme start="20261227005602 +0800" stop="20261227005722 +0800" channel="CCTV8K"><title lang="zh">中国科技创新盛典-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227005722 +0800" stop="20261227010000 +0800" channel="CCTV8K"><title lang="zh">制胜空天的铁翼鲲鹏-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227010000 +0800" stop="20261227010030 +0800" channel="CCTV8K"><title lang="zh">非遗里的中国第五季-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227010030 +0800" stop="20261227010100 +0800" channel="CCTV8K"><title lang="zh">食安中国-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227010100 +0800" stop="20261227010130 +0800" channel="CCTV8K"><title lang="zh">周末一起看电影-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227010130 +0800" stop="20261227010200 +0800" channel="CCTV8K"><title lang="zh">宗师列传-先秦诸子传-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227010200 +0800" stop="20261227010330 +0800" channel="CCTV8K"><title lang="zh">品牌强国工程-2026形象宣传片4（8K）</title>
+  </programme>
+  <programme start="20261227010330 +0800" stop="20261227010405 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-冬至2026</title><desc>《8K超高清万象-莲·荷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227010405 +0800" stop="20261227010655 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227010655 +0800" stop="20261227011125 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-美丽中国 四季</title><desc>《8K超高清万象-美丽中国 四季》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227011125 +0800" stop="20261227011625 +0800" channel="CCTV8K"><title lang="zh">上海总站超高清节目集锦-如果国宝会说话第一季（8K）-15</title><desc>《上海总站超高清节目集锦-如果国宝会说话》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261227011625 +0800" stop="20261227012625 +0800" channel="CCTV8K"><title lang="zh">中华古树-东莞大王山古树群（8K）</title><desc>《中华古树》深度聚焦中华大地上具有典型代表性的古树名木，首次完整建立中华古树国家级影像档案，首次系统阐释中华古树重要文化价值，首次全景展现中华古树生存状态与保护举措，深度探寻古树跨越千年的生命传奇与人文故事，生动展现东方生态智慧的深邃与瑰丽。</desc>
+  </programme>
+  <programme start="20261227012625 +0800" stop="20261227013030 +0800" channel="CCTV8K"><title lang="zh">二十四节气总宣-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227013030 +0800" stop="20261227015955 +0800" channel="CCTV8K"><title lang="zh">美丽中国说-5（8K）</title><desc>《美丽中国说》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261227015955 +0800" stop="20261227020025 +0800" channel="CCTV8K"><title lang="zh">非遗里的中国第五季-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227020025 +0800" stop="20261227020055 +0800" channel="CCTV8K"><title lang="zh">食安中国-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227020055 +0800" stop="20261227020125 +0800" channel="CCTV8K"><title lang="zh">周末一起看电影-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227020125 +0800" stop="20261227020155 +0800" channel="CCTV8K"><title lang="zh">宗师列传-先秦诸子传-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227020155 +0800" stop="20261227020230 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-冬至2026</title><desc>《8K超高清万象-莲·荷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227020230 +0800" stop="20261227020400 +0800" channel="CCTV8K"><title lang="zh">品牌强国工程-2026形象宣传片4（8K）</title>
+  </programme>
+  <programme start="20261227020400 +0800" stop="20261227020650 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227020650 +0800" stop="20261227020810 +0800" channel="CCTV8K"><title lang="zh">中国科技创新盛典-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227020810 +0800" stop="20261227021610 +0800" channel="CCTV8K"><title lang="zh">美丽中国-新疆2（8K）</title><desc>《美丽中国-新疆》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261227021610 +0800" stop="20261227021834 +0800" channel="CCTV8K"><title lang="zh">奋楫家国  沈水欢歌颂端阳-赠你（8K）</title>
+  </programme>
+  <programme start="20261227021834 +0800" stop="20261227022249 +0800" channel="CCTV8K"><title lang="zh">奋楫家国  沈水欢歌颂端阳-心月同辉（8K）</title>
+  </programme>
+  <programme start="20261227022249 +0800" stop="20261227022515 +0800" channel="CCTV8K"><title lang="zh">奋楫家国  沈水欢歌颂端阳-华夏（8K）</title>
+  </programme>
+  <programme start="20261227022515 +0800" stop="20261227022815 +0800" channel="CCTV8K"><title lang="zh">美丽中国-海南岛（8K）</title><desc>《美丽中国-海南岛》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227022815 +0800" stop="20261227023315 +0800" channel="CCTV8K"><title lang="zh">上海总站超高清节目集锦-如果国宝会说话第一季（8K）-16</title><desc>《上海总站超高清节目集锦-如果国宝会说话》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261227023315 +0800" stop="20261227023720 +0800" channel="CCTV8K"><title lang="zh">二十四节气总宣-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227023720 +0800" stop="20261227024021 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-咏仲秋</title><desc>《中央广播电视总台2026年中秋晚会-8K-咏仲秋》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227024021 +0800" stop="20261227024332 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-南来北往的秋</title><desc>《中央广播电视总台2026年中秋晚会-8K-南来…》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261227024332 +0800" stop="20261227024645 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-好好的年代</title><desc>《中央广播电视总台2026年中秋晚会-8K-好好…》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261227024645 +0800" stop="20261227024957 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-梦田</title><desc>《中央广播电视总台2026年中秋晚会-8K-梦田》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261227024957 +0800" stop="20261227025256 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-烈马</title><desc>《中央广播电视总台2026年中秋晚会-8K-烈马》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227025256 +0800" stop="20261227025618 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-秋风</title><desc>《中央广播电视总台2026年中秋晚会-8K-秋风》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227025618 +0800" stop="20261227025940 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-璀璨冒险人</title><desc>《中央广播电视总台2026年中秋晚会-8K-璀璨…》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261227025940 +0800" stop="20261227030000 +0800" channel="CCTV8K"><title lang="zh">8K标识演绎-彩带（8K）</title><desc>《8K标识演绎-极光》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227030000 +0800" stop="20261227030030 +0800" channel="CCTV8K"><title lang="zh">非遗里的中国第五季-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227030030 +0800" stop="20261227030100 +0800" channel="CCTV8K"><title lang="zh">食安中国-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227030100 +0800" stop="20261227030130 +0800" channel="CCTV8K"><title lang="zh">周末一起看电影-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227030130 +0800" stop="20261227030200 +0800" channel="CCTV8K"><title lang="zh">宗师列传-先秦诸子传-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227030200 +0800" stop="20261227030450 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227030450 +0800" stop="20261227030620 +0800" channel="CCTV8K"><title lang="zh">品牌强国工程-2026形象宣传片4（8K）</title>
+  </programme>
+  <programme start="20261227030620 +0800" stop="20261227030655 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-冬至2026</title><desc>《8K超高清万象-莲·荷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227030655 +0800" stop="20261227031222 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-马上有奇迹（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227031222 +0800" stop="20261227031519 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-立春（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227031519 +0800" stop="20261227032654 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-奶奶的最爱（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227032654 +0800" stop="20261227033127 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-武BOT（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227033127 +0800" stop="20261227033409 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-智造未来（8K）</title>
+  </programme>
+  <programme start="20261227033409 +0800" stop="20261227033711 +0800" channel="CCTV8K"><title lang="zh">2026年春节联欢晚会-许我再少年（8K）</title><desc>《2026年春节联欢晚会-惊喜定格》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227033711 +0800" stop="20261227034005 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-美丽中国 北上广</title><desc>2007年，花街运河边，少年谢望和因成绩下滑被母亲训斥。他的邻居马思艺家搬来花街，这个混血女孩的出现引起众人关注。谢望和与伙伴夏凤华、邵星池在运河边玩耍时，意外发现一条搁浅的船，船上藏着神秘的信件。周宴临在运河边经营“运河人家”饭店，女儿周海阔与伙伴们一起长大。区长顾阿莲为儿子陈睿转学到花街，六个少年因运河结缘。</desc>
+  </programme>
+  <programme start="20261227034005 +0800" stop="20261227035105 +0800" channel="CCTV8K"><title lang="zh">千秋诗颂-出塞（8K）新</title><desc>《千秋诗颂-出塞新》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227035105 +0800" stop="20261227035925 +0800" channel="CCTV8K"><title lang="zh">精彩集锦-喀纳斯+三沙（8K）</title><desc>《精彩集锦-喀纳斯+三沙》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227035925 +0800" stop="20261227040000 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-冬至2026</title><desc>《8K超高清万象-莲·荷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227040000 +0800" stop="20261227040030 +0800" channel="CCTV8K"><title lang="zh">非遗里的中国第五季-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227040030 +0800" stop="20261227040100 +0800" channel="CCTV8K"><title lang="zh">食安中国-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227040100 +0800" stop="20261227040130 +0800" channel="CCTV8K"><title lang="zh">周末一起看电影-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227040130 +0800" stop="20261227040200 +0800" channel="CCTV8K"><title lang="zh">宗师列传-先秦诸子传-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227040200 +0800" stop="20261227040450 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227040450 +0800" stop="20261227040620 +0800" channel="CCTV8K"><title lang="zh">品牌强国工程-2026形象宣传片4（8K）</title>
+  </programme>
+  <programme start="20261227040620 +0800" stop="20261227040645 +0800" channel="CCTV8K"><title lang="zh">8K标识演绎-（8K）</title><desc>《8K标识演绎》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227040645 +0800" stop="20261227040840 +0800" channel="CCTV8K"><title lang="zh">国博文物展示-大盂鼎</title><desc>《国博文物展示-大盂鼎》是一档纪录纪实类节目，以真实人物、自然风貌或社会话题为素材，记录生活与时代的不同侧面。</desc>
+  </programme>
+  <programme start="20261227040840 +0800" stop="20261227041140 +0800" channel="CCTV8K"><title lang="zh">美丽中国-海南岛（8K）</title><desc>《美丽中国-海南岛》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227041140 +0800" stop="20261227045545 +0800" channel="CCTV8K"><title lang="zh">中国：野生动物家园-（8K）</title>
+  </programme>
+  <programme start="20261227045545 +0800" stop="20261227045950 +0800" channel="CCTV8K"><title lang="zh">二十四节气总宣-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227045950 +0800" stop="20261227050020 +0800" channel="CCTV8K"><title lang="zh">非遗里的中国第五季-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227050020 +0800" stop="20261227050050 +0800" channel="CCTV8K"><title lang="zh">食安中国-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227050050 +0800" stop="20261227050120 +0800" channel="CCTV8K"><title lang="zh">周末一起看电影-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227050120 +0800" stop="20261227050150 +0800" channel="CCTV8K"><title lang="zh">宗师列传-先秦诸子传-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227050150 +0800" stop="20261227050440 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227050440 +0800" stop="20261227050540 +0800" channel="CCTV8K"><title lang="zh">品牌强国工程-2026形象宣传片3（8K）</title>
+  </programme>
+  <programme start="20261227050540 +0800" stop="20261227050615 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-冬至2026</title><desc>《8K超高清万象-莲·荷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227050615 +0800" stop="20261227051615 +0800" channel="CCTV8K"><title lang="zh">中华古树-闽侯榕树王（8K）</title><desc>《中华古树》深度聚焦中华大地上具有典型代表性的古树名木，首次完整建立中华古树国家级影像档案，首次系统阐释中华古树重要文化价值，首次全景展现中华古树生存状态与保护举措，深度探寻古树跨越千年的生命传奇与人文故事，生动展现东方生态智慧的深邃与瑰丽。</desc>
+  </programme>
+  <programme start="20261227051615 +0800" stop="20261227052115 +0800" channel="CCTV8K"><title lang="zh">上海总站超高清节目集锦-如果国宝会说话第一季（8K）-17</title><desc>《上海总站超高清节目集锦-如果国宝会说话》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261227052115 +0800" stop="20261227052605 +0800" channel="CCTV8K"><title lang="zh">大国小鲜——石榴说-1（8K）</title><desc>《大国小鲜——石榴说》是一档纪录片栏目，通过影像记录人物、地域或事件，呈现较为完整的观察与叙述。</desc>
+  </programme>
+  <programme start="20261227052605 +0800" stop="20261227052845 +0800" channel="CCTV8K"><title lang="zh">国博文物展示-错金银云纹铜犀尊（8K）</title><desc>《国博文物展示-错金银云纹铜犀尊》是一档纪录纪实类节目，以真实人物、自然风貌或社会话题为素材，记录生活与时代的不同侧面。</desc>
+  </programme>
+  <programme start="20261227052845 +0800" stop="20261227054326 +0800" channel="CCTV8K"><title lang="zh">2025重阳特别节目-霞光满天山河颂(8K)-1</title><desc>《2025重阳特别节目-霞光满天山河颂》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227054326 +0800" stop="20261227054959 +0800" channel="CCTV8K"><title lang="zh">2025重阳特别节目-霞光满天山河颂(8K)-3</title><desc>《2025重阳特别节目-霞光满天山河颂》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227054959 +0800" stop="20261227055554 +0800" channel="CCTV8K"><title lang="zh">2025重阳特别节目-霞光满天山河颂(8K)-10</title><desc>《2025重阳特别节目-霞光满天山河颂》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227055554 +0800" stop="20261227055712 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-莲·荷</title><desc>《8K超高清万象-莲·荷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227055712 +0800" stop="20261227055950 +0800" channel="CCTV8K"><title lang="zh">制胜空天的铁翼鲲鹏-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227055950 +0800" stop="20261227060020 +0800" channel="CCTV8K"><title lang="zh">非遗里的中国第五季-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227060020 +0800" stop="20261227060050 +0800" channel="CCTV8K"><title lang="zh">食安中国-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227060050 +0800" stop="20261227060120 +0800" channel="CCTV8K"><title lang="zh">周末一起看电影-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227060120 +0800" stop="20261227060150 +0800" channel="CCTV8K"><title lang="zh">宗师列传-先秦诸子传-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227060150 +0800" stop="20261227060320 +0800" channel="CCTV8K"><title lang="zh">品牌强国工程-2026形象宣传片4（8K）</title>
+  </programme>
+  <programme start="20261227060320 +0800" stop="20261227060355 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-冬至2026</title><desc>《8K超高清万象-莲·荷》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227060355 +0800" stop="20261227060645 +0800" channel="CCTV8K"><title lang="zh">大国之翼同风起-宣传片（8K）</title>
+  </programme>
+  <programme start="20261227060645 +0800" stop="20261227060759 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-淮水鼓月</title><desc>《中央广播电视总台2026年中秋晚会-8K-淮水…》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227060759 +0800" stop="20261227061157 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-岁月漫长</title><desc>《中央广播电视总台2026年中秋晚会-8K-岁月…》以综艺娱乐为主要内容，包含表演、互动与游戏等环节，为观众提供轻松的观看体验。</desc>
+  </programme>
+  <programme start="20261227061157 +0800" stop="20261227061621 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-月下煮茶</title><desc>《中央广播电视总台2026年中秋晚会-8K-月下…》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261227061621 +0800" stop="20261227062018 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-莫怕莫怕</title><desc>《中央广播电视总台2026年中秋晚会-8K-莫怕…》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227062018 +0800" stop="20261227062152 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-月亮河</title><desc>《中央广播电视总台2026年中秋晚会-8K-月亮河》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261227062152 +0800" stop="20261227062516 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-夜之乐章</title><desc>《中央广播电视总台2026年中秋晚会-8K-夜之…》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261227062516 +0800" stop="20261227062906 +0800" channel="CCTV8K"><title lang="zh">中央广播电视总台2026年中秋晚会-8K-时光回信</title><desc>《中央广播电视总台2026年中秋晚会-8K-时光…》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261227062906 +0800" stop="20261227063406 +0800" channel="CCTV8K"><title lang="zh">上海总站超高清节目集锦-如果国宝会说话第一季（8K）-18</title><desc>《上海总站超高清节目集锦-如果国宝会说话》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261227063406 +0800" stop="20261227064406 +0800" channel="CCTV8K"><title lang="zh">中华古树-德化樟树王（8K）</title><desc>《中华古树》深度聚焦中华大地上具有典型代表性的古树名木，首次完整建立中华古树国家级影像档案，首次系统阐释中华古树重要文化价值，首次全景展现中华古树生存状态与保护举措，深度探寻古树跨越千年的生命传奇与人文故事，生动展现东方生态智慧的深邃与瑰丽。</desc>
+  </programme>
+  <programme start="20261227064406 +0800" stop="20261227064548 +0800" channel="CCTV8K"><title lang="zh">奋楫家国  沈水欢歌颂端阳-沈水欢歌（8K）</title>
+  </programme>
+  <programme start="20261227064548 +0800" stop="20261227064839 +0800" channel="CCTV8K"><title lang="zh">奋楫家国  沈水欢歌颂端阳-画中来（8K）</title>
+  </programme>
+  <programme start="20261227064839 +0800" stop="20261227065310 +0800" channel="CCTV8K"><title lang="zh">奋楫家国  沈水欢歌颂端阳-逐梦（8K）</title>
+  </programme>
+  <programme start="20261227065310 +0800" stop="20261227065800 +0800" channel="CCTV8K"><title lang="zh">大国小鲜——石榴说-2（8K）</title><desc>《大国小鲜——石榴说》是一档纪录片栏目，通过影像记录人物、地域或事件，呈现较为完整的观察与叙述。</desc>
+  </programme>
+  <programme start="20261227065800 +0800" stop="20261227065925 +0800" channel="CCTV8K"><title lang="zh">8K超高清万象-等春来（8K）</title><desc>《8K超高清万象-等春来》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227065925 +0800" stop="20261227150000 +0800" channel="CCTV8K"><title lang="zh">8K标识演绎-总宣（音乐改版）（8K）</title><desc>《8K标识演绎-总宣（音乐改版）》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
+  </programme>
+  <programme start="20261227010000 +0800" stop="20261227033000 +0800" channel="STAR Gold"><title lang="zh">Dhoom 2</title><desc lang="zh">Mr. A, a daring thief, steals priceless artifacts and partners with a woman he likes but distrusts. Meanwhile, three relentless police officers chase them, leading to a high-stakes pursuit. Release Year: 2006 Director: Sanjay Gadhvi Awards: Filmfare Awards- Best Actor Male- Hritik Roshan, Awards of the International Indian Film Academy- Best Costume Design - Anita Shroff, Best Makeup- James</desc>
+  </programme>
+  <programme start="20261227033000 +0800" stop="20261227062000 +0800" channel="STAR Gold"><title lang="zh">Sultan</title><desc lang="zh">An underdog wrestler from Haryana overcomes severe personal setbacks and age barriers to regain his lost glory at the international wrestling championship.</desc>
+  </programme>
+  <programme start="20261227062000 +0800" stop="20261227090000 +0800" channel="STAR Gold"><title lang="zh">Mujhse Shaadi Karogi</title><desc lang="zh">In Goa, Sameer falls for Rani, but his roommate Sunny, also smitten, sabotages Sameer's chances, sparking a heated rivalry for Rani's heart, testing friendship and love. Release Year: 2004 Director: David Dhawan Awards: Best Art Direction: Sharmishta Roy Screen Weekly Awards; Best Performance in a Comic Role: Akshay Kumar, Best Background Score, Best Costume Design  Awards of the International Ind</desc>
+  </programme>
+  <programme start="20261227000000 +0800" stop="20261227003500 +0800" channel="TFC"><title lang="zh">Pamilya Talk With Tita Jing  S9</title><desc lang="zh">Be inspired and learn new things with Tita Jing as she talks about family and life</desc>
+  </programme>
+  <programme start="20261227003500 +0800" stop="20261227011000 +0800" channel="TFC"><title lang="zh">Home Away From Home S7</title><desc lang="zh">a travel &amp; lifestyle show that celebrates Filipino stories abroad as it chronicles Filipino communities all over the world and explores cultural exchanges of Pinoys in their home away from home.</desc>
+  </programme>
+  <programme start="20261227011000 +0800" stop="20261227014500 +0800" channel="TFC"><title lang="zh">Juan Conversations With Rose Eclarinal S4</title><desc lang="zh">The show highlights the personal journeys, challenges and truimphs of ordinary and extraordinary overseas Filipinos. Produced and hosted by Rose Eclarinal</desc>
+  </programme>
+  <programme start="20261227014500 +0800" stop="20261227024500 +0800" channel="TFC"><title lang="zh">TV Patrol Sabado Live[直播]</title><desc lang="zh">ABS-CBN's flagship newscast and the country's leading news program in the past two decades, anchored by the most celebrated news team ever assembled in the history of Philippine broadcasting.</desc>
+  </programme>
+  <programme start="20261227024500 +0800" stop="20261227033000 +0800" channel="TFC"><title lang="zh">Ibang Level 'to[直播]</title><desc lang="zh">is a news magazine show that features extraordinary, extreme, and outrageous stories about Pinoy subcultures, inspiring human-interest profiles, groundbreaking innovations, and trending social phenomena that go beyond the ordinary. Inspired by the viral TikTok hashtag 'Ibang Level,' the show connects naturally with the digital generation through engaging storytelling delivered in a fresh and conve</desc>
+  </programme>
+  <programme start="20261227033000 +0800" stop="20261227043000 +0800" channel="TFC"><title lang="zh">Kapamilya Deal Or No Deal[直播]</title><desc lang="zh">LUCKY YOU! Open the briefcase and welcome the winnings. The Pambansang Host Luis Manzano is back, together with 20 lucky stars, as they play in all‑new original episodes of the luckiest season yet of Kapamilya Deal or No Deal!</desc>
+  </programme>
+  <programme start="20261227043000 +0800" stop="20261227053000 +0800" channel="TFC"><title lang="zh">Matteo G Primetime[直播]</title><desc lang="zh">There's more to every familiar face than what we see in the spotlight. In MatteoG Primetime, Matteo Guidicelli brings out those stories through candid conversations and playful games with some of the country's best-known personalities. Each episode also features What Matters, Matteo's take on a timely topic, and Primetime Repost, a fresh look at an online story worth sharing.</desc>
+  </programme>
+  <programme start="20261227053000 +0800" stop="20261227063000 +0800" channel="TFC"><title lang="zh">The B Side S2</title><desc lang="zh">Get ready to explore the hidden world of your favorite celebrities as they share their passions and personal tales beyond the limelight! Hosted by Bianca Gonzalez, this is your exclusive peek into the 'other side' of your idols and icons!</desc>
+  </programme>
+  <programme start="20261227063000 +0800" stop="20261227080000 +0800" channel="TFC"><title lang="zh">Sa Likod Ng Balita 2026</title><desc lang="zh">Join the ABS-CBN News reporters and correspondents as they look back on the year's biggest stories, offering deeper insight into the events, people, and issues that made headlines in 2026.</desc>
+  </programme>
+  <programme start="20261227000000 +0800" stop="20261227003000 +0800" channel="ViuTV"><title lang="zh">MM730 - 困獸鬥 第36集 </title><desc lang="zh">來到本年度最後一集困獸鬥，製作組為各位主持精心準備多份禮物以及聖誕大餐，主持人們能否順利通過各種遊戲考驗，得到獎勵呢？各人對新一年又有甚麼期許呢？</desc>
+  </programme>
+  <programme start="20261227003000 +0800" stop="20261227010000 +0800" channel="ViuTV"><title lang="zh">湯姆貓英雄小隊：超能爆發 第11集 </title><desc>《湯姆貓英雄小隊：超能爆發 - 不展示與描述 /…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227010000 +0800" stop="20261227013000 +0800" channel="ViuTV"><title lang="zh">名偵探光之美少女！ 第39集 </title>
+  </programme>
+  <programme start="20261227013000 +0800" stop="20261227020000 +0800" channel="ViuTV"><title lang="zh">職人小學徒 第24集 -木藝導師 </title><desc lang="zh">木頭有溫度、有呼吸，而且每一塊都獨一無二，難怪可以啓發木藝導師鄭皓欣(Yan)無窮的創作靈感，將一塊塊木頭變成亮眼可愛的家品及裝飾。今集Yan老師會讓主持人及小學徒來認識木頭這種充滿生命力的材料，並學習操作木工車床，體驗木旋工藝的暢快樂趣。</desc>
+  </programme>
+  <programme start="20261227020000 +0800" stop="20261227023000 +0800" channel="ViuTV"><title lang="zh">6點新聞報道 (手語新聞)</title><desc>《6點新聞報道 (手語新聞)》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  </programme>
+  <programme start="20261227023000 +0800" stop="20261227030000 +0800" channel="ViuTV"><title lang="zh">大鳴大放 第1039集</title><desc lang="zh">《大鳴大放》是一個30分鐘的時事討論節目，識英雄重英雄，請來各界重磅名人，拋出論點，言無不盡，深入討論時事，跨越維港神州，宏觀全世界。</desc>
+  </programme>
+  <programme start="20261227030000 +0800" stop="20261227033000 +0800" channel="ViuTV"><title lang="zh">7點新聞報道</title><desc>《7點新聞報道》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  </programme>
+  <programme start="20261227033000 +0800" stop="20261227040000 +0800" channel="ViuTV"><title lang="zh">生活小貼士 第16集</title>
+  </programme>
+  <programme start="20261227040000 +0800" stop="20261227043000 +0800" channel="ViuTV"><title lang="zh">與父母「同行」 第10集 </title><desc lang="zh">手繪瓷器廠第三代負責人曹志雄自小在廠內成長，多年來肩負接待外商與設計彩瓷的重任。第四代傳人Martina年輕時無意接班，直至 2018 年參觀彩瓷展覽後重新認識家族工藝，適逢成為人母及獲爺爺邀請，遂回廠分擔父業。在爸爸要求下，她邊學彩瓷技藝邊發揮設計與傳媒專長，復刻經典圖案並拓展網上宣傳。共同為手工藝拼搏。</desc>
+  </programme>
+  <programme start="20261227043000 +0800" stop="20261227070000 +0800" channel="ViuTV"><title lang="zh">嘉頓新年禮盒系列呈獻 週六好戲勢: 情書</title><desc lang="zh">一封寄去天國的情書，一段從記憶中走出來的情緣。住在神戶的渡邊博子（中山美穗 飾），對意外身故的未婚夫藤井樹念念不忘。在藤井樹的忌日當天，博子拜訪了樹的家，並找到了他以前在北海道小樽的地址。出於對未婚夫的哀思，博子寄了一封往天國的信，卻收到了意想不到的回信，並逐漸挖掘出一段深埋多年卻始終沉靜的純真單戀，前塵往事與今時愛戀，纏繞出了一段痴情淒美的情深摯愛。</desc>
+  </programme>
+  <programme start="20261227070000 +0800" stop="20261227080000 +0800" channel="ViuTV"><title lang="zh">拜託了冰箱 第43集</title>
+  </programme>
+  <programme start="20261227000000 +0800" stop="20261227020000 +0800" channel="冰火频道"><title lang="zh">涼: 性慾超強女護</title><desc>《涼: 性慾超強女護》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261227020000 +0800" stop="20261227040000 +0800" channel="冰火频道"><title lang="zh">Madonna 熟女: 人妻瘋狂失控</title><desc>《Madonna 熟女: 人妻瘋狂失控》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227040000 +0800" stop="20261227060000 +0800" channel="冰火频道"><title lang="zh">渡部穗乃: 170高挑美女性愛初體驗</title><desc>《渡部穗乃: 170高挑美女性愛初體驗》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227060000 +0800" stop="20261227080000 +0800" channel="冰火频道"><title lang="zh">藤咲舞: 24小時口交女護</title><desc>《藤咲舞: 24小時口交女護》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227000000 +0800" stop="20261227010000 +0800" channel="成人极品"><title lang="zh">開心速遞: 三姊妹的性愛假期</title><desc>《開心速遞: 初次登場-最上紗雪》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227010000 +0800" stop="20261227020000 +0800" channel="成人极品"><title lang="zh">令和性典: 天使素股</title><desc>《令和性典: 巨乳人妻-春菜花》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261227020000 +0800" stop="20261227030000 +0800" channel="成人极品"><title lang="zh">熱爆推介: 被巨根征服的高潮快感</title><desc>《熱爆推介: 美容顧問在藍天下深吻教學》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  </programme>
+  <programme start="20261227030000 +0800" stop="20261227040000 +0800" channel="成人极品"><title lang="zh">激凸東瀛: 可愛聖誕裝扮美女中出誘惑</title><desc>《激凸東瀛: 美女站著幹到爽》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227040000 +0800" stop="20261227050000 +0800" channel="成人极品"><title lang="zh">乳樂無窮: 溫柔巨臀娘</title><desc>《乳樂無窮: 真實性愛搭訕之旅》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
+  <programme start="20261227050000 +0800" stop="20261227060000 +0800" channel="成人极品"><title lang="zh">專題企劃: 色情保險顧問</title><desc>《專題企劃: 水著全員大興奮》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261227060000 +0800" stop="20261227070000 +0800" channel="成人极品"><title lang="zh">開心速遞: 三姊妹的性愛假期</title><desc>《開心速遞: 初次登場-最上紗雪》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
+  </programme>
+  <programme start="20261227070000 +0800" stop="20261227080000 +0800" channel="成人极品"><title lang="zh">令和性典: 天使素股</title><desc>《令和性典: 巨乳人妻-春菜花》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+</tv>

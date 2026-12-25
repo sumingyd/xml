@@ -359,6 +359,8 @@
   </channel>
   <channel id="常州新闻"><display-name lang="zh">常州新闻</display-name>
   </channel>
+  <channel id="五星体育"><display-name lang="zh">五星体育</display-name><display-name lang="zh">五星体育频道</display-name><display-name lang="zh">上海五星体育</display-name>
+  </channel>
   <channel id="东营公共"><display-name lang="zh">东营公共</display-name><display-name lang="zh">东营公共频道</display-name>
   </channel>
   <channel id="北京生活"><display-name lang="zh">北京生活</display-name><display-name lang="zh">北京生活频道</display-name>
@@ -874,6 +876,8 @@
   <channel id="HOY77"><display-name lang="zh">HOY77</display-name><display-name lang="zh">HOY 77</display-name>
   </channel>
   <channel id="NEWS24"><display-name lang="zh">NEWS24</display-name>
+  </channel>
+  <channel id="Nick Jr. 尼克儿童频道"><display-name lang="zh">Nick Jr. 尼克儿童频道</display-name><display-name lang="zh">Nick Jr. 兒童頻道</display-name>
   </channel>
   <channel id="愛爾達體育MAX7台"><display-name lang="zh">爱尔达体育MAX7台</display-name><display-name lang="zh">愛爾達體育MAX7台</display-name>
   </channel>
@@ -2121,7 +2125,11 @@
   </programme>
   <programme start="20261228234800 +0800" stop="20261229000000 +0800" channel="CCTV11"><title lang="zh">唐宫奇案之青雾风鸣第10集</title>
   </programme>
+  <programme start="20261228003200 +0800" stop="20261228010300 +0800" channel="CCTV12"><title lang="zh">现在开庭-2026-88</title><desc>《现在开庭》是一档美食生活类节目，围绕食材、烹饪方法与地方饮食文化展开，呈现日常饮食的多样面貌。</desc>
+  </programme>
   <programme start="20261228004700 +0800" stop="20261228011800 +0800" channel="CCTV12"><title lang="zh">现在开庭-2026-86</title><desc>《现在开庭》是一档美食生活类节目，围绕食材、烹饪方法与地方饮食文化展开，呈现日常饮食的多样面貌。</desc>
+  </programme>
+  <programme start="20261228010300 +0800" stop="20261228235900 +0800" channel="CCTV12"><title lang="zh">普法剧场2026-361</title>
   </programme>
   <programme start="20261228011800 +0800" stop="20261228235900 +0800" channel="CCTV12"><title lang="zh">普法剧场2026-361</title>
   </programme>
@@ -2372,11 +2380,17 @@
   </programme>
   <programme start="20261228000000 +0800" stop="20261228003000 +0800" channel="CCTV17"><title lang="zh"> 攻坚日记</title>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228000001 +0800" channel="CCTV17"><title lang="zh"> 攻坚日记</title>
+  </programme>
   <programme start="20261228000001 +0800" stop="20261228000100 +0800" channel="CCTV17"><title lang="zh">田野欢歌</title><desc>全新推出《田野欢歌》，打造文化IP，非遗绝技加民俗歌舞加乡村达人秀，每期一个主题村。</desc>
+  </programme>
+  <programme start="20261228000001 +0800" stop="20261228002900 +0800" channel="CCTV17"><title lang="zh">田野欢歌</title><desc>全新推出《田野欢歌》，打造文化IP，非遗绝技加民俗歌舞加乡村达人秀，每期一个主题村。</desc>
   </programme>
   <programme start="20261228000100 +0800" stop="20261228002800 +0800" channel="CCTV17"><title lang="zh">乡理乡亲-2026-102</title><desc>记录和展示医疗、法律等行业人员深入乡村，送服务下乡，推动现代医疗、法律、科技、环保等乡村治理综合体系的建立，促进乡风文明。</desc>
   </programme>
   <programme start="20261228002800 +0800" stop="20261228002900 +0800" channel="CCTV17"><title lang="zh">田野欢歌</title><desc>全新推出《田野欢歌》，打造文化IP，非遗绝技加民俗歌舞加乡村达人秀，每期一个主题村。</desc>
+  </programme>
+  <programme start="20261228002900 +0800" stop="20261228003000 +0800" channel="CCTV17"><title lang="zh"> 攻坚日记</title>
   </programme>
   <programme start="20261228003000 +0800" stop="20261228010000 +0800" channel="CCTV17"><title lang="zh"> 致富经</title>
   </programme>
@@ -5092,6 +5106,8 @@
   </programme>
   <programme start="20261228232000 +0800" stop="20261229000000 +0800" channel="GMA Pinoy TV"><title lang="zh">Fast Talk with Boy Abunda</title><desc lang="zh">The latest multi-platform showbiz news and talk show on Kapuso network.</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228002500 +0800" channel="Global Trekker"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228002500 +0800" stop="20261228011500 +0800" channel="Global Trekker"><title lang="zh">Hugh Jackman: The Showman</title><desc lang="zh">From Broadway to blockbuster, Hugh Jackman is one of the most versatile performers of his generation. This documentary traces his journey from humble Australian beginnings to global stardom as Wolverine. Through stage triumphs and personal challenges, we uncover the dedicated actor, singer, and humanitarian behind the roles.</desc>
   </programme>
   <programme start="20261228011500 +0800" stop="20261228020500 +0800" channel="Global Trekker"><title lang="zh">Kylian Mbappé: Rising Star</title><desc lang="zh">There are few players who capture the imagination of fans worldwide quite like Kylian Mbappé. In just over a decade, he went from absolute obscurity to becoming one of the most famous players in the world.</desc>
@@ -5258,43 +5274,45 @@
   </programme>
   <programme start="20261228230000 +0800" stop="20261229000000 +0800" channel="HITS频道"><title lang="zh">Beverly Hills, 90210 S2 - U4EA Ep15</title><desc lang="zh">The gang heads out to a &amp;#x27;not-so-legal&amp;#x27; underground club, and Emily introduces Brandon to the world of drugs. Meanwhile, Steve and Andrea have an adventurous night together.</desc>
   </programme>
-  <programme start="20261228020000 +0800" stop="20261228040000 +0800" channel="HOY76"><title lang="zh">FIBA世界盃男子籃球歐洲區資格賽-西班牙 對 希臘</title><desc>《FIBA世界盃男子籃球歐洲區資格賽-西班牙 對…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228000000 +0800" stop="20261228020000 +0800" channel="HOY76"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228040000 +0800" stop="20261228060000 +0800" channel="HOY76"><title lang="zh">沙特職業足球聯賽-艾科魯特 對 希拉爾</title><desc>《沙特職業足球聯賽-艾科魯特 對 希拉爾》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228020000 +0800" stop="20261228040000 +0800" channel="HOY76"><title lang="zh">FIBA世界盃男子籃球歐洲區資格賽-西班牙 對 希臘</title><desc lang="zh">《FIBA世界盃男子籃球歐洲區資格賽-西班牙 對…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  </programme>
+  <programme start="20261228040000 +0800" stop="20261228060000 +0800" channel="HOY76"><title lang="zh">沙特職業足球聯賽-艾科魯特 對 希拉爾</title><desc lang="zh">《沙特職業足球聯賽-艾科魯特 對 希拉爾》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
   <programme start="20261228060000 +0800" stop="20261228070000 +0800" channel="HOY76"><title lang="zh">亞洲利曼盃</title>
   </programme>
-  <programme start="20261228070000 +0800" stop="20261228080000 +0800" channel="HOY76"><title lang="zh">CGTN 時段</title><desc>《CGTN 時段》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228070000 +0800" stop="20261228080000 +0800" channel="HOY76"><title lang="zh">CGTN 時段</title><desc lang="zh">《CGTN 時段》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
-  <programme start="20261228080000 +0800" stop="20261228090000 +0800" channel="HOY76"><title lang="zh">CGTN 時段</title><desc>《CGTN 時段》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228080000 +0800" stop="20261228090000 +0800" channel="HOY76"><title lang="zh">CGTN 時段</title><desc lang="zh">《CGTN 時段》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228090000 +0800" stop="20261228120000 +0800" channel="HOY76"><title lang="zh">香港公開跳水錦標賽 2026</title>
   </programme>
-  <programme start="20261228120000 +0800" stop="20261228123000 +0800" channel="HOY76"><title lang="zh">第46屆黃金海岸馬拉松精華</title><desc>《第46屆黃金海岸馬拉松精華》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228120000 +0800" stop="20261228123000 +0800" channel="HOY76"><title lang="zh">第46屆黃金海岸馬拉松精華</title><desc lang="zh">《第46屆黃金海岸馬拉松精華》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261228123000 +0800" stop="20261228123500 +0800" channel="HOY76"><title lang="zh">香港設計中心 呈獻：DFA設計獎2026</title>
   </programme>
-  <programme start="20261228123500 +0800" stop="20261228130000 +0800" channel="HOY76"><title lang="zh">大眾參與 2026</title><desc>《大眾參與》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228123500 +0800" stop="20261228130000 +0800" channel="HOY76"><title lang="zh">大眾參與 2026</title><desc lang="zh">《大眾參與》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
-  <programme start="20261228130000 +0800" stop="20261228135500 +0800" channel="HOY76"><title lang="zh">2026 FIM 世界越野摩托錦標賽</title><desc>《2026 FIM 世界越野摩托錦標賽》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228130000 +0800" stop="20261228135500 +0800" channel="HOY76"><title lang="zh">2026 FIM 世界越野摩托錦標賽</title><desc lang="zh">《2026 FIM 世界越野摩托錦標賽》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
-  <programme start="20261228135500 +0800" stop="20261228160000 +0800" channel="HOY76"><title lang="zh">澳洲女子職業足球聯賽-西悉尼流浪者 對 坎培拉聯</title><desc>《澳洲女子職業足球聯賽-西悉尼流浪者 對 紐卡素…》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  <programme start="20261228135500 +0800" stop="20261228160000 +0800" channel="HOY76"><title lang="zh">澳洲女子職業足球聯賽-西悉尼流浪者 對 坎培拉聯</title><desc lang="zh">《澳洲女子職業足球聯賽-西悉尼流浪者 對 紐卡素…》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
-  <programme start="20261228160000 +0800" stop="20261228163000 +0800" channel="HOY76"><title lang="zh">大眾參與 2026</title><desc>《大眾參與》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228160000 +0800" stop="20261228163000 +0800" channel="HOY76"><title lang="zh">大眾參與 2026</title><desc lang="zh">《大眾參與》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228163000 +0800" stop="20261228183000 +0800" channel="HOY76"><title lang="zh">女子欖球國際賽 2026-中國香港 對 湯加</title>
   </programme>
-  <programme start="20261228183000 +0800" stop="20261228190000 +0800" channel="HOY76"><title lang="zh">第46屆黃金海岸馬拉松精華</title><desc>《第46屆黃金海岸馬拉松精華》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228183000 +0800" stop="20261228190000 +0800" channel="HOY76"><title lang="zh">第46屆黃金海岸馬拉松精華</title><desc lang="zh">《第46屆黃金海岸馬拉松精華》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261228190000 +0800" stop="20261228200000 +0800" channel="HOY76"><title lang="zh">Bloomberg 時段</title><desc>《Bloomberg 時段》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228190000 +0800" stop="20261228200000 +0800" channel="HOY76"><title lang="zh">Bloomberg 時段</title><desc lang="zh">《Bloomberg 時段》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228200000 +0800" stop="20261228201500 +0800" channel="HOY76"><title lang="zh">有線新聞</title><desc>《有線新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228200000 +0800" stop="20261228201500 +0800" channel="HOY76"><title lang="zh">有線新聞</title><desc lang="zh">《有線新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228201500 +0800" stop="20261228230000 +0800" channel="HOY76"><title lang="zh">運動大看台 : 阿根廷甲組足球聯賽次階段附加賽決賽-羅沙里奧中央 對  河床</title><desc>《運動大看台 : 亞洲聯賽冠軍盃精英聯賽-泰港 …》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228201500 +0800" stop="20261228230000 +0800" channel="HOY76"><title lang="zh">運動大看台 : 阿根廷甲組足球聯賽次階段附加賽決賽-羅沙里奧中央 對  河床</title><desc lang="zh">《運動大看台 : 亞洲聯賽冠軍盃精英聯賽-泰港 …》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
-  <programme start="20261228230000 +0800" stop="20261228231500 +0800" channel="HOY76"><title lang="zh">有線新聞</title><desc>《有線新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228230000 +0800" stop="20261228231500 +0800" channel="HOY76"><title lang="zh">有線新聞</title><desc lang="zh">《有線新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228231500 +0800" stop="20261229010000 +0800" channel="HOY76"><title lang="zh">Bloomberg 時段</title><desc>《Bloomberg 時段》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228231500 +0800" stop="20261229010000 +0800" channel="HOY76"><title lang="zh">Bloomberg 時段</title><desc lang="zh">《Bloomberg 時段》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228000000 +0800" stop="20261228003000 +0800" channel="HOY77"><title lang="zh">地膽帶路日本遊</title>
   </programme>
@@ -5592,19 +5610,21 @@
   </programme>
   <programme start="20261228002000 +0800" stop="20261228005000 +0800" channel="KBSWORLDHD"><title lang="zh">インフォメーション</title>
   </programme>
+  <programme start="20261228005000 +0800" stop="20261228095000 +0800" channel="KBSWORLDHD"><title lang="zh">社長の耳はロバの耳 [字][再]</title><desc lang="zh">トップクラスの各界のボスたちと職員たちの日常に密着する考察バラエティ！2019年〜</desc>
+  </programme>
+  <programme start="20261228010500 +0800" stop="20261228024500 +0800" channel="KBSWORLDHD"><title lang="zh">兩天一夜 第4季第354集</title><desc lang="zh">《兩天一夜》是由韓國人氣主持姜虎東在五年之后重回KBS擔當主持的綜藝節目。外表光鮮, 人生精彩華麗的藝人們在2天1夜的艱苦行程中發生的真實故事。 自立根生, 自給自足的背囊旅行!聽天由命的游戲進行方式!這是《兩天一夜》節目的最大看點。 韓國首個野外生存現場綜藝節目! 充滿驚險和樂趣的旅行就這樣開始了。</desc>
+  </programme>
+  <programme start="20261228060000 +0800" stop="20261228141500 +0800" channel="KBSWORLDHD"><title lang="zh">Love on the Menu</title><desc lang="zh">A heartwarming family drama about a man and a woman who rebuild their broken families and discover the recipe for love, healing, and togetherness.</desc>
+  </programme>
   <programme start="20261228072500 +0800" stop="20261228073000 +0800" channel="KBSWORLDHD"><title lang="zh">The Best Of Immortal Songs</title><desc lang="zh">The true classic of the century is born again! The legendary classic is reinterpreted by the best vocalists in Korea. Don&amp;#x27;t miss out on the heart-moving moments that transcend generations.</desc>
   </programme>
   <programme start="20261228073000 +0800" stop="20261228074500 +0800" channel="KBSWORLDHD"><title lang="zh">My Run, My Way 第18集</title><desc lang="zh">My Run, My Way - Your Run-trip Guide  The moment you run, the journey begins!  Travel is a way to rediscover yourself in unfamiliar places. The moment you start to run, it&amp;#x27;s no longer just sightseeing - it becomes an experience. &amp;lt;My Run, My Way&amp;gt; is a run-trip project that combines running, local travel, and recovery all in one.</desc>
   </programme>
-  <programme start="20261228074500 +0800" stop="20261228155000 +0800" channel="KBSWORLDHD"><title lang="zh">大王世宗 #51 [字]</title><desc lang="zh">2008年 全86話</desc>
-  </programme>
-  <programme start="20261228082000 +0800" stop="20261228095000 +0800" channel="KBSWORLDHD"><title lang="zh">社長の耳はロバの耳 [字][再]</title><desc lang="zh">トップクラスの各界のボスたちと職員たちの日常に密着する考察バラエティ！2019年〜</desc>
-  </programme>
   <programme start="20261228082500 +0800" stop="20261228090000 +0800" channel="KBSWORLDHD"><title lang="zh">結過一次了 第70集</title><desc lang="zh">劇情始于風波不斷的宋家兒女們跌宕起伏的離婚故事,  實則是一個充滿了愛與親情的溫情故事。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228172000 +0800" channel="KBSWORLDHD"><title lang="zh">天上の約束（原題） #89、90 [字]</title><desc lang="zh">2016年 全102話</desc>
-  </programme>
   <programme start="20261228105500 +0800" stop="20261228121000 +0800" channel="KBSWORLDHD"><title lang="zh">The Return of Superman - EP647</title><desc lang="zh">Parenting challenges of "Superman" , the first hero that children encounter when they are born.</desc>
+  </programme>
+  <programme start="20261228121000 +0800" stop="20261228130000 +0800" channel="KBSWORLDHD"><title lang="zh">韓国の街歩き [字][再]</title><desc lang="zh">日本初放送！シルム選手出身のイ・マンギが韓国国内を歩き、街に住む人々と触れ合いながら観光スポットや街の歴史を紹介する散歩番組！</desc>
   </programme>
   <programme start="20261228121000 +0800" stop="20261228130000 +0800" channel="KBSWORLDHD"><title lang="zh">Documentary 3 Days - EP731</title><desc lang="zh">The program condenses 72 hours of observation into 50 minutes.It captures the passage of time in a single place, revealing the “real” stories within.It is about the places we pass by, the people we overlook, and the things we forget in everyday life.</desc>
   </programme>
@@ -5612,9 +5632,17 @@
   </programme>
   <programme start="20261228140000 +0800" stop="20261228143500 +0800" channel="KBSWORLDHD"><title lang="zh">ヒューマンドキュメンタリー 人間劇場 [字]</title><desc lang="zh">私たちの周囲で起こる興味深い出来事を紹介するドキュメンタリー人間劇場！ドラマのような人生の舞台に視聴者の皆さんを招待します！</desc>
   </programme>
+  <programme start="20261228141500 +0800" stop="20261228152500 +0800" channel="KBSWORLDHD"><title lang="zh">Sound Track</title><desc lang="zh">A song-inspired anthology of standalone dramas: eight stories born from eight different songs!</desc>
+  </programme>
   <programme start="20261228152500 +0800" stop="20261228153000 +0800" channel="KBSWORLDHD"><title lang="zh">The Best Of Immortal Songs</title><desc lang="zh">The true classic of the century is born again! The legendary classic is reinterpreted by the best vocalists in Korea. Don't miss out on the heart-moving moments that transcend generations.</desc>
   </programme>
   <programme start="20261228153000 +0800" stop="20261228154500 +0800" channel="KBSWORLDHD"><title lang="zh">My Run, My Way 第18集</title><desc lang="zh">My Run, My Way - Your Run-trip Guide  The moment you run, the journey begins!  Travel is a way to rediscover yourself in unfamiliar places. The moment you start to run, it's no longer just sightseeing - it becomes an experience. &lt;My Run, My Way&gt; is a run-trip project that combines running, local travel, and recovery all in one.</desc>
+  </programme>
+  <programme start="20261228154500 +0800" stop="20261228162500 +0800" channel="KBSWORLDHD"><title lang="zh">結過一次了 第69集</title><desc lang="zh">劇情始于風波不斷的宋家兒女們跌宕起伏的離婚故事,  實則是一個充滿了愛與親情的溫情故事。</desc>
+  </programme>
+  <programme start="20261228154500 +0800" stop="20261228235000 +0800" channel="KBSWORLDHD"><title lang="zh">インフォメーション</title>
+  </programme>
+  <programme start="20261228160000 +0800" stop="20261228165500 +0800" channel="KBSWORLDHD"><title lang="zh">紀錄片-三天 第732集</title><desc lang="zh">本節目通過3天72個小時不間斷的拍攝來觀察在極容易被我們忽視的場所, 或者我們經常光顧的場所生活、工作、來往的普通人的日常生活和各種情況的變化, 最大程度的突出了紀錄片的現場感和真實感。 不同于其他節目的一點是, 不特別安排出演人員, 以在拍攝現場遇到的人為中心進行采訪, 因此主要選擇人流量大的地方為主要采訪地, 比如說: 長途汽車客運站、江南站十字路口、鮮血車、醫院的急救室、霹靂舞男孩大會等活動場地等。 本節目采取的是對某一特定的空間進行72個小時的觀察和記錄的形式。21世紀的韓國社會, 每天都有著日新月異的變化, 本節目通過對特定空間進行一段時間的細心觀察, 捕捉動那里發生的點點滴滴和人生百態, 用充滿溫情的視線審視當今社會。</desc>
   </programme>
   <programme start="20261228162500 +0800" stop="20261228170000 +0800" channel="KBSWORLDHD"><title lang="zh">結過一次了 第70集</title><desc lang="zh">劇情始于風波不斷的宋家兒女們跌宕起伏的離婚故事,  實則是一個充滿了愛與親情的溫情故事。</desc>
   </programme>
@@ -5622,11 +5650,15 @@
   </programme>
   <programme start="20261228175000 +0800" stop="20261228190000 +0800" channel="KBSWORLDHD"><title lang="zh">スーパーマンが帰ってきた プレイバック [字]</title><desc lang="zh">48時間ママなしで芸能人パパたちが子育てにチャレンジする番組。過去の映像をプレイバック！</desc>
   </programme>
-  <programme start="20261228180000 +0800" stop="20261229022000 +0800" channel="KBSWORLDHD"><title lang="zh">Music Bank</title><desc lang="zh">The best tunes in Korea! the most sensational music show on TV satisfies all your senses! Fantastic performances and Awe-inspiring harmony by the nation's top musicians! Follow the latest trend in the Korean music scene through the K-chart, a summary of t</desc>
+  <programme start="20261228175000 +0800" stop="20261229020000 +0800" channel="KBSWORLDHD"><title lang="zh">韓国人の食卓 [字]</title><desc lang="zh">地理的環境に人々の息づかいと知恵が合わさったその地域の代表食を紹介する新ドキュメンタリー！</desc>
   </programme>
   <programme start="20261228190000 +0800" stop="20261228193000 +0800" channel="KBSWORLDHD"><title lang="zh">コチュわさび〜韓国グルメ放浪記 [字][再]</title><desc lang="zh">2026年</desc>
   </programme>
-  <programme start="20261228193000 +0800" stop="20261228204500 +0800" channel="KBSWORLDHD"><title lang="zh">ただひとつの愛 #25、26 [字][再]</title><desc lang="zh">キム・ミョンス（エル）、シン・ヘソン、イ・ドンゴン主演！愛を信じないバレリーナと天使が出会い繰り広げる切なくて愛しい純愛ファンタジーラブロマンス！2019...</desc>
+  <programme start="20261228193000 +0800" stop="20261228193500 +0800" channel="KBSWORLDHD"><title lang="zh">ただひとつの愛 #25、26 [字][再]</title><desc lang="zh">キム・ミョンス（エル）、シン・ヘソン、イ・ドンゴン主演！愛を信じないバレリーナと天使が出会い繰り広げる切なくて愛しい純愛ファンタジーラブロマンス！2019...</desc>
+  </programme>
+  <programme start="20261228193500 +0800" stop="20261228201000 +0800" channel="KBSWORLDHD"><title lang="zh">媽媽發瘋了 第55集</title><desc lang="zh">一位年近六十的女人, 在沒有丈夫陪伴的情況下, 一邊侍奉婆婆, 一邊獨自撫養三個孩子長大。多年來, 她既牽掛著已經成年的子女, 也始終堅守著婆婆留給她的餐館。然而, 她被確診 患上癌症, 生命進入倒計時, 卻選擇對全家人隱瞞病情。一次偶然的機會, 孩子們撞見她與一 位年輕男顧客交談, 誤以為對方是她的戀人, 紛紛出面阻攔。面對子女們的反對, 她一氣之下 謊稱對方確實是自己的男友, 就這樣開始了一場假戀愛......早已步入中年, 卻又尚未真正老去,  她接下來的人生又將走向何方?</desc>
+  </programme>
+  <programme start="20261228201000 +0800" stop="20261228204500 +0800" channel="KBSWORLDHD"><title lang="zh">ただひとつの愛 #25、26 [字][再]</title><desc lang="zh">キム・ミョンス（エル）、シン・ヘソン、イ・ドンゴン主演！愛を信じないバレリーナと天使が出会い繰り広げる切なくて愛しい純愛ファンタジーラブロマンス！2019...</desc>
   </programme>
   <programme start="20261228204500 +0800" stop="20261228220000 +0800" channel="KBSWORLDHD"><title lang="zh">ドラマスペシャル〜カン・ドクスン愛情変遷史 [字]</title><desc lang="zh">I.O.I出身キム・ソヘ主演！婚約者を追いかけて都会に出てきた田舎の少女が女性独立運動家たちに出会い成長していくサクセスストーリー！2017年 全1話</desc>
   </programme>
@@ -5634,9 +5666,11 @@
   </programme>
   <programme start="20261228223500 +0800" stop="20261228232000 +0800" channel="KBSWORLDHD"><title lang="zh">愛のクァベギ（原題） #35 [字]</title><desc lang="zh">T-ARAのウンジョン、「ロマンスは命がけ！？」のキム・ジニョプ主演！嘘のせいで愛と人生がこじれてしまった家族たちの姿を描いたラブコメ ホームドラマ！20...</desc>
   </programme>
-  <programme start="20261228233000 +0800" stop="20261229073500 +0800" channel="KBSWORLDHD"><title lang="zh">Stars' Top Recipe at Fun-Staurant</title><desc lang="zh">Celebrities known for their cooking skills become “chef-entertainers,” revealing signature recipes and creativemenu ideas to share with viewers.</desc>
+  <programme start="20261228233500 +0800" stop="20261229003000 +0800" channel="KBSWORLDHD"><title lang="zh">懲毖錄 第37集</title><desc lang="zh">《懲毖錄》是朝鮮王朝官員劉成龍執筆寫成的一部朝鮮時代的史書, 記載了壬辰倭亂七年的戰爭故事。 電視劇《懲毖錄》是基于上述史書, 講述了從朝鮮壬辰倭亂發生前至李舜臣將軍戰死的露梁海戰時期, 在朝鮮朝廷內發生的故事。</desc>
   </programme>
   <programme start="20261228234000 +0800" stop="20261229000000 +0800" channel="KBSWORLDHD"><title lang="zh">KBS WORLD News Today</title><desc lang="zh">KBS World Daily English NewsAnchor : Choi Kyu-yeon</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228003500 +0800" channel="KIX"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228003500 +0800" stop="20261228021000 +0800" channel="KIX"><title lang="zh">少年陳真之亂世英雄</title><desc lang="zh">電影講述清末上海的小人物陳真,在經歷苦難及面對無數挑戰後,蛻變成長為民族英雄的故事。</desc>
   </programme>
@@ -5830,6 +5864,8 @@
   </programme>
   <programme start="20261228234300 +0800" stop="20261228235900 +0800" channel="LiveABC互动英语频道"><title lang="zh">ABC互動英語-20261228【普】</title>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228003500 +0800" channel="Love Nature 4K"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228003500 +0800" stop="20261228012500 +0800" channel="Love Nature 4K"><title lang="zh">鯊魚軍團 #1</title><desc lang="zh">​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​揭開地球上最終極生存者的史詩起源故事.發現大白鯊、公牛鯊及其他鯊魚物種的古老祖先是如何在五次大滅絕中存活下來,並發展出他們所需的生存工具以持續生存.</desc>
   </programme>
   <programme start="20261228012500 +0800" stop="20261228022000 +0800" channel="Love Nature 4K"><title lang="zh">鯊魚軍團 #2</title><desc lang="zh">​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​發現進化如何使鯊魚成為專家級的問題解決者.觀看哥布林鯊如何利用其可伸縮的下頜來伏擊獵物,了解礁鯊如何利用海洋洋流,並觀察鋸頭鯊在狩獵時如何發揮其擴大的感官.</desc>
@@ -5890,7 +5926,7 @@
   </programme>
   <programme start="20261228012300 +0800" stop="20261228015400 +0800" channel="MOONBUGKIDS"><title lang="zh">Go Buster</title><desc lang="zh">Join the cute and cheeky Buster, as he rides into adventures both big and small with his friends!</desc>
   </programme>
-  <programme start="20261228015400 +0800" stop="20261228022300 +0800" channel="MOONBUGKIDS"><title lang="zh">Little Angel</title><desc lang="zh">Let&amp;#x27;s have some fun in the mud! Jill tries to keep Baby John and Bingo clean, but she ends up joining them in the muddy puddles.</desc>
+  <programme start="20261228015400 +0800" stop="20261228100000 +0800" channel="MOONBUGKIDS"><title lang="zh">Moonbug</title>
   </programme>
   <programme start="20261228022300 +0800" stop="20261228025800 +0800" channel="MOONBUGKIDS"><title lang="zh">Little Angel</title><desc lang="zh">Let&amp;#x27;s have some fun in the mud! Jill tries to keep Baby John and Bingo clean, but she ends up joining them in the muddy puddles.</desc>
   </programme>
@@ -5898,7 +5934,7 @@
   </programme>
   <programme start="20261228032800 +0800" stop="20261228035800 +0800" channel="MOONBUGKIDS"><title lang="zh">Morphle</title><desc lang="zh">No matter what the town needs, Mila and her magical pet, Morphle will work together to save the day.</desc>
   </programme>
-  <programme start="20261228035800 +0800" stop="20261228060000 +0800" channel="MOONBUGKIDS"><title lang="zh">Little Baby Bum: Lullabies</title><desc lang="zh">Little Baby Bum is here to help you fall to sleep; with soothing, relaxing animated lullabies</desc>
+  <programme start="20261228035800 +0800" stop="20261228120000 +0800" channel="MOONBUGKIDS"><title lang="zh">Moonbug</title>
   </programme>
   <programme start="20261228060000 +0800" stop="20261228063000 +0800" channel="MOONBUGKIDS"><title lang="zh">CoComelon</title><desc lang="zh">It&amp;#x27;s song and dance time! Join JJ, his friends and family celebrating life&amp;#x27;s big moments for little kids.</desc>
   </programme>
@@ -5925,6 +5961,8 @@
   <programme start="20261228112500 +0800" stop="20261228115600 +0800" channel="MOONBUGKIDS"><title lang="zh">CoComelon</title><desc lang="zh">It&amp;#x27;s song and dance time! Join JJ, his friends and family celebrating life&amp;#x27;s big moments for little kids.</desc>
   </programme>
   <programme start="20261228115600 +0800" stop="20261228122700 +0800" channel="MOONBUGKIDS"><title lang="zh">Little Angel</title><desc lang="zh">It&amp;#x27;s time to play! Baby John is having a fun-filled day at the playground, where he learns how to share, take turns, and make new friends.</desc>
+  </programme>
+  <programme start="20261228120000 +0800" stop="20261228140000 +0800" channel="MOONBUGKIDS"><title lang="zh">Moonbug</title>
   </programme>
   <programme start="20261228122700 +0800" stop="20261228125200 +0800" channel="MOONBUGKIDS"><title lang="zh">Little Angel</title><desc lang="zh">It&amp;#x27;s time to play! Baby John is having a fun-filled day at the playground, where he learns how to share, take turns, and make new friends.</desc>
   </programme>
@@ -6833,71 +6871,77 @@
   </programme>
   <programme start="20261228233000 +0800" stop="20261229000000 +0800" channel="NOW财经台"><title lang="zh">交易時段精華 -20261228</title>
   </programme>
-  <programme start="20261228001000 +0800" stop="20261228030000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228000000 +0800" stop="20261228001000 +0800" channel="New TV科教"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228030000 +0800" stop="20261228060000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228001000 +0800" stop="20261228030000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228060000 +0800" stop="20261228090000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228030000 +0800" stop="20261228060000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228120000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228060000 +0800" stop="20261228090000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228120000 +0800" stop="20261228150000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228090000 +0800" stop="20261228120000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228150000 +0800" stop="20261228180000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228120000 +0800" stop="20261228150000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228180000 +0800" stop="20261228210000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228150000 +0800" stop="20261228180000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228210000 +0800" stop="20261229000000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228180000 +0800" stop="20261228210000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261228210000 +0800" stop="20261229000000 +0800" channel="New TV科教"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228000000 +0800" stop="20261228001500 +0800" channel="NewTV中国功夫"><title lang="zh">WBC超次輕量級世界拳王爭霸賽:福斯特VS諾瓦</title><desc lang="zh">世界拳王爭霸賽(2024)</desc>
   </programme>
-  <programme start="20261228000001 +0800" stop="20261228001820 +0800" channel="NewTV中国功夫"><title lang="zh">11_千古玦尘</title>
+  <programme start="20261228001500 +0800" stop="20261228030000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228030000 +0800" stop="20261228060000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228030000 +0800" stop="20261228060000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228060000 +0800" stop="20261228090000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228060000 +0800" stop="20261228090000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228120000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228090000 +0800" stop="20261228120000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228120000 +0800" stop="20261228150000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228120000 +0800" stop="20261228150000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228150000 +0800" stop="20261228180000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228150000 +0800" stop="20261228180000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228180000 +0800" stop="20261228210000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228180000 +0800" stop="20261228210000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228210000 +0800" stop="20261229000000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228210000 +0800" stop="20261229000000 +0800" channel="NewTV中国功夫"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228000800 +0800" stop="20261228030000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228000000 +0800" stop="20261228000800 +0800" channel="NewTV养生"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228030000 +0800" stop="20261228060000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228000800 +0800" stop="20261228030000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228060000 +0800" stop="20261228090000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228030000 +0800" stop="20261228060000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228120000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228060000 +0800" stop="20261228090000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228120000 +0800" stop="20261228150000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228090000 +0800" stop="20261228120000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228150000 +0800" stop="20261228180000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228120000 +0800" stop="20261228150000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228180000 +0800" stop="20261228210000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228150000 +0800" stop="20261228180000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228210000 +0800" stop="20261229000000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228180000 +0800" stop="20261228210000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228001500 +0800" stop="20261228030000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228210000 +0800" stop="20261229000000 +0800" channel="NewTV养生"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228030000 +0800" stop="20261228060000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228000000 +0800" stop="20261228001500 +0800" channel="NewTV古装剧场"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228060000 +0800" stop="20261228090000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228001500 +0800" stop="20261228030000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228120000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228030000 +0800" stop="20261228060000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228120000 +0800" stop="20261228150000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228060000 +0800" stop="20261228090000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228150000 +0800" stop="20261228180000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228090000 +0800" stop="20261228120000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228180000 +0800" stop="20261228210000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228120000 +0800" stop="20261228150000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228210000 +0800" stop="20261229000000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc>《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228150000 +0800" stop="20261228180000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261228180000 +0800" stop="20261228210000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261228210000 +0800" stop="20261229000000 +0800" channel="NewTV古装剧场"><title lang="zh">頻道尚未提供當日節目表</title><desc lang="zh">《頻道尚未提…》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228000001 +0800" stop="20261228001422 +0800" channel="NewTV怡伴健康"><title lang="zh">珍膳私享特膳粉12期</title>
   </programme>
@@ -6912,6 +6956,68 @@
   <programme start="20261228000001 +0800" stop="20261228001424 +0800" channel="NewTV精品萌宠"><title lang="zh">04_快速成长</title><desc>《快速成长》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261228000001 +0800" stop="20261228001253 +0800" channel="NewTV谍战大剧"><title lang="zh">29_特别行动</title>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228002500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">魔法獸醫與奇幻萌寵 第1季(普)</title><desc>《魔法獸醫與奇幻萌寵》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261228002500 +0800" stop="20261228005000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">藍色小腳印與你(普)</title><desc>《藍色小腳印與你》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261228005000 +0800" stop="20261228011000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261228011000 +0800" stop="20261228013500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261228013500 +0800" stop="20261228015500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261228015500 +0800" stop="20261228022000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">星際小恐龍提姆(普)</title><desc>《星際小恐龍提姆》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228022000 +0800" stop="20261228024500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">超能兔兔大聯盟(普)</title><desc>《超能兔兔大聯盟》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261228024500 +0800" stop="20261228031000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228031000 +0800" stop="20261228033000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊之小礫與工程家族(普)</title><desc>《汪汪隊之小礫與工程家族》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228033000 +0800" stop="20261228035500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261228035500 +0800" stop="20261228042000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">汪汪隊立大功(普)</title><desc>《汪汪隊立大功》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261228042000 +0800" stop="20261228044000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261228044000 +0800" stop="20261228050500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261228050500 +0800" stop="20261228052500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">泡泡先生一家(普)</title><desc>《泡泡先生一家》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261228052500 +0800" stop="20261228055000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">聖提亞哥的海洋冒險(普)</title><desc>《聖提亞哥的海洋冒險》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228055000 +0800" stop="20261228061500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">聖提亞哥的海洋冒險(普)</title><desc>《聖提亞哥的海洋冒險》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228061500 +0800" stop="20261228063000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">藍色小腳印與你(普)</title><desc>《藍色小腳印與你》是一档动画少儿类节目，以动画故事和趣味角色为主要内容，适合儿童及家庭观众观看。</desc>
+  </programme>
+  <programme start="20261228063000 +0800" stop="20261228063500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228063500 +0800" stop="20261228064000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228064000 +0800" stop="20261228064500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228064500 +0800" stop="20261228065000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228065000 +0800" stop="20261228065500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228065500 +0800" stop="20261228070000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228070000 +0800" stop="20261228070500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228070500 +0800" stop="20261228071000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228071000 +0800" stop="20261228071500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228071500 +0800" stop="20261228072000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228072000 +0800" stop="20261228072500 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228072500 +0800" stop="20261228073000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">粉紅豬小妹(普)</title><desc>《粉紅豬小妹》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228073000 +0800" stop="20261228075000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">Dora(普)</title><desc>《Dora》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
+  </programme>
+  <programme start="20261228075000 +0800" stop="20261228080000 +0800" channel="Nick Jr. 尼克儿童频道"><title lang="zh">Dora(普)</title><desc>《Dora》是一档少儿节目，通过动画、游戏或益智环节陪伴儿童观看，内容轻松，注重趣味与成长。</desc>
   </programme>
   <programme start="20261228020000 +0800" stop="20261228040000 +0800" channel="Now Sports 647"><title lang="zh">請留意下場播映賽事</title><desc>《請留意下場播映賽事》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
@@ -6934,6 +7040,8 @@
   <programme start="20261228200000 +0800" stop="20261228220000 +0800" channel="Now Sports 647"><title lang="zh">請留意下場播映賽事</title><desc>《請留意下場播映賽事》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
   <programme start="20261228220000 +0800" stop="20261229020000 +0800" channel="Now Sports 647"><title lang="zh">請留意下場播映賽事</title><desc>《請留意下場播映賽事》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228001500 +0800" channel="PopC"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228001500 +0800" stop="20261228015000 +0800" channel="PopC"><title lang="zh">無間風暴</title><desc lang="zh">重案組臥底警員山哥向高級督察唯Sir發送線報,说大毒梟金先生將會親自主持一宗涉及金額達二千萬美元的毒品交易。其實這是個為了找出誰是臥底而設計的陷阱,山哥身份暴露後被黑幫追殺,而其臥底身份也突然被警方刪..</desc>
   </programme>
@@ -7025,6 +7133,8 @@
   </programme>
   <programme start="20261228234000 +0800" stop="20261229003000 +0800" channel="REALCRIME"><title lang="zh">See No Evil</title><desc>《See No Evil》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228002000 +0800" channel="ROCK Action"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228002000 +0800" stop="20261228022000 +0800" channel="ROCK Action"><title lang="zh">Jason Bourne</title><desc lang="zh">Matt Damon returns as Jason Bourne in Jason Bourne, with director Paul Greengrass back for another thrilling chapter. Bourne is drawn out of hiding, facing new dangers with Alicia Vikander, Vincent Cassel, and more.</desc>
   </programme>
   <programme start="20261228022000 +0800" stop="20261228041500 +0800" channel="ROCK Action"><title lang="zh">47 Ronin</title><desc lang="zh">Keanu Reeves stars in 47 Ronin, an epic fantasy where an outcast joins samurai on a quest for vengeance and honor against a ruthless overlord in ancient Japan.</desc>
@@ -7050,6 +7160,8 @@
   <programme start="20261228205500 +0800" stop="20261228232500 +0800" channel="ROCK Action"><title lang="zh">The Revenant</title><desc lang="zh">Leonardo DiCaprio and Tom Hardy star in Alejandro González Iñárritu's visceral, epic tale of survival and betrayal inspired by true events that's set in America's uncharted wilderness.</desc>
   </programme>
   <programme start="20261228232500 +0800" stop="20261229010000 +0800" channel="ROCK Action"><title lang="zh">The Dark Tower</title><desc lang="zh">The ultimate battle for existence begins! Armed with deadly aim, Roland the Last Gunslinger crosses realities to defend the mythical Dark Tower from the sinister Man in Black. If the tower falls, the universe crumbles into absolute darkness!</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228001000 +0800" channel="ROCK 综艺娱乐"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228001000 +0800" stop="20261228021000 +0800" channel="ROCK 综艺娱乐"><title lang="zh">實習大叔</title><desc lang="zh">思想傳統的頂尖業務員比利與尼克,試圖透過加入 Google 競爭極其激烈的實習計劃來重振事業——其過程引發了一連串爆笑的連鎖反應!</desc>
   </programme>
@@ -7627,6 +7739,8 @@
   </programme>
   <programme start="20261228154500 +0800" stop="20261228180000 +0800" channel="STAR Gold"><title lang="zh">Tumse Na Ho Payega</title><desc lang="zh">In a hilarious turn of events, Gaurav and his friends rediscover themselves when they decide to follow their hearts and defy the expectations of society. Release Year: 2023 Director: Abhishek Sinha Awards: Won the Iconic Award for Best Supporting Actor in a Web Film Gaurav Pandey at the 2024 International Iconic Awards, alongside three nominations Ishwak Singh for Best Actor, and Mahima Makwana fo</desc>
   </programme>
+  <programme start="20261228154500 +0800" stop="20261228235500 +0800" channel="STAR Gold"><title lang="zh">Veerey Ki Wedding</title><desc lang="zh">Veer and Geet fall in love with each other and want to get married. However, they face an obstacle after Geet's peace-loving father sees Veer getting involved in a fight to protect a girl. Release Year: 2018 Director: Ashu Trikha</desc>
+  </programme>
   <programme start="20261228180000 +0800" stop="20261228201000 +0800" channel="STAR Gold"><title lang="zh">Teen They Bhai</title><desc lang="zh">Harpreet, Chiksi and Fancy are three brothers who don't get along with each other. However, they decide to meet each other after their grandfather, who has left behind a vast fortune, expires.</desc>
   </programme>
   <programme start="20261228201000 +0800" stop="20261228215000 +0800" channel="STAR Gold"><title lang="zh">The Great Samshuddin Family</title><desc lang="zh">An eccentric family navigates hilarious daily mishaps, domestic squabbles, and heartwarming moments, constantly finding funny ways to stay united despite their endless personal differences.</desc>
@@ -7664,6 +7778,8 @@
   <programme start="20261228223000 +0800" stop="20261228233000 +0800" channel="SUNLIFE"><title lang="zh">Classic Corner</title><desc lang="zh">Enjoy throwback clips from unforgettable black and white movies</desc>
   </programme>
   <programme start="20261228233000 +0800" stop="20261229003000 +0800" channel="SUNLIFE"><title lang="zh">Thulluvatho Isai</title><desc lang="zh">Take a stroll down memory lane with the super-hit songs from the past decades.</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228005000 +0800" channel="SUPER FREE"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228005000 +0800" stop="20261228011500 +0800" channel="SUPER FREE"><title lang="zh">超齡打工假期 #5 [粵]</title><desc lang="zh">許紹雄與梁烈維前往德國柏林，打聽參加德國工作假期的條件、住宿及工作「貼士」，操流利德文竟是得到工作的入場券！二人為籌得旅費，充當人肉流動熱狗攤檔，並為節省旅費，入住青年旅舍。幻想中的青年旅舍，與現實又有多大差距？誤以為可享受假期的紹雄和維維，被「賣」到博物館工作。紹雄竟忘記自己的職責，由負責執拾紀念品變成興奮莫名地選購紀念品，令上司禁不住上前責備。如此差勁的工作態度，可否為他換來一頓溫飽？</desc>
   </programme>
@@ -7723,6 +7839,8 @@
   </programme>
   <programme start="20261228231000 +0800" stop="20261229000000 +0800" channel="SUPER FREE"><title lang="zh">狂飆 #38 [普]</title><desc lang="zh">劇講述了以一線刑警安欣（張譯 飾）為代表的正義力量，與黑惡勢力展開的長達二十年的生死搏鬥故事，展現掃黑行動中的黑白較量和複雜人性。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228000500 +0800" channel="SUPER Kids Channel"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228000500 +0800" stop="20261228003200 +0800" channel="SUPER Kids Channel"><title lang="zh">大長今 #16 [粵/韓]</title><desc lang="zh">以長今的孩童時代為主軸。做出大家感覺幸福的料理，這就是長今的夢想。她在對她另眼相看的韓尚宮的幫助下參加御膳廚房小宮女的選拔考試。經過諸多曲折後她開始宮廷生活...</desc>
   </programme>
   <programme start="20261228003200 +0800" stop="20261228004200 +0800" channel="SUPER Kids Channel"><title lang="zh">諸氏家庭 #1 [粵]</title>
@@ -7773,7 +7891,7 @@
   </programme>
   <programme start="20261228072000 +0800" stop="20261228074700 +0800" channel="SUPER Kids Channel"><title lang="zh">忍者亂太郎 #23 [粵/日]</title><desc lang="zh">伊助提出去後山玩，一丁班全班都想參加，但發覺大部份人都要當值打掃。拔天坊墮入騙局而面臨破產危機。其子女找亂太郎他們商討解決辦法。根據利吉所說，拔天坊的事件，可能涉及某個城堡的陰謀。</desc>
   </programme>
-  <programme start="20261228074700 +0800" stop="20261228080100 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc>《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  <programme start="20261228074700 +0800" stop="20261228080100 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc lang="zh">《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
   </programme>
   <programme start="20261228080100 +0800" stop="20261228082600 +0800" channel="SUPER Kids Channel"><title lang="zh">Hands Up #1035 [粵]</title><desc lang="zh">又到「5-Minute Workout」時間，齊來跟兒童體適能教練Angel姐姐做好熱身準備！這次「下肢有氧訓練」會以兩個水樽作輔助，並於整套鍛練時都用雙手拿穩。首個動作是手持水樽做深蹲，速度不能太慢，要足夠令心跳加速才算到位。進階版則要加入左手、右手輪流舉起的動作，大家又能做到嗎？左腳踏前蹲下，返回原位再向後踏，這個動作看似容易，但要連貫地做，加上左、右腳交替訓練，其實也有一定難度！</desc>
   </programme>
@@ -7785,7 +7903,7 @@
   </programme>
   <programme start="20261228092100 +0800" stop="20261228094800 +0800" channel="SUPER Kids Channel"><title lang="zh">忍者亂太郎 #23 [粵/日]</title><desc lang="zh">伊助提出去後山玩，一丁班全班都想參加，但發覺大部份人都要當值打掃。拔天坊墮入騙局而面臨破產危機。其子女找亂太郎他們商討解決辦法。根據利吉所說，拔天坊的事件，可能涉及某個城堡的陰謀。</desc>
   </programme>
-  <programme start="20261228094800 +0800" stop="20261228100200 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc>《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  <programme start="20261228094800 +0800" stop="20261228100200 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc lang="zh">《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
   </programme>
   <programme start="20261228100200 +0800" stop="20261228102700 +0800" channel="SUPER Kids Channel"><title lang="zh">Hands Up #1035 [粵]</title><desc lang="zh">又到「5-Minute Workout」時間，齊來跟兒童體適能教練Angel姐姐做好熱身準備！這次「下肢有氧訓練」會以兩個水樽作輔助，並於整套鍛練時都用雙手拿穩。首個動作是手持水樽做深蹲，速度不能太慢，要足夠令心跳加速才算到位。進階版則要加入左手、右手輪流舉起的動作，大家又能做到嗎？左腳踏前蹲下，返回原位再向後踏，這個動作看似容易，但要連貫地做，加上左、右腳交替訓練，其實也有一定難度！</desc>
   </programme>
@@ -7797,7 +7915,7 @@
   </programme>
   <programme start="20261228112200 +0800" stop="20261228114900 +0800" channel="SUPER Kids Channel"><title lang="zh">忍者亂太郎 #23 [粵/日]</title><desc lang="zh">伊助提出去後山玩，一丁班全班都想參加，但發覺大部份人都要當值打掃。拔天坊墮入騙局而面臨破產危機。其子女找亂太郎他們商討解決辦法。根據利吉所說，拔天坊的事件，可能涉及某個城堡的陰謀。</desc>
   </programme>
-  <programme start="20261228114900 +0800" stop="20261228120300 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc>《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  <programme start="20261228114900 +0800" stop="20261228120300 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc lang="zh">《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
   </programme>
   <programme start="20261228120300 +0800" stop="20261228122800 +0800" channel="SUPER Kids Channel"><title lang="zh">Hands Up #1035 [粵]</title><desc lang="zh">又到「5-Minute Workout」時間，齊來跟兒童體適能教練Angel姐姐做好熱身準備！這次「下肢有氧訓練」會以兩個水樽作輔助，並於整套鍛練時都用雙手拿穩。首個動作是手持水樽做深蹲，速度不能太慢，要足夠令心跳加速才算到位。進階版則要加入左手、右手輪流舉起的動作，大家又能做到嗎？左腳踏前蹲下，返回原位再向後踏，這個動作看似容易，但要連貫地做，加上左、右腳交替訓練，其實也有一定難度！</desc>
   </programme>
@@ -7809,7 +7927,7 @@
   </programme>
   <programme start="20261228132300 +0800" stop="20261228135000 +0800" channel="SUPER Kids Channel"><title lang="zh">忍者亂太郎 #23 [粵/日]</title><desc lang="zh">伊助提出去後山玩，一丁班全班都想參加，但發覺大部份人都要當值打掃。拔天坊墮入騙局而面臨破產危機。其子女找亂太郎他們商討解決辦法。根據利吉所說，拔天坊的事件，可能涉及某個城堡的陰謀。</desc>
   </programme>
-  <programme start="20261228135000 +0800" stop="20261228140400 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc>《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  <programme start="20261228135000 +0800" stop="20261228140400 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc lang="zh">《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
   </programme>
   <programme start="20261228140400 +0800" stop="20261228142900 +0800" channel="SUPER Kids Channel"><title lang="zh">Hands Up #1035 [粵]</title><desc lang="zh">又到「5-Minute Workout」時間，齊來跟兒童體適能教練Angel姐姐做好熱身準備！這次「下肢有氧訓練」會以兩個水樽作輔助，並於整套鍛練時都用雙手拿穩。首個動作是手持水樽做深蹲，速度不能太慢，要足夠令心跳加速才算到位。進階版則要加入左手、右手輪流舉起的動作，大家又能做到嗎？左腳踏前蹲下，返回原位再向後踏，這個動作看似容易，但要連貫地做，加上左、右腳交替訓練，其實也有一定難度！</desc>
   </programme>
@@ -7821,7 +7939,7 @@
   </programme>
   <programme start="20261228152400 +0800" stop="20261228155100 +0800" channel="SUPER Kids Channel"><title lang="zh">忍者亂太郎 #23 [粵/日]</title><desc lang="zh">伊助提出去後山玩，一丁班全班都想參加，但發覺大部份人都要當值打掃。拔天坊墮入騙局而面臨破產危機。其子女找亂太郎他們商討解決辦法。根據利吉所說，拔天坊的事件，可能涉及某個城堡的陰謀。</desc>
   </programme>
-  <programme start="20261228155100 +0800" stop="20261228160500 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc>《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  <programme start="20261228155100 +0800" stop="20261228160500 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc lang="zh">《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
   </programme>
   <programme start="20261228160500 +0800" stop="20261228163000 +0800" channel="SUPER Kids Channel"><title lang="zh">Hands Up #1035 [粵]</title><desc lang="zh">又到「5-Minute Workout」時間，齊來跟兒童體適能教練Angel姐姐做好熱身準備！這次「下肢有氧訓練」會以兩個水樽作輔助，並於整套鍛練時都用雙手拿穩。首個動作是手持水樽做深蹲，速度不能太慢，要足夠令心跳加速才算到位。進階版則要加入左手、右手輪流舉起的動作，大家又能做到嗎？左腳踏前蹲下，返回原位再向後踏，這個動作看似容易，但要連貫地做，加上左、右腳交替訓練，其實也有一定難度！</desc>
   </programme>
@@ -7833,7 +7951,7 @@
   </programme>
   <programme start="20261228172500 +0800" stop="20261228175200 +0800" channel="SUPER Kids Channel"><title lang="zh">忍者亂太郎 #23 [粵/日]</title><desc lang="zh">伊助提出去後山玩，一丁班全班都想參加，但發覺大部份人都要當值打掃。拔天坊墮入騙局而面臨破產危機。其子女找亂太郎他們商討解決辦法。根據利吉所說，拔天坊的事件，可能涉及某個城堡的陰謀。</desc>
   </programme>
-  <programme start="20261228175200 +0800" stop="20261228180600 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc>《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  <programme start="20261228175200 +0800" stop="20261228180600 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc lang="zh">《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
   </programme>
   <programme start="20261228180600 +0800" stop="20261228183100 +0800" channel="SUPER Kids Channel"><title lang="zh">Hands Up #1035 [粵]</title><desc lang="zh">又到「5-Minute Workout」時間，齊來跟兒童體適能教練Angel姐姐做好熱身準備！這次「下肢有氧訓練」會以兩個水樽作輔助，並於整套鍛練時都用雙手拿穩。首個動作是手持水樽做深蹲，速度不能太慢，要足夠令心跳加速才算到位。進階版則要加入左手、右手輪流舉起的動作，大家又能做到嗎？左腳踏前蹲下，返回原位再向後踏，這個動作看似容易，但要連貫地做，加上左、右腳交替訓練，其實也有一定難度！</desc>
   </programme>
@@ -7845,7 +7963,7 @@
   </programme>
   <programme start="20261228192600 +0800" stop="20261228195300 +0800" channel="SUPER Kids Channel"><title lang="zh">忍者亂太郎 #23 [粵/日]</title><desc lang="zh">伊助提出去後山玩，一丁班全班都想參加，但發覺大部份人都要當值打掃。拔天坊墮入騙局而面臨破產危機。其子女找亂太郎他們商討解決辦法。根據利吉所說，拔天坊的事件，可能涉及某個城堡的陰謀。</desc>
   </programme>
-  <programme start="20261228195300 +0800" stop="20261228200700 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc>《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  <programme start="20261228195300 +0800" stop="20261228200700 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc lang="zh">《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
   </programme>
   <programme start="20261228200700 +0800" stop="20261228203200 +0800" channel="SUPER Kids Channel"><title lang="zh">Hands Up #1035 [粵]</title><desc lang="zh">又到「5-Minute Workout」時間，齊來跟兒童體適能教練Angel姐姐做好熱身準備！這次「下肢有氧訓練」會以兩個水樽作輔助，並於整套鍛練時都用雙手拿穩。首個動作是手持水樽做深蹲，速度不能太慢，要足夠令心跳加速才算到位。進階版則要加入左手、右手輪流舉起的動作，大家又能做到嗎？左腳踏前蹲下，返回原位再向後踏，這個動作看似容易，但要連貫地做，加上左、右腳交替訓練，其實也有一定難度！</desc>
   </programme>
@@ -7857,7 +7975,7 @@
   </programme>
   <programme start="20261228212700 +0800" stop="20261228215400 +0800" channel="SUPER Kids Channel"><title lang="zh">忍者亂太郎 #23 [粵/日]</title><desc lang="zh">伊助提出去後山玩，一丁班全班都想參加，但發覺大部份人都要當值打掃。拔天坊墮入騙局而面臨破產危機。其子女找亂太郎他們商討解決辦法。根據利吉所說，拔天坊的事件，可能涉及某個城堡的陰謀。</desc>
   </programme>
-  <programme start="20261228215400 +0800" stop="20261228220800 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc>《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  <programme start="20261228215400 +0800" stop="20261228220800 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc lang="zh">《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
   </programme>
   <programme start="20261228220800 +0800" stop="20261228223300 +0800" channel="SUPER Kids Channel"><title lang="zh">Hands Up #1035 [粵]</title><desc lang="zh">又到「5-Minute Workout」時間，齊來跟兒童體適能教練Angel姐姐做好熱身準備！這次「下肢有氧訓練」會以兩個水樽作輔助，並於整套鍛練時都用雙手拿穩。首個動作是手持水樽做深蹲，速度不能太慢，要足夠令心跳加速才算到位。進階版則要加入左手、右手輪流舉起的動作，大家又能做到嗎？左腳踏前蹲下，返回原位再向後踏，這個動作看似容易，但要連貫地做，加上左、右腳交替訓練，其實也有一定難度！</desc>
   </programme>
@@ -7869,7 +7987,9 @@
   </programme>
   <programme start="20261228232800 +0800" stop="20261228235500 +0800" channel="SUPER Kids Channel"><title lang="zh">忍者亂太郎 #23 [粵/日]</title><desc lang="zh">伊助提出去後山玩，一丁班全班都想參加，但發覺大部份人都要當值打掃。拔天坊墮入騙局而面臨破產危機。其子女找亂太郎他們商討解決辦法。根據利吉所說，拔天坊的事件，可能涉及某個城堡的陰謀。</desc>
   </programme>
-  <programme start="20261228235500 +0800" stop="20261229000900 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc>《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  <programme start="20261228235500 +0800" stop="20261229000900 +0800" channel="SUPER Kids Channel"><title lang="zh">可愛巧虎島 第13季 #62 [粵]</title><desc lang="zh">《可愛巧虎島 #51 [粵]》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228004900 +0800" channel="SUPER Music"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228004900 +0800" stop="20261228013400 +0800" channel="SUPER Music"><title lang="zh">Sunday靚聲王 #11</title><desc lang="zh">蔣志光與韋綺姍再度合唱&amp;lt;相逢何必曾相識&amp;gt;，人氣不減當年！湯寶如夥拍後輩關楚耀合唱一曲，還與蔣志光合唱其首本名曲&amp;lt;相思風雨中&amp;gt;。彭健新、林欣彤、馮允謙、文佩玲、胡渭康亦以不同方式配搭，演唱經典合唱歌曲。</desc>
   </programme>
@@ -7877,7 +7997,7 @@
   </programme>
   <programme start="20261228024100 +0800" stop="20261228044400 +0800" channel="SUPER Music"><title lang="zh">亞洲超星團 - 總決賽 #14</title><desc lang="zh">成團之夜，一眾練習生&amp;lt;閃耀&amp;gt;登場，演唱《亞洲超星團》主題曲。十八強分成兩隊，趙天翼、林士元等A組成員，以&amp;lt;我熱愛&amp;gt;傳達對出道的渴望。結集多位前列練習生的B組，也展現&amp;lt;無所畏&amp;gt;的成團信念。導師們亦準備了加油表演，程瀟呈獻性感舞姿、朱正廷帶來跳唱、農夫送上連環rap歌，還有Rain壓軸亮相！最終結果出爐，奧利、李權哲、冼靖峰、江信熹、梁詩煜、白子奕、文佐匡、黃奕斌、陳梁將以團名「LOONG 9」出道。</desc>
   </programme>
-  <programme start="20261228044400 +0800" stop="20261228060000 +0800" channel="SUPER Music"><title lang="zh">中年好聲音3 Playlist #1</title><desc>《中年好聲音3 Playlist #1》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228044400 +0800" stop="20261228060000 +0800" channel="SUPER Music"><title lang="zh">中年好聲音3 Playlist #1</title><desc lang="zh">《中年好聲音3 Playlist #1》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228060000 +0800" stop="20261228064400 +0800" channel="SUPER Music"><title lang="zh">Sunday靚聲王 #12</title><desc lang="zh">鄭少秋、汪明荃召集王馨平、葉振棠、區瑞強、陳美玲、陳廸匡等老牌唱將，獻唱各自的首本金曲。幾位「靚聲」的名字一出，&amp;lt;別問我是誰&amp;gt;、&amp;lt;戲劇人生&amp;gt;、&amp;lt;陌上歸人&amp;gt;、&amp;lt;欲斷難斷&amp;gt;等耳熟能詳的旋律便已飄過耳際……</desc>
   </programme>
@@ -7909,41 +8029,45 @@
   </programme>
   <programme start="20261228225500 +0800" stop="20261229004700 +0800" channel="SUPER Music"><title lang="zh">中年好聲音2 隆重登場慈善演唱會 #1</title><desc lang="zh">「中二生」&amp;lt;隆重登場&amp;gt;！「中年四大天王」集結，黃劍文躍進&amp;lt;狂野之城&amp;gt;、顏米羔變&amp;lt;淑女&amp;gt;、譚輝智舞動&amp;lt;屈到病&amp;gt;、古淖文細說&amp;lt;不如不見&amp;gt;。強強聯手，淖文先偕輝智同訴&amp;lt;李香蘭&amp;gt;，再和米羔妖艷對唱&amp;lt;芳華絕代&amp;gt;。劍文、陳蒨葶台上熱吻，與林若盈演繹「三角戀」。劉威煌、陳俞霏戲曲變奏&amp;lt;開到荼靡&amp;gt;；沈宗賢澎湃唱出&amp;lt;凡人歌&amp;gt;；安雅希細膩呼喚&amp;lt;今生今世&amp;gt;。嘉賓車婉婉、胡渭康分別率眾高歌，十八名畢業生壓軸高唱&amp;lt;凡星&amp;gt;。</desc>
   </programme>
-  <programme start="20261228002300 +0800" stop="20261228022000 +0800" channel="SUPER Sports"><title lang="zh">日本職業足球聯賽 2026/2027 #72</title><desc>《日本職業足球聯賽 2026/2027 #47》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228000000 +0800" stop="20261228002300 +0800" channel="SUPER Sports"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228022000 +0800" stop="20261228030600 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #23</title><desc>《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228002300 +0800" stop="20261228022000 +0800" channel="SUPER Sports"><title lang="zh">日本職業足球聯賽 2026/2027 #72</title><desc lang="zh">《日本職業足球聯賽 2026/2027 #47》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
-  <programme start="20261228030600 +0800" stop="20261228035100 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #24</title><desc>《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228022000 +0800" stop="20261228030600 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #23</title><desc lang="zh">《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  </programme>
+  <programme start="20261228030600 +0800" stop="20261228035100 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #24</title><desc lang="zh">《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
   <programme start="20261228035100 +0800" stop="20261228050900 +0800" channel="SUPER Sports"><title lang="zh">香港國際網球挑戰賽2022 #7</title><desc lang="zh">「香港國際網球挑戰賽2022」於12月23(星期五)至25日(星期日)舉行，一眾好手包括富斯、靴卡斯、華連卡、諾利、吳易昺與黃澤林，會師維園網球場，合演一連三天的男子單打表演賽，賽事採取淘汰制，精彩刺激可期。體育主持貝可泓、香港網球總會教練導師謝昫光、陳翊銘週末在螢光幕前陪伴觀眾，觀賞從半準決賽到冠軍戰的高水準網球比拼。</desc>
   </programme>
   <programme start="20261228050900 +0800" stop="20261228060000 +0800" channel="SUPER Sports"><title lang="zh">香港國際網球挑戰賽2022 #9</title><desc lang="zh">「香港國際網球挑戰賽2022」於12月23(星期五)至25日(星期日)舉行，一眾好手包括富斯、靴卡斯、華連卡、諾利、吳易昺與黃澤林，會師維園網球場，合演一連三天的男子單打表演賽，賽事採取淘汰制，精彩刺激可期。體育主持貝可泓、香港網球總會教練導師謝昫光、陳翊銘週末在螢光幕前陪伴觀眾，觀賞從半準決賽到冠軍戰的高水準網球比拼。</desc>
   </programme>
-  <programme start="20261228060000 +0800" stop="20261228080100 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #61</title><desc>《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228060000 +0800" stop="20261228080100 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #61</title><desc lang="zh">《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
-  <programme start="20261228080100 +0800" stop="20261228100200 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #62</title><desc>《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228080100 +0800" stop="20261228100200 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #62</title><desc lang="zh">《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
-  <programme start="20261228100200 +0800" stop="20261228104600 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #25</title><desc>《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228100200 +0800" stop="20261228104600 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #25</title><desc lang="zh">《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
-  <programme start="20261228104600 +0800" stop="20261228114000 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #26</title><desc>《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228104600 +0800" stop="20261228114000 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #26</title><desc lang="zh">《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
-  <programme start="20261228114000 +0800" stop="20261228134100 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #61</title><desc>《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228114000 +0800" stop="20261228134100 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #61</title><desc lang="zh">《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
-  <programme start="20261228134100 +0800" stop="20261228154300 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #62</title><desc>《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228134100 +0800" stop="20261228154300 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #62</title><desc lang="zh">《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
-  <programme start="20261228154300 +0800" stop="20261228162600 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #25</title><desc>《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228154300 +0800" stop="20261228162600 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #25</title><desc lang="zh">《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
-  <programme start="20261228162600 +0800" stop="20261228172000 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #26</title><desc>《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228162600 +0800" stop="20261228172000 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #26</title><desc lang="zh">《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
-  <programme start="20261228172000 +0800" stop="20261228192100 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #61</title><desc>《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228172000 +0800" stop="20261228192100 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #61</title><desc lang="zh">《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
-  <programme start="20261228192100 +0800" stop="20261228212300 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #62</title><desc>《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228192100 +0800" stop="20261228212300 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #62</title><desc lang="zh">《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
-  <programme start="20261228212300 +0800" stop="20261228220700 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #25</title><desc>《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228212300 +0800" stop="20261228220700 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #25</title><desc lang="zh">《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
-  <programme start="20261228220700 +0800" stop="20261228230000 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #26</title><desc>《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
+  <programme start="20261228220700 +0800" stop="20261228230000 +0800" channel="SUPER Sports"><title lang="zh">李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯世界巡迴賽超級500 #26</title><desc lang="zh">《李寧二零二六香港公開羽毛球錦標賽 滙豐世界羽聯…》是一档体育节目，关注赛事进程、运动员表现与运动知识，适合喜爱体育的观众收看。</desc>
   </programme>
-  <programme start="20261228230000 +0800" stop="20261229010100 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #61</title><desc>《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228230000 +0800" stop="20261229010100 +0800" channel="SUPER Sports"><title lang="zh">荷蘭甲組足球聯賽2026/2027 #61</title><desc lang="zh">《荷蘭甲組足球聯賽2026/2027 #47》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228000800 +0800" channel="SUPER亚视剧"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228000800 +0800" stop="20261228005100 +0800" channel="SUPER亚视剧"><title lang="zh">碧血青天珍珠旗 #6</title><desc lang="zh">英王起兵謀反，展昭、宗保及時救駕。英王事敗，襄陽王勸他獨攬責任，他寫下罪狀後喝下毒酒，而襄陽王帶著英王的頭顱進宮面聖。逸廬居士顧秀全和孫女小憐遇到一名飢餓萬分兼失憶的乞丐，秀全測出他是王，決帶他回家。</desc>
   </programme>
@@ -8008,6 +8132,8 @@
   <programme start="20261228223600 +0800" stop="20261228232300 +0800" channel="SUPER亚视剧"><title lang="zh">仙鶴神針 #15</title><desc lang="zh">雪山派等人在天機石府守候海萍，卻被蓋天教雲羅公主制伏。雲羅逼君武、雲飛等人現身，終不敵退走。君武擔心玄清，決定回崑崙山。青鸞命危，歐陽拔無奈往找公義相救。朋海練功完成出關；曹雄秘密練成「三音神拳」。</desc>
   </programme>
   <programme start="20261228232300 +0800" stop="20261229000800 +0800" channel="SUPER亚视剧"><title lang="zh">雪花神劍 #19</title><desc lang="zh">聶小鳳窮追方兆南、陳玄霜至少林寺，被覺生迫走，聲言要血洗少林。少林弟子發現玄霜藏有半把七巧梭，以為玄霜是內奸群起而攻。兆南遭南怪巫崎、北怪畢有打下山崖重傷，幸得玄霜尋至，並讓二怪答應以拯救兆南作比鬥。</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228002000 +0800" channel="SUPER处境剧"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228002000 +0800" stop="20261228004100 +0800" channel="SUPER处境剧"><title lang="zh">皆大歡喜 #35</title><desc lang="zh">大川將陳嬌帶病造點心的過程形容得太生動，令各人立即找藉口推卻。阿美看到玉露「扮跛」，阿月仍相信玉露腳傷未癒，阿美竟想出一招毒計，但玉露反使阿美慘遭責備。最後玉露跛腳之謎終破，更因滿臉粒粒嚇怕阿月。</desc>
   </programme>
@@ -8137,11 +8263,13 @@
   </programme>
   <programme start="20261228233900 +0800" stop="20261229000000 +0800" channel="SUPER处境剧"><title lang="zh">皆大歡喜 #36</title><desc lang="zh">念慈教阿月用單雙日安排玉露、阿美的問題，爭寵問題終獲解決。阿日知到有人暗戀，本來沾沾自喜，但一見是爾康，立即大怒，奪門而出。阿年見到爾康給阿日的情書，大叫一聲「弊」，爾康的下場，果然是很「弊」。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228000200 +0800" channel="SUPER灵异"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228000200 +0800" stop="20261228002500 +0800" channel="SUPER灵异"><title lang="zh">神秘大接觸 #5</title><desc lang="zh">主持鄧梓峰、魏綺清會探索神秘動物。地質學家拍攝到不明品種人猿，當時著名法國動物學家認為是新發現，命名為萊斯人猿，但現時在南美仍未找到人猿，令萊斯人猿的存在成謎。傳說年幼的新畿內亞龍於1979年被拍攝到，龍身長六尺，傳說可長大至三四十尺。1977年，蘇聯金礦工人發掘到年幼長毛象的屍骸，專家鑑定它已死去最少一萬年。卜基倫在加州北部拍到滿身毛的人形怪物，專家推算猿人由人猿進化而成，身高約八尺，重八百磅。</desc>
   </programme>
   <programme start="20261228002500 +0800" stop="20261228004600 +0800" channel="SUPER灵异"><title lang="zh">神秘大接觸 #6</title><desc lang="zh">主持鄧梓峰、魏綺清會探索外太空事物。維珍尼亞州有房屋被外太空的巨冰襲擊，專家研究冰塊，發現特別的結晶層。傳說從前伯利恆星出現，象徵伯利恆城將有未來君主誕生，專家發現《漢書》記載當時有星體於七十日後仍有光芒，相信伯利恆星是當時的新星體。火星有生命之說引起了爭議，科學家於1964年發射火箭到火星探測，資料顯示火星是無生命的星球。觀天隊於一次日全蝕中發現失蹤已久的火神星，專家分析火神星有存在的可能。</desc>
   </programme>
-  <programme start="20261228004600 +0800" stop="20261228004800 +0800" channel="SUPER灵异"><title lang="zh">直播靈接觸 - 師傅!點算? #40</title><desc>《直播靈接觸 - 師傅!點算? #63》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228004600 +0800" stop="20261228004800 +0800" channel="SUPER灵异"><title lang="zh">直播靈接觸 - 師傅!點算? #40</title><desc lang="zh">《直播靈接觸 - 師傅!點算? #63》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228004800 +0800" stop="20261228010900 +0800" channel="SUPER灵异"><title lang="zh">幻海奇情精選 #22</title><desc lang="zh">《白手》講述神秘大宅的新聘女傭，每天負責打掃及煮飯給主人，女主人從未露過面，每天只伸出白手取飯菜。好奇女傭決定要揭開女主人真面目。原來她二十多年前被丈夫誣衊紅杏出牆，怒殺丈夫，之後精神錯亂，伴屍二十多年。《警槍》講述警員阿基追捕劫匪阿B期間殉職，更遭搶去警槍。阿B將警槍賣給另一幫匪徒的首領九叔。誰知匪徒不能開動警槍，九叔找阿B算帳，阿B亦因為該槍神出鬼沒，行藏敗露……</desc>
   </programme>
@@ -8159,7 +8287,7 @@
   </programme>
   <programme start="20261228041000 +0800" stop="20261228043100 +0800" channel="SUPER灵异"><title lang="zh">神秘大接觸 #6</title><desc lang="zh">主持鄧梓峰、魏綺清會探索外太空事物。維珍尼亞州有房屋被外太空的巨冰襲擊，專家研究冰塊，發現特別的結晶層。傳說從前伯利恆星出現，象徵伯利恆城將有未來君主誕生，專家發現《漢書》記載當時有星體於七十日後仍有光芒，相信伯利恆星是當時的新星體。火星有生命之說引起了爭議，科學家於1964年發射火箭到火星探測，資料顯示火星是無生命的星球。觀天隊於一次日全蝕中發現失蹤已久的火神星，專家分析火神星有存在的可能。</desc>
   </programme>
-  <programme start="20261228043100 +0800" stop="20261228043400 +0800" channel="SUPER灵异"><title lang="zh">直播靈接觸 - 師傅!點算? #40</title><desc>《直播靈接觸 - 師傅!點算? #63》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228043100 +0800" stop="20261228043400 +0800" channel="SUPER灵异"><title lang="zh">直播靈接觸 - 師傅!點算? #40</title><desc lang="zh">《直播靈接觸 - 師傅!點算? #63》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228043400 +0800" stop="20261228045500 +0800" channel="SUPER灵异"><title lang="zh">幻海奇情精選 #22</title><desc lang="zh">《白手》講述神秘大宅的新聘女傭，每天負責打掃及煮飯給主人，女主人從未露過面，每天只伸出白手取飯菜。好奇女傭決定要揭開女主人真面目。原來她二十多年前被丈夫誣衊紅杏出牆，怒殺丈夫，之後精神錯亂，伴屍二十多年。《警槍》講述警員阿基追捕劫匪阿B期間殉職，更遭搶去警槍。阿B將警槍賣給另一幫匪徒的首領九叔。誰知匪徒不能開動警槍，九叔找阿B算帳，阿B亦因為該槍神出鬼沒，行藏敗露……</desc>
   </programme>
@@ -8167,11 +8295,11 @@
   </programme>
   <programme start="20261228051700 +0800" stop="20261228054100 +0800" channel="SUPER灵异"><title lang="zh">兄弟幫:最後的服務 #322</title><desc lang="zh">外表「潮爆」、個性爽朗的青年石廠師傅阿寶上星期暢談其「為先人服務」（執骨）的工作詳情。Jin和Steven張致恆聽得入迷，再次請來阿寶分享其工作的苦樂與趣事。石廠師傅執骨期間隨時接觸「超級惡菌」，然而標準裝備竟然只得一對水靴及兩對勞工手套，口罩欠奉，原因何在？每個行業都有一套禁忌，為先人提供在塵世最後服務的石廠師傅也不例外，在交通黑點豎立的佛經經文石碑是該行不能接的訂單之一。現今消費者精打細算，竟連被視為禁忌的喪葬殯殮服務費也要討價還價，阿寶會一一細訴這些禁忌。</desc>
   </programme>
-  <programme start="20261228054100 +0800" stop="20261228054300 +0800" channel="SUPER灵异"><title lang="zh">直播靈接觸 - 師傅!點算? #40</title><desc>《直播靈接觸 - 師傅!點算? #63》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228054100 +0800" stop="20261228054300 +0800" channel="SUPER灵异"><title lang="zh">直播靈接觸 - 師傅!點算? #40</title><desc lang="zh">《直播靈接觸 - 師傅!點算? #63》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
-  <programme start="20261228054300 +0800" stop="20261228055000 +0800" channel="SUPER灵异"><title lang="zh">直播靈接觸 - 師傅!點算? #44</title><desc>《直播靈接觸 - 師傅!點算? #44》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228054300 +0800" stop="20261228055000 +0800" channel="SUPER灵异"><title lang="zh">直播靈接觸 - 師傅!點算? #44</title><desc lang="zh">《直播靈接觸 - 師傅!點算? #44》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228055000 +0800" stop="20261228060000 +0800" channel="SUPER灵异"><title lang="zh">直播靈接觸 - 師傅!點算? #51</title><desc>《直播靈接觸 - 師傅!點算? #5》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228055000 +0800" stop="20261228060000 +0800" channel="SUPER灵异"><title lang="zh">直播靈接觸 - 師傅!點算? #51</title><desc lang="zh">《直播靈接觸 - 師傅!點算? #5》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228060000 +0800" stop="20261228062100 +0800" channel="SUPER灵异"><title lang="zh">幻海奇情精選 #24</title><desc lang="zh">《樓上的人》講述明仔沉迷鬼怪漫畫，經常產生幻覺，並認定家中租客阿平是吸血疆屍的化身。明仔生日當天，決定替天行道，拿起刀殺死阿平。《代價》講述阿仙十分仰慕知名演員錢先生，朝思暮想希望與錢一起。錢的女傭表示可圓阿仙心願，但她需付出青春作代價，阿仙毫不猶疑答應；雖然最終能如願，但卻賠上了青春，甚至生命。</desc>
   </programme>
@@ -8250,6 +8378,8 @@
   <programme start="20261228230000 +0800" stop="20261228234300 +0800" channel="SUPER灵异"><title lang="zh">師傅點算 #10</title><desc lang="zh">相傳人死後會有第二個世界，靈魂或要接受審判！嘉寶師傅細談「三魂」，以及經歷十八層地獄後等待轉世投胎的說法。通靈師被視為陰陽兩界的中間人，In師傅曾接獲尋人個案，感應到失聯者靈魂從毫不知情，到回溯自己遇害，及後如何助其解開執念？西方玄學方面，靈魂又會經歷甚麼旅程？裸泳老師帶來外國牧師遇車禍瀕死，疑似看見光芒後重回人間的故事。另外，有來電觀眾思念亡妻，想探知其去向，In卻指相關安葬儀式未做足？</desc>
   </programme>
   <programme start="20261228234300 +0800" stop="20261229000300 +0800" channel="SUPER灵异"><title lang="zh">神秘大接觸 #7</title><desc lang="zh">主持鄧梓峰、魏綺清會探討古石之謎。愛爾蘭新格爾墳有五千年歷史，其石牆鑲滿石英，每當冬至，門上裂縫可讓陽光射入，將整個墳的室內照得通明。蘇格蘭一古堡遺址中，考古學家嘗試解釋古人如何用熔解的石頭建堡壘，實驗過後發現要燒毀蘇格蘭一半樹林才可建成。澳洲的艾耶爾斯岩於五至六億年前形成，石質與當地岩石截然不同，而岩石的顏色會隨陽光照射角度而轉變。加州死亡山谷出現會移動的石塊，專家研究認為是風雨結合的力量造成。</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228000400 +0800" channel="SUPER识食"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228000400 +0800" stop="20261228002500 +0800" channel="SUPER识食"><title lang="zh">蘇GOOD #20</title><desc lang="zh">國慶當前，普天同慶，阿蘇、泰山街頭召集國歌合唱團，激情感人，熱鬧場面一時無兩，絕對是應節佳作。同時，阿蘇得高人傳授食海鮮大學問，品嚐蟶子、鮑魚、賴尿蝦等林林種種海上鮮，講排場，更要講次序。為食阿蘇遠赴西貢布袋澳，一心跟專家學煮蟶子、鮑魚、賴尿蝦。即場領教辣椒大家姐的巴辣本領，阿蘇被窒場面，史上難得一見！</desc>
   </programme>
@@ -8384,6 +8514,8 @@
   <programme start="20261228233400 +0800" stop="20261228235500 +0800" channel="SUPER识食"><title lang="zh">蘇GOOD #25</title><desc lang="zh">阿蘇找來大隻佬炒芋頭，還講解妙用麻包袋或環保袋去芋頭皮方法，誠邀六位大隻佬示範，分別袋著芋頭，再用力拍向地上，阿蘇最後檢查，發現真的能成功去皮，但所付出的代價是……這次阿蘇教煮反沙芋頭，壯男們把芋頭切得大小不一，煮糖水時又未掌握時間，影響了炒芋頭的過程，到真正要快炒芋頭時，壯男水準又如何？阿蘇因受不住壯男魅力，於是加料炮製涼拌芋頭，這次煮熟芋頭才去皮，然後將芋頭切開，加蔥加鹽，淋上熟油拌勻便可。</desc>
   </programme>
   <programme start="20261228235500 +0800" stop="20261229001600 +0800" channel="SUPER识食"><title lang="zh">街坊廚神 #1</title><desc lang="zh">「第二代美女廚神」阮小儀、「飲食玩家」金剛一同穿梭大街小巷，搜羅香港各區的隱世美食。第一站金剛決定帶大家來到葵涌「掃雞」(掃街)，介紹在葵芳地鐵站及葵芳街市附近多種出名的特色小食，如潮州腸粉、秘製辣汁魚蛋等。另外，小儀與金剛請來有「炸帝」之稱的蔡本泰師傅，討教入廚秘技，並會即場進行「學廚PK賽」，兩位主持以所學成果 - 「金沙南瓜」進行比試，二人在首次決戰中最終誰勝誰負？落敗一方又要接受甚麼懲罰？</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228001500 +0800" channel="SUPER资讯娱乐"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228001500 +0800" stop="20261228003800 +0800" channel="SUPER资讯娱乐"><title lang="zh">尋人記 II #9</title><desc lang="zh">《尋人記 II》採訪單親家庭長大的志文，訪問結束後，他突然對記者說：「我想找媽媽，可以幫幫忙嗎？」完全沒想到尋人變尋親，但連一張照片也沒有，人海茫茫，從何尋起？</desc>
   </programme>
@@ -8551,6 +8683,8 @@
   </programme>
   <programme start="20261228130000 +0800" stop="20261228133000 +0800" channel="TFC"><title lang="zh">Wow</title><desc lang="zh">The Wow series is explores the provinces of the Philippines, delving into its history, culture, natural resources, and people, developed with the support of Forest Foundation Philippines.</desc>
   </programme>
+  <programme start="20261228133000 +0800" stop="20261228224000 +0800" channel="TFC"><title lang="zh">It's Showtime Live[直播]</title><desc lang="zh">The venue for Pinoys to strut and display their unique talents for all the world to see.  Led by a powerhouse cast of popular celebrities - Vhong Navarro, Anne Curtis, Ogie Alcasid, Karylle, Jhong Hilario and Vice Ganda to name a few.</desc>
+  </programme>
   <programme start="20261228150000 +0800" stop="20261228153000 +0800" channel="TFC"><title lang="zh">Chef Rv's Kitchen S23</title><desc lang="zh">Chef RV Manabat is a Chef Restaurateur and an award-winning cookbook author from Binan City, Philippines. He runs a boutique Baking and Culinary School.</desc>
   </programme>
   <programme start="20261228153000 +0800" stop="20261228160000 +0800" channel="TFC"><title lang="zh">The General's Daughter</title><desc lang="zh">Rhian Bonifacio, an AFP military nurse, secretly works as a spy for the man she believes is her father, Santiago Guerrero, who has raised her to seek revenge against military general Marcial de Leon. As Rhian uncovers the truth about her origins, she finds herself torn between loyalty to the family that raised her and her duty to justice, leading to a dangerous conflict involving family, betrayal,</desc>
@@ -8569,11 +8703,9 @@
   </programme>
   <programme start="20261228190000 +0800" stop="20261228200000 +0800" channel="TFC"><title lang="zh">Gising Pilipinas[直播]</title><desc lang="zh">Morning Newscast</desc>
   </programme>
-  <programme start="20261228200000 +0800" stop="20261228224000 +0800" channel="TFC"><title lang="zh">It's Showtime Live[直播]</title><desc lang="zh">The venue for Pinoys to strut and display their unique talents for all the world to see.  Led by a powerhouse cast of popular celebrities - Vhong Navarro, Anne Curtis, Ogie Alcasid, Karylle, Jhong Hilario and Vice Ganda to name a few.</desc>
-  </programme>
   <programme start="20261228224000 +0800" stop="20261228231500 +0800" channel="TFC"><title lang="zh">Radyo Patrol Balita</title><desc lang="zh">Teleradyo Program</desc>
   </programme>
-  <programme start="20261228231500 +0800" stop="20261229002000 +0800" channel="TFC"><title lang="zh">Tandem Ng Bayan[直播]</title><desc lang="zh">Teleradyo Program</desc>
+  <programme start="20261228231500 +0800" stop="20261229081500 +0800" channel="TFC"><title lang="zh">It's Showtime[直播]</title><desc lang="zh">The venue for Pinoys to strut and display their unique talents for all the world to see.  Led by a powerhouse cast of popular celebrities - Vhong Navarro, Anne Curtis, Ogie Alcasid, Karylle, Jhong Hilario and Vice Ganda to name a few.</desc>
   </programme>
   <programme start="20261228000000 +0800" stop="20261228004500 +0800" channel="THEFILIPINOCHANNEL"><title lang="zh">Are You G? With MJ Felipe S2 ®</title><desc lang="zh">Are You G? With MJ Felipe S2 ®</desc>
   </programme>
@@ -8645,7 +8777,9 @@
   </programme>
   <programme start="20261228050000 +0800" stop="20261228060000 +0800" channel="TVALHIJRAH"><title lang="zh">Quran@114</title><desc lang="zh">Program yang bertujuan untuk membawa masyarakat lebih dekat dengan Al-Quran, dengan memudahkan mereka untuk mentadabur dan memahami intipati kitab suci.</desc>
   </programme>
-  <programme start="20261228005000 +0800" stop="20261228005500 +0800" channel="TVB PLUS"><title lang="zh">勁歌推介[粵]</title><desc>《勁歌推介[粵]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228000000 +0800" stop="20261228005000 +0800" channel="TVB PLUS"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261228005000 +0800" stop="20261228005500 +0800" channel="TVB PLUS"><title lang="zh">勁歌推介[粵]</title><desc lang="zh">《勁歌推介[粵]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228005500 +0800" stop="20261228010000 +0800" channel="TVB PLUS"><title lang="zh">台灣潮點圖鑑[粵/普]</title><desc lang="zh">芋頭推介日式甜點美食，方寸菓、糯米糰子，小巧精緻。</desc>
   </programme>
@@ -8665,7 +8799,7 @@
   </programme>
   <programme start="20261228033000 +0800" stop="20261228050000 +0800" channel="TVB PLUS"><title lang="zh">OT無限loop</title><desc lang="zh">每晚深夜，公司仲有邊個未收工？有屋企唔返，咁搏命係愛定係責任？閉路電視全程無間斷直擊，《社畜求生101》主角阿星同阿花捱更抵夜職場血淚史！</desc>
   </programme>
-  <programme start="20261228050000 +0800" stop="20261228060000 +0800" channel="TVB PLUS"><title lang="zh">是日播映完畢</title><desc>《是日播映完畢》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228050000 +0800" stop="20261228060000 +0800" channel="TVB PLUS"><title lang="zh">是日播映完畢</title><desc lang="zh">《是日播映完畢》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261228060000 +0800" stop="20261228063000 +0800" channel="TVB PLUS"><title lang="zh">兄弟幫[粵][PG]</title><desc lang="zh">生仔並非易事，除了必需合適的年齡、身體機能，還不可缺少運氣。玄學家陳定幫教大家以玄學作配合，不妨參考。幫幫提到鼠、兔、馬、雞屬桃花生肖，異性緣較佳，有利生育。屬兔、雞人士還於2020年有紅鸞天喜星加持，生B機會大增！地利方面，倘若家宅東北方缺角，不利造人；屋外動土亦對胎兒有影響，需要擺放甚麼化煞、增運的法寶？而聲煞則最難化解，只可避之則吉！幫幫又回想初登節目慘遭負評，推動他努力改進，成長不少。</desc>
   </programme>
@@ -8679,15 +8813,15 @@
   </programme>
   <programme start="20261228083000 +0800" stop="20261228090000 +0800" channel="TVB PLUS"><title lang="zh">利嘉閣地產45周年真盤源特約 :樓計專家[粵]</title><desc lang="zh">烏溪沙一帶，近期供應以細單位為主，擁有全海景的四房單位，叫價多少？有否升值潛力？石硤尾站附近一個新盤交樓，單位露台櫃積水，房間地磚不平整，浴屏門也漏水，怎樣解決？</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228100000 +0800" channel="TVB PLUS"><title lang="zh">方德證券獨家呈現:交易現場[粵]</title><desc>《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228090000 +0800" stop="20261228100000 +0800" channel="TVB PLUS"><title lang="zh">方德證券獨家呈現:交易現場[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261228100000 +0800" stop="20261228101000 +0800" channel="TVB PLUS"><title lang="zh">致富證券特約:早市戰報[粵]</title><desc>《致富證券特約:早市戰報[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228100000 +0800" stop="20261228101000 +0800" channel="TVB PLUS"><title lang="zh">致富證券特約:早市戰報[粵]</title><desc lang="zh">《致富證券特約:早市戰報[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261228101000 +0800" stop="20261228102000 +0800" channel="TVB PLUS"><title lang="zh">摩根大通特約 :通悉牛熊[粵]</title><desc>《摩根大通特約 :通悉牛熊[粵]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228101000 +0800" stop="20261228102000 +0800" channel="TVB PLUS"><title lang="zh">摩根大通特約 :通悉牛熊[粵]</title><desc lang="zh">《摩根大通特約 :通悉牛熊[粵]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228102000 +0800" stop="20261228114000 +0800" channel="TVB PLUS"><title lang="zh">致富證券特約:早市戰報[粵]</title><desc>《致富證券特約:早市戰報[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228102000 +0800" stop="20261228114000 +0800" channel="TVB PLUS"><title lang="zh">致富證券特約:早市戰報[粵]</title><desc lang="zh">《致富證券特約:早市戰報[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261228114000 +0800" stop="20261228121500 +0800" channel="TVB PLUS"><title lang="zh">方德證券獨家呈現:交易現場[粵]</title><desc>《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228114000 +0800" stop="20261228121500 +0800" channel="TVB PLUS"><title lang="zh">方德證券獨家呈現:交易現場[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
   <programme start="20261228121500 +0800" stop="20261228124500 +0800" channel="TVB PLUS"><title lang="zh">那年花開月正圓#71[粵/普]</title><desc lang="zh">周瑩(孫儷 飾)意外嫁入陝西吳氏家族，新婚不久丈夫猝然離世，她陷入各種利益博弈和紛爭，但她以特有的聰慧，睿智與堅忍，在錯綜複雜的情感糾葛與家族矛盾中，用自己的方式擔起吳家大業，成就了晚清女商聖的傳奇。</desc>
   </programme>
@@ -8701,7 +8835,7 @@
   </programme>
   <programme start="20261228144500 +0800" stop="20261228155000 +0800" channel="TVB PLUS"><title lang="zh">紅色高踭鞋#70[粵/韓]</title><desc lang="zh">淑子說出與貞國關係，熙瓊震驚；淑子探訪珍瑪，看到貞國照片感難過；赫相要阻止柱亨召集臨時理事會解除熙瓊職務，猜到銀行取消延期還款與淑子有關；熙瓊被關在家，理事會通過解除其職務，LORA新任代表是柱亨和珍瑪。</desc>
   </programme>
-  <programme start="20261228155000 +0800" stop="20261228162000 +0800" channel="TVB PLUS"><title lang="zh">方德證券獨家呈現:交易現場[粵]</title><desc>《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228155000 +0800" stop="20261228162000 +0800" channel="TVB PLUS"><title lang="zh">方德證券獨家呈現:交易現場[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
   <programme start="20261228162000 +0800" stop="20261228165500 +0800" channel="TVB PLUS"><title lang="zh">利嘉閣地產45周年真盤源特約 :今日有樓睇[粵]</title><desc lang="zh">馬鞍山一個三房要大翻新，希望以「示範單位」為主題，突顯華麗感覺，設計師如何呈現？</desc>
   </programme>
@@ -8727,7 +8861,7 @@
   </programme>
   <programme start="20261228223000 +0800" stop="20261228233000 +0800" channel="TVB PLUS"><title lang="zh">點劇成真：多功能老婆#23[粵]</title><desc lang="zh">藍浪覆診時遇見楊嬋，知道楊嬋被眾人厭惡，便教她重新爭取身邊人關心的方法。宏立愛情和事業出現危機，又得知楊嬋患上腦退化症，陷入人生低潮，聽從浩田建議，一走了之……聲隆和思蕾到醫院探望，楊嬋誤認二人為丈夫和弟婦，聲隆由憐生愛。君明決定與風華遠走高飛，梅夫人亦對君明施行制裁，顏成功深知此舉未必有效，決定利用風華的秘密破壞眾人關係。藍飛得知秘密後徹底崩潰，姊妹情決裂……藍飛獨自黯然半天，突然聽到口琴聲……</desc>
   </programme>
-  <programme start="20261228233000 +0800" stop="20261229005000 +0800" channel="TVB PLUS"><title lang="zh">賽馬預測[粵][馬會]</title><desc>《賽馬預測[粵][馬會]》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228233000 +0800" stop="20261229005000 +0800" channel="TVB PLUS"><title lang="zh">賽馬預測[粵][馬會]</title><desc lang="zh">《賽馬預測[粵][馬會]》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228001000 +0800" stop="20261228010000 +0800" channel="TVBCLASSIC"><title lang="zh">律政新人王 第22集</title><desc lang="zh">林峰、胡杏儿、陈键锋和廖碧儿主演，讲述四个初出茅庐的年轻人先后加入一间律师行，志趣相投的他们很快成为好友。然而在现实、利益和感情的冲突中，四人逐渐陷入无法自拔的漩涡中。</desc>
   </programme>
@@ -9277,6 +9411,8 @@
   </programme>
   <programme start="20261228230000 +0800" stop="20261229000000 +0800" channel="TVB星河"><title lang="zh">纯熟意外 / Presumed Accidents</title><desc lang="zh">从事古董买卖生意的乔文杰(吴启华)温文尔雅，学贯中西，生活丰裕无忧，自送走亡妻庄颖儿(李施嬅)后一直过着独身生活，他的一切只有管家张克莱(周骢)知道。直到一天，文杰在医院遇见了任职保险公司调查员的殷然(蔡思贝)，令他沉寂的人生泛起了涟漪，殷然竭尽所能在追查意外身亡的父母时，她发现原来自己的人生冥冥中与文杰有关，文杰为了可亲近殷然多一点，不惜加入调查公司，又认识向殷然展开追求的卓声扬(黎诺懿)；文杰与殷然渐渐查出很多意外背后彷佛有人所操纵，正当接近真相之时，文杰遇上了貌似亡妻的凌若菲(李施嬅)出现，但原来声扬与菲同样隐藏着不为人知的身世……</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228010300 +0800" channel="The Indonesia Channel"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228010300 +0800" stop="20261228020300 +0800" channel="The Indonesia Channel"><title lang="zh">Replay of “Drive Time</title><desc lang="zh">a camera placed on a motorcycle taxi delivers a live-streamed look at traffic, people and weather conditions during citys rush hour with real-time interactive comments. Delivered via TIC and social media platforms.</desc>
   </programme>
   <programme start="20261228020300 +0800" stop="20261228030300 +0800" channel="The Indonesia Channel"><title lang="zh">I-Pop Playlist</title><desc lang="zh">an MTV-style video rundown of the countrys hottest music and artists, along with special concert and club performances hosted by VJ Ardina Glenda. (Original)</desc>
@@ -9434,7 +9570,11 @@
   </programme>
   <programme start="20261228220000 +0800" stop="20261228230000 +0800" channel="ViuTV"><title lang="zh">重組家庭 第16集</title><desc lang="zh">山河和珠媛終於確認了彼此的感情。然而，他們很快就開始擔心如何向家人和朋友宣佈這個消息。同時，海俊試圖回報正宰為他所做的一切，但隨著海俊的賺錢方法被揭露，一些誤會隨之而來…</desc>
   </programme>
+  <programme start="20261228220000 +0800" stop="20261229063000 +0800" channel="ViuTV"><title lang="zh">UA 亞洲聯合財務呈獻: 悠長假期 第10集 </title><desc lang="zh">LA坦白自己曾離婚並育有兒子，前妻因患病回港接受治療。雖然解釋合情合理，但Nam仍感受到被隱瞞的不安。另一方面，Zero得知父親離世，壓抑多年的情緒終於崩潰。Mar家舉行告別派對，眾人為Nam送行。Mar無法接受LA的存在，卻始終沒有勇氣挽留Nam。翌日Nam搬離Mar家，結束與Mar那段最特別的同居歲月。</desc>
+  </programme>
   <programme start="20261228230000 +0800" stop="20261229000000 +0800" channel="ViuTV"><title lang="zh">交易時段</title><desc lang="zh">緊貼市場走勢，為你提供全面訊息，分析港股焦點新聞消息。</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228002500 +0800" channel="Wild Stuff"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228002500 +0800" stop="20261228005500 +0800" channel="Wild Stuff"><title lang="zh">Super Senses E9</title><desc lang="zh">In this episode of Super Senses, we find out more about when senses take flight… and animals become masters of the sky!  The speed and precision of a bird of prey captures our attention…and leaves us awestruck.</desc>
   </programme>
@@ -9624,6 +9764,8 @@
   </programme>
   <programme start="20261228225000 +0800" stop="20261229003000 +0800" channel="amc电影台"><title lang="zh">南北戰爭傳奇(護)</title><desc>《南北戰爭傳奇(護)》以军事和国防话题为主要内容，通过报道、讲解或纪实呈现军事知识与军人风貌。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228003000 +0800" channel="myTV SUPER 18台"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228003000 +0800" stop="20261228004500 +0800" channel="myTV SUPER 18台"><title lang="zh">排位焦點</title><desc lang="zh">從不同賽馬數據, 尋找賽事重心; 並會分析馬房形勢, 看清哪個馬房, 佈下強陣, 準備大舉出撃的「進擊馬房」; 以及哪些騎師手上坐騎, 具備實力成就佳績的「強駒在手」, 亦會為大家介紹初出馬。</desc>
   </programme>
   <programme start="20261228004500 +0800" stop="20261228020000 +0800" channel="myTV SUPER 18台"><title lang="zh">睇排位 做功課</title><desc lang="zh">與觀眾一同為賽日做準備, 看清排位形勢、人馬配搭、馬匹配備變動, 並同時參考馬匹過去陣上走勢或近期試閘表現, 以掌握馬匹實力、了解賽事, 助計算馬匹的勝算機會。</desc>
@@ -9687,6 +9829,8 @@
   <programme start="20261228231500 +0800" stop="20261228233000 +0800" channel="myTV SUPER 18台"><title lang="zh">晨操快靚正</title><desc lang="zh">各場參賽馬晨課片段, 配以精闢、扼要論述, 讓觀眾可於短時間了解馬匹態況。</desc>
   </programme>
   <programme start="20261228233000 +0800" stop="20261229004500 +0800" channel="myTV SUPER 18台"><title lang="zh">賽馬預測</title><desc lang="zh">綜合跑道、途程、賠率、檔位、騎練合作、馬匹狀態和往績等因素, 為各場賽事作出詳盡分析, 提供賽事精選; 加插馬匹陣上預計走位圖, 賽事形勢更顯清晰。「18攻略」為觀眾精選重心場次, 提供馬匹選擇。</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228002500 +0800" channel="tvN"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228002500 +0800" stop="20261228014000 +0800" channel="tvN"><title lang="zh">未婚男女的效率恋爱 第12集</title><desc lang="zh">改编自同名网路漫画，讲述一名决心投入爱情的女子，在相亲过程中遇见两位魅力截然不同的男子，在被吸引与动摇之间找寻真爱的过程。</desc>
   </programme>
@@ -11547,6 +11691,10 @@
   <programme start="20261228220700 +0800" stop="20261228221800 +0800" channel="云南影视"><title lang="zh">车影视界</title><desc>《车影视界》是一部电视剧作品，围绕人物关系与生活故事展开叙事，展现不同境遇下的人物选择与情感变化。</desc>
   </programme>
   <programme start="20261228221800 +0800" stop="20261229000000 +0800" channel="云南影视"><title lang="zh">天下电影</title><desc>《天下电影》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  </programme>
+  <programme start="20261228000001 +0800" stop="20261228020000 +0800" channel="五星体育"><title lang="zh">2026 国际帆船大奖赛 加拿大站集锦</title><desc>《国际帆船大奖赛》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228002500 +0800" channel="亚洲剧台"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228002500 +0800" stop="20261228012000 +0800" channel="亚洲剧台"><title lang="zh">榮耀家族 #4 [粵/日]</title><desc lang="zh">故事講述稅務會計師栗須榮治（妻夫木聰飾）夢想與父親共事卻挫敗後，遇上富豪馬主山王耕造，意外投入賽馬世界。</desc>
   </programme>
@@ -14284,6 +14432,8 @@
   </programme>
   <programme start="20261228235500 +0800" stop="20261228235900 +0800" channel="华视新闻"><title lang="zh">華視2400夜間新聞</title><desc>《華視2400夜間新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228005000 +0800" channel="华语剧"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228005000 +0800" stop="20261228022500 +0800" channel="华语剧"><title lang="zh">漫長的季節 #7 [普]</title><desc lang="zh">該劇講述了出租車司機王響和妹夫龔彪聯手調查套牌車的過程中，18年前的碎屍懸案再度浮現。他們決定查找真相，並請出當年偵辦此案的退休警官馬德勝，三個老夥計由此踏上一場人生救贖之旅的故事。</desc>
   </programme>
   <programme start="20261228022500 +0800" stop="20261228034000 +0800" channel="华语剧"><title lang="zh">漫長的季節 #8 [普]</title><desc lang="zh">該劇講述了出租車司機王響和妹夫龔彪聯手調查套牌車的過程中，18年前的碎屍懸案再度浮現。他們決定查找真相，並請出當年偵辦此案的退休警官馬德勝，三個老夥計由此踏上一場人生救贖之旅的故事。</desc>
@@ -14570,25 +14720,27 @@
   </programme>
   <programme start="20261228210000 +0800" stop="20261229000000 +0800" channel="博斯无限台"><title lang="zh">2025-26司諾克賽季 世界錦標賽 決賽 MUR vs YIZ(第1階段) 主桌(普)</title><desc>《2025-26司諾克賽季 世界錦標賽 十六強 …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
-  <programme start="20261228003000 +0800" stop="20261228023000 +0800" channel="博斯网球台"><title lang="zh">2026辛辛那提大師賽 16強 TIA vs ALI(普)</title><desc>《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  <programme start="20261228000000 +0800" stop="20261228003000 +0800" channel="博斯网球台"><title lang="zh">2026北京男網賽 16強 MIN vs HAL(普)</title><desc>《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  </programme>
+  <programme start="20261228003000 +0800" stop="20261228023000 +0800" channel="博斯网球台"><title lang="zh">2026辛辛那提大師賽 16強 TIA vs ALI(普)</title><desc lang="zh">《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
   <programme start="20261228023000 +0800" stop="20261228033000 +0800" channel="博斯网球台"><title lang="zh">2026新生代總決賽精華(普)</title>
   </programme>
-  <programme start="20261228033000 +0800" stop="20261228060000 +0800" channel="博斯网球台"><title lang="zh">2026上海大師賽 8強 MED vs PAU(普)</title><desc>《2026巴黎大師賽 8強 SHE vs PAU》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228033000 +0800" stop="20261228060000 +0800" channel="博斯网球台"><title lang="zh">2026上海大師賽 8強 MED vs PAU(普)</title><desc lang="zh">《2026巴黎大師賽 8強 SHE vs PAU》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
-  <programme start="20261228060000 +0800" stop="20261228090000 +0800" channel="博斯网球台"><title lang="zh">2026北京男網賽 16強 MIN vs HAL(普)</title><desc>《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  <programme start="20261228060000 +0800" stop="20261228090000 +0800" channel="博斯网球台"><title lang="zh">2026北京男網賽 16強 MIN vs HAL(普)</title><desc lang="zh">《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228093000 +0800" channel="博斯网球台"><title lang="zh">網球雜誌(普)</title><desc>《網球雜誌》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228090000 +0800" stop="20261228093000 +0800" channel="博斯网球台"><title lang="zh">網球雜誌(普)</title><desc lang="zh">《網球雜誌》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
-  <programme start="20261228093000 +0800" stop="20261228113000 +0800" channel="博斯网球台"><title lang="zh">2026辛辛那提大師賽 16強 TIA vs ALI(普)</title><desc>《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  <programme start="20261228093000 +0800" stop="20261228113000 +0800" channel="博斯网球台"><title lang="zh">2026辛辛那提大師賽 16強 TIA vs ALI(普)</title><desc lang="zh">《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
-  <programme start="20261228113000 +0800" stop="20261228140000 +0800" channel="博斯网球台"><title lang="zh">2026上海大師賽 8強 MED vs PAU(普)</title><desc>《2026巴黎大師賽 8強 SHE vs PAU》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
+  <programme start="20261228113000 +0800" stop="20261228140000 +0800" channel="博斯网球台"><title lang="zh">2026上海大師賽 8強 MED vs PAU(普)</title><desc lang="zh">《2026巴黎大師賽 8強 SHE vs PAU》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
-  <programme start="20261228140000 +0800" stop="20261228170000 +0800" channel="博斯网球台"><title lang="zh">2026北京男網賽 16強 MIN vs HAL(普)</title><desc>《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  <programme start="20261228140000 +0800" stop="20261228170000 +0800" channel="博斯网球台"><title lang="zh">2026北京男網賽 16強 MIN vs HAL(普)</title><desc lang="zh">《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
-  <programme start="20261228170000 +0800" stop="20261228190000 +0800" channel="博斯网球台"><title lang="zh">2026辛辛那提大師賽 16強 TIA vs ALI(普)</title><desc>《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  <programme start="20261228170000 +0800" stop="20261228190000 +0800" channel="博斯网球台"><title lang="zh">2026辛辛那提大師賽 16強 TIA vs ALI(普)</title><desc lang="zh">《115學年度國中軟式 16強 高雄忠孝 vs …》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
-  <programme start="20261228190000 +0800" stop="20261228213000 +0800" channel="博斯网球台"><title lang="zh">2026上海大師賽 8強 JOD vs RUU(普)</title><desc>《2026巴黎大師賽 4強 RUU vs ALC》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
+  <programme start="20261228190000 +0800" stop="20261228213000 +0800" channel="博斯网球台"><title lang="zh">2026上海大師賽 8強 JOD vs RUU(普)</title><desc lang="zh">《2026巴黎大師賽 4強 RUU vs ALC》是一档体育类节目，围绕赛事资讯、运动技巧或全民健身话题展开，呈现竞技体育的多样内容。</desc>
   </programme>
   <programme start="20261228213000 +0800" stop="20261229000000 +0800" channel="博斯网球台"><title lang="zh">2026北京男網賽 8強 MIN vs RUB(普)</title>
   </programme>
@@ -14652,29 +14804,31 @@
   </programme>
   <programme start="20261228220000 +0800" stop="20261229040000 +0800" channel="博斯高球1台"><title lang="zh">2026 歐巡 杜拜沙漠菁英賽 第三天(普)</title><desc>《首播 2027 歐巡 模里西斯公開賽 第三天》以体育赛事和运动话题为主要内容，通过比赛报道、专业解读或健身指导服务体育爱好者。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228010000 +0800" channel="博斯魅力台"><title lang="zh">2026北京女網賽8強MUC vs BAR(普)</title><desc>《2026羅馬女網賽16強SVI vs BAR》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  </programme>
   <programme start="20261228010000 +0800" stop="20261228030000 +0800" channel="博斯魅力台"><title lang="zh">2026邁阿密女網賽4強GAU vs MUC(普)</title>
   </programme>
-  <programme start="20261228030000 +0800" stop="20261228043000 +0800" channel="博斯魅力台"><title lang="zh">2026蒙特雷女網賽8強STA vs MER(普)</title><desc>《2026WTA年終賽第六天GUO/MLA vs…》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228030000 +0800" stop="20261228043000 +0800" channel="博斯魅力台"><title lang="zh">2026蒙特雷女網賽8強STA vs MER(普)</title><desc lang="zh">《2026WTA年終賽第六天GUO/MLA vs…》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
-  <programme start="20261228043000 +0800" stop="20261228060000 +0800" channel="博斯魅力台"><title lang="zh">2026北京女網賽8強MUC vs BAR(普)</title><desc>《2026羅馬女網賽16強SVI vs BAR》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228043000 +0800" stop="20261228060000 +0800" channel="博斯魅力台"><title lang="zh">2026北京女網賽8強MUC vs BAR(普)</title><desc lang="zh">《2026羅馬女網賽16強SVI vs BAR》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228060000 +0800" stop="20261228080000 +0800" channel="博斯魅力台"><title lang="zh">2026邁阿密女網賽4強GAU vs MUC(普)</title>
   </programme>
-  <programme start="20261228080000 +0800" stop="20261228093000 +0800" channel="博斯魅力台"><title lang="zh">2026蒙特雷女網賽8強STA vs MER(普)</title><desc>《2026WTA年終賽第六天GUO/MLA vs…》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228080000 +0800" stop="20261228093000 +0800" channel="博斯魅力台"><title lang="zh">2026蒙特雷女網賽8強STA vs MER(普)</title><desc lang="zh">《2026WTA年終賽第六天GUO/MLA vs…》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
-  <programme start="20261228093000 +0800" stop="20261228110000 +0800" channel="博斯魅力台"><title lang="zh">2026北京女網賽8強MUC vs BAR(普)</title><desc>《2026羅馬女網賽16強SVI vs BAR》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228093000 +0800" stop="20261228110000 +0800" channel="博斯魅力台"><title lang="zh">2026北京女網賽8強MUC vs BAR(普)</title><desc lang="zh">《2026羅馬女網賽16強SVI vs BAR》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228110000 +0800" stop="20261228130000 +0800" channel="博斯魅力台"><title lang="zh">2026邁阿密女網賽4強GAU vs MUC(普)</title>
   </programme>
-  <programme start="20261228130000 +0800" stop="20261228143000 +0800" channel="博斯魅力台"><title lang="zh">2026蒙特雷女網賽8強STA vs MER(普)</title><desc>《2026WTA年終賽第六天GUO/MLA vs…》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228130000 +0800" stop="20261228143000 +0800" channel="博斯魅力台"><title lang="zh">2026蒙特雷女網賽8強STA vs MER(普)</title><desc lang="zh">《2026WTA年終賽第六天GUO/MLA vs…》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
-  <programme start="20261228143000 +0800" stop="20261228160000 +0800" channel="博斯魅力台"><title lang="zh">2026北京女網賽8強MUC vs BAR(普)</title><desc>《2026羅馬女網賽16強SVI vs BAR》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228143000 +0800" stop="20261228160000 +0800" channel="博斯魅力台"><title lang="zh">2026北京女網賽8強MUC vs BAR(普)</title><desc lang="zh">《2026羅馬女網賽16強SVI vs BAR》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228160000 +0800" stop="20261228180000 +0800" channel="博斯魅力台"><title lang="zh">2026邁阿密女網賽4強GAU vs MUC(普)</title>
   </programme>
   <programme start="20261228180000 +0800" stop="20261228220000 +0800" channel="博斯魅力台"><title lang="zh">首播2026韓國女網明星邀請賽4強(普)</title>
   </programme>
-  <programme start="20261228220000 +0800" stop="20261229003000 +0800" channel="博斯魅力台"><title lang="zh">2026蒙特雷女網賽4強BAR vs MER(普)</title><desc>《2026WTA年終賽第六天GUO/MLA vs…》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228220000 +0800" stop="20261229003000 +0800" channel="博斯魅力台"><title lang="zh">2026蒙特雷女網賽4強BAR vs MER(普)</title><desc lang="zh">《2026WTA年終賽第六天GUO/MLA vs…》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228000900 +0800" stop="20261228003900 +0800" channel="卡酷少儿"><title lang="zh">电视先锋榜</title><desc>《电视先锋榜》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
@@ -16404,25 +16558,29 @@
   </programme>
   <programme start="20261228233000 +0800" stop="20261229000000 +0800" channel="四海钓鱼"><title lang="zh">渔具新视界:天津碧海渔具博览会</title><desc>海南卫视纪录片栏目，包含《行者》等品牌节目。以行走和发现为主题，兼具户外探险、人文地理和公益环保内容，推出《搭车去柏林》《一路向南》《谁借我厨房》《为中国找水》等具有影响力的系列纪录片，用个人化视角记录旅途中的景观、美食、历史与人物。</desc>
   </programme>
-  <programme start="20261228010000 +0800" stop="20261228050000 +0800" channel="国会频道1台"><title lang="zh">本週立法院會議轉播(普)</title><desc>《本週立法院會議轉播》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228000000 +0800" stop="20261228010000 +0800" channel="国会频道1台"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228050000 +0800" stop="20261228084700 +0800" channel="国会频道1台"><title lang="zh">前日立法院會議轉播(普)</title><desc>《前日立法院會議轉播》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228010000 +0800" stop="20261228050000 +0800" channel="国会频道1台"><title lang="zh">本週立法院會議轉播(普)</title><desc lang="zh">《本週立法院會議轉播》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228084700 +0800" stop="20261228090000 +0800" channel="国会频道1台"><title lang="zh">週一會議預報(普)</title><desc>《週一會議預報》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
+  <programme start="20261228050000 +0800" stop="20261228084700 +0800" channel="国会频道1台"><title lang="zh">前日立法院會議轉播(普)</title><desc lang="zh">《前日立法院會議轉播》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228180000 +0800" channel="国会频道1台"><title lang="zh">立法院會議直播(普)</title><desc>《立法院會議》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228084700 +0800" stop="20261228090000 +0800" channel="国会频道1台"><title lang="zh">週一會議預報(普)</title><desc lang="zh">《週一會議預報》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
   </programme>
-  <programme start="20261228180000 +0800" stop="20261229000000 +0800" channel="国会频道1台"><title lang="zh">當日立法院會議轉播(普)</title><desc>《當日立法院會議轉播》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228090000 +0800" stop="20261228180000 +0800" channel="国会频道1台"><title lang="zh">立法院會議直播(普)</title><desc lang="zh">《立法院會議》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228010000 +0800" stop="20261228050000 +0800" channel="国会频道2台"><title lang="zh">本週立法院會議轉播(普)</title><desc>《本週立法院會議轉播》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228180000 +0800" stop="20261229000000 +0800" channel="国会频道1台"><title lang="zh">當日立法院會議轉播(普)</title><desc lang="zh">《當日立法院會議轉播》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228050000 +0800" stop="20261228084700 +0800" channel="国会频道2台"><title lang="zh">前日立法院會議轉播(普)</title><desc>《前日立法院會議轉播》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228000000 +0800" stop="20261228010000 +0800" channel="国会频道2台"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228084700 +0800" stop="20261228090000 +0800" channel="国会频道2台"><title lang="zh">週一會議預報(普)</title><desc>《週一會議預報》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
+  <programme start="20261228010000 +0800" stop="20261228050000 +0800" channel="国会频道2台"><title lang="zh">本週立法院會議轉播(普)</title><desc lang="zh">《本週立法院會議轉播》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228180000 +0800" channel="国会频道2台"><title lang="zh">立法院會議直播(普)</title><desc>《立法院會議》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228050000 +0800" stop="20261228084700 +0800" channel="国会频道2台"><title lang="zh">前日立法院會議轉播(普)</title><desc lang="zh">《前日立法院會議轉播》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261228180000 +0800" stop="20261229000000 +0800" channel="国会频道2台"><title lang="zh">當日立法院會議轉播(普)</title><desc>《當日立法院會議轉播》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228084700 +0800" stop="20261228090000 +0800" channel="国会频道2台"><title lang="zh">週一會議預報(普)</title><desc lang="zh">《週一會議預報》以天气预报和气象知识为主要内容，播报各地天气形势，并提供与出行、农事相关的生活提示。</desc>
+  </programme>
+  <programme start="20261228090000 +0800" stop="20261228180000 +0800" channel="国会频道2台"><title lang="zh">立法院會議直播(普)</title><desc lang="zh">《立法院會議》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261228180000 +0800" stop="20261229000000 +0800" channel="国会频道2台"><title lang="zh">當日立法院會議轉播(普)</title><desc lang="zh">《當日立法院會議轉播》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228000200 +0800" stop="20261228003600 +0800" channel="国学"><title lang="zh">国学公开课</title><desc>《国学公开课》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
   </programme>
@@ -16803,6 +16961,8 @@
   <programme start="20261228234500 +0800" stop="20261228235500 +0800" channel="天元围棋"><title lang="zh">棋坛风云</title><desc>《棋坛风云》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261228235500 +0800" stop="20261229000000 +0800" channel="天元围棋"><title lang="zh">大赛赏析15</title>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228005000 +0800" channel="天映经典"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228005000 +0800" stop="20261228022000 +0800" channel="天映经典"><title lang="zh">俠士行</title><desc lang="zh">嚴太師遇刺斃命,護衛范義追擊刺客至窮巷,見他踏鏢逾牆逸去,而鏢乃寇英之器,范遂遍城貼滿通緝寇的畫像.寇取得遇害縣官宋化龍身上的公文,得以入城,卻仍為范捉拿,幸得酒店店主的女兒雪娘,自認寇是其表哥,寇才倖免被捕;寇向雪道出自己的身份及真相.其後,范遭假扮成寇的寨主賀西雷襲擊,而救回他的竟是……</desc>
   </programme>
@@ -17686,99 +17846,103 @@
   </programme>
   <programme start="20261228000001 +0800" stop="20261228070000 +0800" channel="宿迁综合"><title lang="zh">晚间剧场</title><desc>《晚间剧场》是电视台在晚间时段播出的电视剧场，通常播放热门电视剧。第一集作为剧集的开篇，主要介绍故事背景、人物关系和核心冲突，为后续剧情发展奠定基础。</desc>
   </programme>
-  <programme start="20261228010000 +0800" stop="20261228020000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc>《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228000000 +0800" stop="20261228010000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc>《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228020000 +0800" stop="20261228030000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc>《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228010000 +0800" stop="20261228020000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc lang="zh">《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228030000 +0800" stop="20261228040000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc>《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228020000 +0800" stop="20261228030000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc lang="zh">《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228040000 +0800" stop="20261228050000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc>《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228030000 +0800" stop="20261228040000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc lang="zh">《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228050000 +0800" stop="20261228060000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc>《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228040000 +0800" stop="20261228050000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc lang="zh">《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228060000 +0800" stop="20261228070000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc>《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228050000 +0800" stop="20261228060000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc lang="zh">《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228070000 +0800" stop="20261228080000 +0800" channel="寰宇台湾"><title lang="zh">寰宇早安新聞(普)</title><desc>《寰宇早安新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228060000 +0800" stop="20261228070000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc lang="zh">《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228080000 +0800" stop="20261228090000 +0800" channel="寰宇台湾"><title lang="zh">寰宇早安新聞(普)</title><desc>《寰宇早安新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228070000 +0800" stop="20261228080000 +0800" channel="寰宇台湾"><title lang="zh">寰宇早安新聞(普)</title><desc lang="zh">《寰宇早安新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228100000 +0800" channel="寰宇台湾"><title lang="zh">寰宇早安新聞(普)</title><desc>《寰宇早安新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228080000 +0800" stop="20261228090000 +0800" channel="寰宇台湾"><title lang="zh">寰宇早安新聞(普)</title><desc lang="zh">《寰宇早安新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228100000 +0800" stop="20261228110000 +0800" channel="寰宇台湾"><title lang="zh">寰宇午間新聞(普)</title><desc>《寰宇午間新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228090000 +0800" stop="20261228100000 +0800" channel="寰宇台湾"><title lang="zh">寰宇早安新聞(普)</title><desc lang="zh">《寰宇早安新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228110000 +0800" stop="20261228120000 +0800" channel="寰宇台湾"><title lang="zh">寰宇午間新聞(普)</title><desc>《寰宇午間新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228100000 +0800" stop="20261228110000 +0800" channel="寰宇台湾"><title lang="zh">寰宇午間新聞(普)</title><desc lang="zh">《寰宇午間新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228120000 +0800" stop="20261228130000 +0800" channel="寰宇台湾"><title lang="zh">寰宇午間新聞(普)</title><desc>《寰宇午間新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228110000 +0800" stop="20261228120000 +0800" channel="寰宇台湾"><title lang="zh">寰宇午間新聞(普)</title><desc lang="zh">《寰宇午間新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228130000 +0800" stop="20261228140000 +0800" channel="寰宇台湾"><title lang="zh">寰宇午間新聞(普)</title><desc>《寰宇午間新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228120000 +0800" stop="20261228130000 +0800" channel="寰宇台湾"><title lang="zh">寰宇午間新聞(普)</title><desc lang="zh">《寰宇午間新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228140000 +0800" stop="20261228150000 +0800" channel="寰宇台湾"><title lang="zh">寰宇整點新聞(普)</title><desc>《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228130000 +0800" stop="20261228140000 +0800" channel="寰宇台湾"><title lang="zh">寰宇午間新聞(普)</title><desc lang="zh">《寰宇午間新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228150000 +0800" stop="20261228160000 +0800" channel="寰宇台湾"><title lang="zh">寰宇整點新聞(普)</title><desc>《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228140000 +0800" stop="20261228150000 +0800" channel="寰宇台湾"><title lang="zh">寰宇整點新聞(普)</title><desc lang="zh">《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228160000 +0800" stop="20261228170000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc>《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228150000 +0800" stop="20261228160000 +0800" channel="寰宇台湾"><title lang="zh">寰宇整點新聞(普)</title><desc lang="zh">《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228170000 +0800" stop="20261228180000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc>《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228160000 +0800" stop="20261228170000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc lang="zh">《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228180000 +0800" stop="20261228190000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc>《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228170000 +0800" stop="20261228180000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc lang="zh">《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228190000 +0800" stop="20261228200000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc>《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228180000 +0800" stop="20261228190000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc lang="zh">《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228200000 +0800" stop="20261228210000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc>《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228190000 +0800" stop="20261228200000 +0800" channel="寰宇台湾"><title lang="zh">寰宇晚間新聞(普)</title><desc lang="zh">《寰宇晚間新聞》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228210000 +0800" stop="20261228220000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc>《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228200000 +0800" stop="20261228210000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc lang="zh">《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228220000 +0800" stop="20261228230000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc>《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228210000 +0800" stop="20261228220000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc lang="zh">《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228230000 +0800" stop="20261229010000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc>《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228220000 +0800" stop="20261228230000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc lang="zh">《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228005500 +0800" stop="20261228015500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc>《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228230000 +0800" stop="20261229010000 +0800" channel="寰宇台湾"><title lang="zh">寰宇焦點新聞(普)</title><desc lang="zh">《寰宇焦點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228015500 +0800" stop="20261228025500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc>《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228000000 +0800" stop="20261228005500 +0800" channel="寰宇新闻"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228025500 +0800" stop="20261228035500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc>《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228005500 +0800" stop="20261228015500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc lang="zh">《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228035500 +0800" stop="20261228045500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc>《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228015500 +0800" stop="20261228025500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc lang="zh">《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228045500 +0800" stop="20261228055500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc>《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228025500 +0800" stop="20261228035500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc lang="zh">《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228055500 +0800" stop="20261228065500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc>《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228035500 +0800" stop="20261228045500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc lang="zh">《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228065500 +0800" stop="20261228075500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球早報(普)</title><desc>《寰宇全球早報》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228045500 +0800" stop="20261228055500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc lang="zh">《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228075500 +0800" stop="20261228085500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球早報(普)</title><desc>《寰宇全球早報》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228055500 +0800" stop="20261228065500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc lang="zh">《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228085500 +0800" stop="20261228095500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球早報(普)</title><desc>《寰宇全球早報》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228065500 +0800" stop="20261228075500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球早報(普)</title><desc lang="zh">《寰宇全球早報》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228095500 +0800" stop="20261228105500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球現場(普)</title><desc>《寰宇全球現場》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228075500 +0800" stop="20261228085500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球早報(普)</title><desc lang="zh">《寰宇全球早報》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228105500 +0800" stop="20261228115500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球現場(普)</title><desc>《寰宇全球現場》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228085500 +0800" stop="20261228095500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球早報(普)</title><desc lang="zh">《寰宇全球早報》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228115500 +0800" stop="20261228125500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球現場(普)</title><desc>《寰宇全球現場》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228095500 +0800" stop="20261228105500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球現場(普)</title><desc lang="zh">《寰宇全球現場》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228125500 +0800" stop="20261228135500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球現場(普)</title><desc>《寰宇全球現場》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228105500 +0800" stop="20261228115500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球現場(普)</title><desc lang="zh">《寰宇全球現場》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228135500 +0800" stop="20261228145500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc>《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228115500 +0800" stop="20261228125500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球現場(普)</title><desc lang="zh">《寰宇全球現場》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228145500 +0800" stop="20261228155500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc>《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228125500 +0800" stop="20261228135500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球現場(普)</title><desc lang="zh">《寰宇全球現場》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228155500 +0800" stop="20261228165500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc>《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228135500 +0800" stop="20261228145500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc lang="zh">《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228165500 +0800" stop="20261228175500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc>《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228145500 +0800" stop="20261228155500 +0800" channel="寰宇新闻"><title lang="zh">寰宇整點新聞(普)</title><desc lang="zh">《寰宇整點新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228175500 +0800" stop="20261228185500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc>《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228155500 +0800" stop="20261228165500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc lang="zh">《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228185500 +0800" stop="20261228195500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc>《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228165500 +0800" stop="20261228175500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc lang="zh">《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228195500 +0800" stop="20261228205500 +0800" channel="寰宇新闻"><title lang="zh">寰宇世界通(普)</title><desc>《寰宇世界通》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228175500 +0800" stop="20261228185500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc lang="zh">《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228205500 +0800" stop="20261228215500 +0800" channel="寰宇新闻"><title lang="zh">寰宇世界通(普)</title><desc>《寰宇世界通》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228185500 +0800" stop="20261228195500 +0800" channel="寰宇新闻"><title lang="zh">寰宇全球新聞(普)</title><desc lang="zh">《寰宇全球新聞》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228215500 +0800" stop="20261228225500 +0800" channel="寰宇新闻"><title lang="zh">寰宇世界通(普)</title><desc>《寰宇世界通》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228195500 +0800" stop="20261228205500 +0800" channel="寰宇新闻"><title lang="zh">寰宇世界通(普)</title><desc lang="zh">《寰宇世界通》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228225500 +0800" stop="20261228235500 +0800" channel="寰宇新闻"><title lang="zh">寰宇世界通(普)</title><desc>《寰宇世界通》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228205500 +0800" stop="20261228215500 +0800" channel="寰宇新闻"><title lang="zh">寰宇世界通(普)</title><desc lang="zh">《寰宇世界通》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
-  <programme start="20261228235500 +0800" stop="20261229005500 +0800" channel="寰宇新闻"><title lang="zh">寰宇世界通(普)</title><desc>《寰宇世界通》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  <programme start="20261228215500 +0800" stop="20261228225500 +0800" channel="寰宇新闻"><title lang="zh">寰宇世界通(普)</title><desc lang="zh">《寰宇世界通》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  </programme>
+  <programme start="20261228225500 +0800" stop="20261228235500 +0800" channel="寰宇新闻"><title lang="zh">寰宇世界通(普)</title><desc lang="zh">《寰宇世界通》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
+  </programme>
+  <programme start="20261228235500 +0800" stop="20261229005500 +0800" channel="寰宇新闻"><title lang="zh">寰宇世界通(普)</title><desc lang="zh">《寰宇世界通》是一档新闻类栏目，围绕时政、经济与社会民生展开报道，帮助观众及时了解身边与外界的变化。</desc>
   </programme>
   <programme start="20261228000000 +0800" stop="20261228010000 +0800" channel="寰宇财经"><title lang="zh">台灣職人誌(普)</title><desc>《台灣職人誌》是一档财经商业类节目，关注市场动态、消费趋势与企业经营话题，提供经济生活参考信息。</desc>
   </programme>
@@ -20691,77 +20855,79 @@
   </programme>
   <programme start="20261228215000 +0800" stop="20261229000000 +0800" channel="日照科教"><title lang="zh">剧场</title><desc>电视台电视剧场的通用称谓，通常按播出时段划分，如清晨剧场、上午剧场、午后剧场、黄金剧场、深夜剧场等，是电视台播出电视剧的主要时段。各卫视剧场定位各有侧重，或主打情感家庭、抗战传奇，或聚焦年代风云、都市生活，采用多集连播模式，满足不同时段观众的观剧需求。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228002500 +0800" channel="明珠台"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228002500 +0800" stop="20261228005500 +0800" channel="明珠台"><title lang="zh">貼地鐵路遊[英]</title><desc lang="zh">主持人米高從美國最南端的火車站出發，去最北端的車站，本集他與好友出發去大峽谷，幫助朋友實現人生目標，隨後與兩位好友一起，登上該國最長途的渡輪之旅，去阿拉斯加。</desc>
   </programme>
-  <programme start="20261228005500 +0800" stop="20261228014000 +0800" channel="明珠台"><title lang="zh">中國24小時[英]</title><desc>《中國24小時[英]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228005500 +0800" stop="20261228014000 +0800" channel="明珠台"><title lang="zh">中國24小時[英]</title><desc lang="zh">《中國24小時[英]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261228014000 +0800" stop="20261228020000 +0800" channel="明珠台"><title lang="zh">金融概要[英]</title><desc>《金融概要[英]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228014000 +0800" stop="20261228020000 +0800" channel="明珠台"><title lang="zh">金融概要[英]</title><desc lang="zh">《金融概要[英]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261228020000 +0800" stop="20261228060000 +0800" channel="明珠台"><title lang="zh">貓咪小夜曲</title><desc>《貓咪小夜曲》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228020000 +0800" stop="20261228060000 +0800" channel="明珠台"><title lang="zh">貓咪小夜曲</title><desc lang="zh">《貓咪小夜曲》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261228060000 +0800" stop="20261228070000 +0800" channel="明珠台"><title lang="zh">金融概要[英]</title><desc>《金融概要[英]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228060000 +0800" stop="20261228070000 +0800" channel="明珠台"><title lang="zh">金融概要[英]</title><desc lang="zh">《金融概要[英]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261228070000 +0800" stop="20261228073000 +0800" channel="明珠台"><title lang="zh">新造電視[英/粵]</title><desc>《新造電視[英/粵]》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228070000 +0800" stop="20261228073000 +0800" channel="明珠台"><title lang="zh">新造電視[英/粵]</title><desc lang="zh">《新造電視[英/粵]》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
-  <programme start="20261228073000 +0800" stop="20261228090000 +0800" channel="明珠台"><title lang="zh">金融概要[英]</title><desc>《金融概要[英]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228073000 +0800" stop="20261228090000 +0800" channel="明珠台"><title lang="zh">金融概要[英]</title><desc lang="zh">《金融概要[英]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228091500 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc>《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  <programme start="20261228090000 +0800" stop="20261228091500 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc lang="zh">《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
   </programme>
-  <programme start="20261228091500 +0800" stop="20261228093000 +0800" channel="明珠台"><title lang="zh">交易直播室[普]</title><desc>《交易直播室[普]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228091500 +0800" stop="20261228093000 +0800" channel="明珠台"><title lang="zh">交易直播室[普]</title><desc lang="zh">《交易直播室[普]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228093000 +0800" stop="20261228095000 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc>《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  <programme start="20261228093000 +0800" stop="20261228095000 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc lang="zh">《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
   </programme>
-  <programme start="20261228095000 +0800" stop="20261228100000 +0800" channel="明珠台"><title lang="zh">財經快訊[普]</title><desc>《財經快訊[普]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228095000 +0800" stop="20261228100000 +0800" channel="明珠台"><title lang="zh">財經快訊[普]</title><desc lang="zh">《財經快訊[普]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261228100000 +0800" stop="20261228105000 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc>《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  <programme start="20261228100000 +0800" stop="20261228105000 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc lang="zh">《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
   </programme>
-  <programme start="20261228105000 +0800" stop="20261228110000 +0800" channel="明珠台"><title lang="zh">交易直播室[普]</title><desc>《交易直播室[普]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228105000 +0800" stop="20261228110000 +0800" channel="明珠台"><title lang="zh">交易直播室[普]</title><desc lang="zh">《交易直播室[普]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228110000 +0800" stop="20261228120000 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc>《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  <programme start="20261228110000 +0800" stop="20261228120000 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc lang="zh">《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
   </programme>
-  <programme start="20261228120000 +0800" stop="20261228130000 +0800" channel="明珠台"><title lang="zh">CGTN環球瞭望[英]</title><desc>《CGTN環球瞭望[英]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228120000 +0800" stop="20261228130000 +0800" channel="明珠台"><title lang="zh">CGTN環球瞭望[英]</title><desc lang="zh">《CGTN環球瞭望[英]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261228130000 +0800" stop="20261228133500 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc>《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  <programme start="20261228130000 +0800" stop="20261228133500 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc lang="zh">《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
   </programme>
-  <programme start="20261228133500 +0800" stop="20261228134000 +0800" channel="明珠台"><title lang="zh">交易直播室[普]</title><desc>《交易直播室[普]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228133500 +0800" stop="20261228134000 +0800" channel="明珠台"><title lang="zh">交易直播室[普]</title><desc lang="zh">《交易直播室[普]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228134000 +0800" stop="20261228145500 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc>《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  <programme start="20261228134000 +0800" stop="20261228145500 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc lang="zh">《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
   </programme>
-  <programme start="20261228145500 +0800" stop="20261228150000 +0800" channel="明珠台"><title lang="zh">財經快訊[普]</title><desc>《財經快訊[普]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228145500 +0800" stop="20261228150000 +0800" channel="明珠台"><title lang="zh">財經快訊[普]</title><desc lang="zh">《財經快訊[普]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261228150000 +0800" stop="20261228153500 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc>《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  <programme start="20261228150000 +0800" stop="20261228153500 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc lang="zh">《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
   </programme>
-  <programme start="20261228153500 +0800" stop="20261228154000 +0800" channel="明珠台"><title lang="zh">交易直播室[普]</title><desc>《交易直播室[普]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228153500 +0800" stop="20261228154000 +0800" channel="明珠台"><title lang="zh">交易直播室[普]</title><desc lang="zh">《交易直播室[普]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228154000 +0800" stop="20261228161500 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc>《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
+  <programme start="20261228154000 +0800" stop="20261228161500 +0800" channel="明珠台"><title lang="zh">金融行情[英]</title><desc lang="zh">《金融行情[英]》以财经资讯和商业观察为主要内容，围绕产业、市场与消费展开报道，服务观众经济生活。</desc>
   </programme>
-  <programme start="20261228161500 +0800" stop="20261228163000 +0800" channel="明珠台"><title lang="zh">普通話新聞報道[普]</title><desc>《普通話新聞報道[普]》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228161500 +0800" stop="20261228163000 +0800" channel="明珠台"><title lang="zh">普通話新聞報道[普]</title><desc lang="zh">《普通話新聞報道[普]》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228163000 +0800" stop="20261228170000 +0800" channel="明珠台"><title lang="zh">新造電視[英/粵]</title><desc>《新造電視[英/粵]》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228163000 +0800" stop="20261228170000 +0800" channel="明珠台"><title lang="zh">新造電視[英/粵]</title><desc lang="zh">《新造電視[英/粵]》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228170000 +0800" stop="20261228173000 +0800" channel="明珠台"><title lang="zh">芝麻街[英]</title>
   </programme>
-  <programme start="20261228173000 +0800" stop="20261228180000 +0800" channel="明珠台"><title lang="zh">銀河小先鋒[英]</title><desc>《銀河小先鋒[英]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228173000 +0800" stop="20261228180000 +0800" channel="明珠台"><title lang="zh">銀河小先鋒[英]</title><desc lang="zh">《銀河小先鋒[英]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261228180000 +0800" stop="20261228185000 +0800" channel="明珠台"><title lang="zh">笑笑小電影[英]</title><desc lang="zh">全新一季《笑笑小電影》開鑼，搞笑內容包括狗公園；糟糕警報；周日的懷舊周四；山羊影片；失手影片；且看今晚誰能贏得大獎金，是背景有胸圍、小孩誘惑零食偷吃者、抑或急跌撞倒柱。</desc>
   </programme>
-  <programme start="20261228185000 +0800" stop="20261228190000 +0800" channel="明珠台"><title lang="zh">世界真細小[英]</title><desc>《世界真細小[英]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228185000 +0800" stop="20261228190000 +0800" channel="明珠台"><title lang="zh">世界真細小[英]</title><desc lang="zh">《世界真細小[英]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261228190000 +0800" stop="20261228193000 +0800" channel="明珠台"><title lang="zh">進化奇蹟[英]</title><desc lang="zh">動物界的育兒方式莫測，從親力親為的爸爸，到用糞便餵幼兒的媽媽，本集探索動物為了讓幼兒生存而採取的奇特策略，非睡前講故事，大自然最佳父母打破常規，卻仍能養育出優秀後代。</desc>
   </programme>
   <programme start="20261228193000 +0800" stop="20261228195500 +0800" channel="明珠台"><title lang="zh">七點半新聞報道[英]</title><desc lang="zh">明珠台每日晚上七時半，以英語報道本地、兩岸及國際重要新聞，讓你洞悉各地大事。</desc>
   </programme>
-  <programme start="20261228195500 +0800" stop="20261228200000 +0800" channel="明珠台"><title lang="zh">天氣報告[英] 及 財經消息[英]</title><desc>《天氣報告[英] 及 財經消息[英]》是一档天气资讯节目，围绕气温、降水与灾害性天气展开播报，帮助观众合理安排日常出行。</desc>
+  <programme start="20261228195500 +0800" stop="20261228200000 +0800" channel="明珠台"><title lang="zh">天氣報告[英] 及 財經消息[英]</title><desc lang="zh">《天氣報告[英] 及 財經消息[英]》是一档天气资讯节目，围绕气温、降水与灾害性天气展开播报，帮助观众合理安排日常出行。</desc>
   </programme>
   <programme start="20261228200000 +0800" stop="20261228203000 +0800" channel="明珠台"><title lang="zh">中信銀行(國際)呈獻:2026財經大事回顧[英]</title><desc lang="zh">人工智能投資潮、中東緊張局勢，同時主導今年全球經濟走勢；美國重啟加息、中國「十五五」規劃正式開局，令經濟發展充滿挑戰；香港出口表現強勁、內部消費穩步改善，為今年本地經濟增長帶來動力。《2026財經大事回顧》會和大家重溫過去一年，本港和環球財經市場的重要事件。</desc>
   </programme>
   <programme start="20261228203000 +0800" stop="20261228213000 +0800" channel="明珠台"><title lang="zh">細味文明[英/粵]</title><desc lang="zh">在地中海的心臟地帶，西西里和突尼西亞之間，馬耳他群島以美景和文化傳統聞名。從懸崖至深淵，它充滿寶藏。世界遺產、生物多樣性保護區及世外桃源般的沙灘組成人間美景。馬耳他提供精采回憶、體驗和景致。</desc>
   </programme>
-  <programme start="20261228213000 +0800" stop="20261228232000 +0800" channel="明珠台"><title lang="zh">明珠930:戇豆先生[英/粵][PG]</title><desc>《明珠930:娛樂大亨[英][PG]》以综艺娱乐为主要内容，包含表演、互动与游戏等环节，为观众提供轻松的观看体验。</desc>
+  <programme start="20261228213000 +0800" stop="20261228232000 +0800" channel="明珠台"><title lang="zh">明珠930:戇豆先生[英/粵][PG]</title><desc lang="zh">《明珠930:娛樂大亨[英][PG]》以综艺娱乐为主要内容，包含表演、互动与游戏等环节，为观众提供轻松的观看体验。</desc>
   </programme>
-  <programme start="20261228232000 +0800" stop="20261228234000 +0800" channel="明珠台"><title lang="zh">晚間新聞[英]</title><desc>《晚間新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228232000 +0800" stop="20261228234000 +0800" channel="明珠台"><title lang="zh">晚間新聞[英]</title><desc lang="zh">《晚間新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
-  <programme start="20261228234000 +0800" stop="20261229001000 +0800" channel="明珠台"><title lang="zh">賽馬預測[英][馬會]</title><desc>《賽馬預測[粵][馬會]》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228234000 +0800" stop="20261229001000 +0800" channel="明珠台"><title lang="zh">賽馬預測[英][馬會]</title><desc lang="zh">《賽馬預測[粵][馬會]》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228003000 +0800" stop="20261228023000 +0800" channel="曼联电视频道"><title lang="zh">賽日直播: 電台評述 第24集 -曼聯 對 諾定咸森林[直播]</title><desc>《賽日直播: 電台評述 -水晶宮 對 曼聯[直播]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
@@ -26699,6 +26865,8 @@
   </programme>
   <programme start="20261228230000 +0800" stop="20261229000000 +0800" channel="爱尔达综合"><title lang="zh">嫁金釵(第2集)</title>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228001300 +0800" channel="爱．回家SUPER煲"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228001300 +0800" stop="20261228003500 +0800" channel="爱．回家SUPER煲"><title lang="zh">愛．回家之開心速遞 #2060</title><desc lang="zh">敢威收到死亡恐嚇信，命保安部加強保安，怎料他仍然遭人襲擊，幸得虹豆沙湯遠相救。敢威有意找沙湯遠當其私人保鏢，沙湯遠本已託栢菲婉拒敢威，樹仁卻着栢菲先不要回覆敢威，並希望設法勸服沙湯遠調職，卻不果。另一方面，沙湯遠發現樹仁極重視敢威的說話，對敢威唯命是從，遂決定調職，其實另有盤算……馬漢等眼看私人保鏢的「肥缺」落在沙湯遠身上，打算使計陷害他……</desc>
   </programme>
   <programme start="20261228003500 +0800" stop="20261228005800 +0800" channel="爱．回家SUPER煲"><title lang="zh">愛．回家之開心速遞 #2061</title><desc lang="zh">城安突然從吳旺達調職回來，稱會暫時留在香港工作；尚善等人大感驚喜，城安卻沒有透露回來的真正原因。另一方面，樹根等發現城安的種種怪異行為，加上瑞素提到城安曾找她占卜，求問何時才會遇到結婚對象；樹仁因此懷疑城安要遵照吳旺達的習俗，這次回來是打算尋找「獵物」，尚善卻不以為然。樹根、樹仁及後跟蹤城安，發現事態嚴重；樹仁提醒樹根不可輕舉妄動，應設法勸導城安……</desc>
@@ -28425,6 +28593,8 @@
   </programme>
   <programme start="20261228000001 +0800" stop="20261228073500 +0800" channel="盐城2"><title lang="zh">精彩视频</title><desc>《精彩视频》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228002000 +0800" channel="真情SUPER煲"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228002000 +0800" stop="20261228004100 +0800" channel="真情SUPER煲"><title lang="zh">真情 #767</title><desc lang="zh">山青回到家中，見雅文和阿貞正在吃飯，但見她們沒有擺放他那套碗筷，就問阿貞是否預留了飯餸給他，但阿貞沒有回應，而雅文則低聲告訴他白飯已經吃完，說罷就將手上的飯遞給他。阿貞不理山青有沒有吃飯，就匆匆收拾桌面。山青買了水果回來，打算遞給阿貞吃時，她竟沒有反應，自顧自的看電視。阿海等人在公司開會至夜深時分，阿海駕車送雅文回家。阿海回到家中，阿貴立即向他投訴找不到手信，阿海發現手信不見了，只好安撫她。本來阿貴有很多話想向阿海說，但見他太疲倦而沒有說出來。</desc>
   </programme>
   <programme start="20261228004100 +0800" stop="20261228010200 +0800" channel="真情SUPER煲"><title lang="zh">真情 #768</title><desc lang="zh">阿貴賴在狀上不肯起來，原來她在惱阿海不緊張自己。二人跟李家上下和媚姨到酒樓飲茶，席間，阿海說出自己要到大馬的消息，清華即時反應說公司有很多工作要做，沒有他不成。這時媚姨對阿海說他應以事業為重，並說阿新的情況沒有大礙，叫他專心留在香港工作。阿貴聽到後，心想自己的大計又泡湯了。雅文在舞會上重遇Gary，並知道他有了未婚妻。雅文強忍情緒跟他打招呼，阿海明白她的感受，跟Gary打招呼後就和雅文匆匆離去。在車廂裡，雅文痛哭流淚，阿海在旁安慰她。</desc>
@@ -28763,6 +28933,8 @@
   </programme>
   <programme start="20261228233900 +0800" stop="20261228235900 +0800" channel="空中英语教室"><title lang="zh">大家說英語-1228【普】</title><desc>《大家說英語》是一档科教文化类节目，介绍科学知识、历史文化或人文见闻，帮助观众拓展视野。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228004500 +0800" channel="粤语片台"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228022500 +0800" stop="20261228040500 +0800" channel="粤语片台"><title lang="zh">盲俠穿心劍大結局</title><desc lang="zh">（續上集）周念明與梁小英、張永隱居鄉下，並傳授二人武功。英、永行蹤暴露，清兵統領榮譽派兵追捕，永中毒鏢受傷，英、永跳崖逃生。英往採草藥時，卻遭譽擒獲。譽欲污辱英，明及時制止。後太平軍大勝譽軍，英獲救。</desc>
   </programme>
   <programme start="20261228040500 +0800" stop="20261228060000 +0800" channel="粤语片台"><title lang="zh">胡不歸</title><desc lang="zh">趙顰娘與文萍生夫妻恩愛，表兄妹方三郎與可卿分別暗戀兩人，更合謀誣陷顰染上肺癆，唆使生母趕顰離家，逼生娶卿。顰不欲生為難，遂詐死以絕生之愛念。生肝腸寸斷拒再娶，卿與郎良心發現將陰謀道出，顰與生終可團圓。</desc>
@@ -28847,6 +29019,8 @@
   </programme>
   <programme start="20261228233500 +0800" stop="20261229002500 +0800" channel="罪案侦缉"><title lang="zh">惡魔在身邊 第6季 兒童殺手 - 亞倫坎貝爾S6(9)(護)</title><desc>《惡魔在身邊 兒童殺手 - 馬修哈德曼S6(護)》以动画内容为主，面向少儿观众，通过角色故事和轻松情节提供娱乐与启蒙。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228002500 +0800" channel="美亚电影台"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228002500 +0800" stop="20261228020500 +0800" channel="美亚电影台"><title lang="zh">暴雨驕陽[粵/普]</title><desc lang="zh">主角張志榮,為了槍殺金少以替自己的同門兄弟報仇,而目睹一起娃娃車翻覆的事故,阿榮在危綽之時成功槍殺了金少,但也無能救到車中的女教師,阿榮深受女教師奮不顧身拯救幼童的情操所感動,因而下定決心洗心革面,金盆洗手.出獄後的阿榮嘗試應徵工作,但卻四處碰壁,直到他到一家私立中學去應徵教學組長才被校長錄用,原本的老師在受不了放牛班學生長期的惡作劇而辭職,阿榮理所當然的當上了正職老師,起初他經常遭到小傑一...</desc>
   </programme>
   <programme start="20261228020500 +0800" stop="20261228034500 +0800" channel="美亚电影台"><title lang="zh">禁忌遊戲之迷藏[普]</title><desc lang="zh">暗夜社是一個專門cos經典恐怖電影角色的cosplay社團,一次在郊區進行外拍作業後,社員們玩起捉迷藏的遊戲,不料因為眾人疏忽,負責捉人的成員李娜因為蒙上了眼睛而不慎跌進了一口枯井中,事發後,因為害怕和種種自私的原因眾人沒有及時搭救李娜而選擇了逃離...</desc>
@@ -28889,6 +29063,10 @@
   </programme>
   <programme start="20261228003000 +0800" stop="20261228013000 +0800" channel="翡翠台"><title lang="zh">Do姐有问题III</title><desc lang="zh">「Do姐」郑裕玲和农夫这对「最佳拍档」再度合体，派出周奕玮、邝洁楹、胡慧冲等搜罗世界各地的奇闻趣事作问题，考验两组嘉宾的智慧。</desc>
   </programme>
+  <programme start="20261228003000 +0800" stop="20261228003500 +0800" channel="翡翠台"><title lang="zh">Do姐有问题III</title><desc lang="zh">「Do姐」郑裕玲和农夫这对「最佳拍档」再度合体，派出周奕玮、邝洁楹、胡慧冲等搜罗世界各地的奇闻趣事作问题，考验两组嘉宾的智慧。</desc>
+  </programme>
+  <programme start="20261228011000 +0800" stop="20261228013000 +0800" channel="翡翠台"><title lang="zh">Do姐有问题III</title><desc lang="zh">「Do姐」郑裕玲和农夫这对「最佳拍档」再度合体，派出周奕玮、邝洁楹、胡慧冲等搜罗世界各地的奇闻趣事作问题，考验两组嘉宾的智慧。</desc>
+  </programme>
   <programme start="20261228013000 +0800" stop="20261228015500 +0800" channel="翡翠台"><title lang="zh">櫻桃小丸子[粵/日]</title><desc lang="zh">濱治懷念爺爺親手搗年糕，邀請他參加花輪家派對，後者卻因體力衰退失去信心，幸而最終在眾人鼓勵下重拾活力。小丸子為年初一發好夢嘗試各種方法卻處處碰壁，最後與小玉共度除夕，期待美好新一年。</desc>
   </programme>
   <programme start="20261228015500 +0800" stop="20261228020000 +0800" channel="翡翠台"><title lang="zh">好嘢港多啲[粵]</title><desc lang="zh">香港特區政府帶領各個部門及單位，適時推出不同的政策措施，為本港市民、到訪旅客、來自外地的投資者提供便捷服務。香港這麼好，當然要多說一些讓大家知道。《好嘢港多啲》以輕鬆有趣的拍攝手法，配合陳豪、高海寧、張振朗、劉佩玥、周嘉洛、羅子溢、馬國明、陳懿德、陳展鵬、劉穎鏇等一眾星級藝員，透過不同角色、形象，生動地表達香港的各樣美好和優勢。</desc>
@@ -28901,6 +29079,8 @@
   </programme>
   <programme start="20261228030000 +0800" stop="20261228033000 +0800" channel="翡翠台"><title lang="zh">弊家伙! 有嘢唔见咗！</title><desc lang="zh">AI功能越来越强大，如果画面中的关键细节被AI悄然抹走，大家是可凭记忆找回缺失的部分，还是集体陷入「脑雾」状态？陈展鹏率领甄敏芳、林智乐，一起主持问答游戏节目《弊家伙！有嘢唔见咗！》，每集邀请两队星级艺人斗智较量，争夺奖金。</desc>
   </programme>
+  <programme start="20261228030000 +0800" stop="20261228035500 +0800" channel="翡翠台"><title lang="zh">中信銀行(國際)呈獻：2026香港大事回顧[粵] 及 方便營商「智」有計[粵]</title><desc lang="zh">2026年，政府公布首份五年規劃，包括加快北部都會區建設等，同時本港經濟數據明顯改善，全年經濟增長預測上調至百分之4.8。本港今年多項工程被揭發質素有問題，而獨立委員會就去年宏福苑五級火提交的報告，就揭示維修工程、部門監管等種種缺失，當局推出改革措施，房屋局局長亦問責請辭。政府一直強調會提升管治能力，但強制巴士乘客戴安全帶、狗隻入食肆等多項政策，推行過程都引起坊間爭議。我們如何走過這一年？</desc>
+  </programme>
   <programme start="20261228033000 +0800" stop="20261228035500 +0800" channel="翡翠台"><title lang="zh">一周星星</title><desc lang="zh">访谈节目《一周星星》，每集邀请星级艺人、界别名人，与区永权、许文轩、王镇泉等娱乐主播，分享新近工作企划，谈论电影、电视、演唱会相关的特别话题，尤其是网民与圈中朋友关心热议的人和事！</desc>
   </programme>
   <programme start="20261228035500 +0800" stop="20261228040000 +0800" channel="翡翠台"><title lang="zh">警聲百二秒 IV[粵]</title><desc lang="zh">《警聲百二秒 IV》引領觀眾「上天下海」、甚至「穿梭過去未來」，並繼續以輕鬆有趣的系列表達方式，讓市民接收豐富的警隊資訊，說好香港警察故事。</desc>
@@ -28912,6 +29092,8 @@
   <programme start="20261228043000 +0800" stop="20261228050000 +0800" channel="翡翠台"><title lang="zh">2026国际大事回顾</title><desc lang="zh">翡翠台为您播放香港无线电视自制节目，包括新闻、剧集、综艺及资讯节目等。</desc>
   </programme>
   <programme start="20261228050000 +0800" stop="20261228060000 +0800" channel="翡翠台"><title lang="zh">流行经典50年</title><desc lang="zh">中外乐坛历年来诞生无数金曲，不论甚么年代的作品，皆各有知音人。《流行经典50年》邀请原唱人或实力歌手，再次演绎这些流行一时，兼且跨越多代的经典，为乐迷带来高质素的音乐享受。</desc>
+  </programme>
+  <programme start="20261228050000 +0800" stop="20261228053000 +0800" channel="翡翠台"><title lang="zh">流行经典50年</title><desc lang="zh">中外乐坛历年来诞生无数金曲，不论甚么年代的作品，皆各有知音人。《流行经典50年》邀请原唱人或实力歌手，再次演绎这些流行一时，兼且跨越多代的经典，为乐迷带来高质素的音乐享受。</desc>
   </programme>
   <programme start="20261228060000 +0800" stop="20261228063000 +0800" channel="翡翠台"><title lang="zh">2026财经大事回顾</title><desc lang="zh">翡翠台为您播放香港无线电视自制节目，包括新闻、剧集、综艺及资讯节目等。</desc>
   </programme>
@@ -28927,9 +29109,15 @@
   </programme>
   <programme start="20261228080000 +0800" stop="20261228090000 +0800" channel="翡翠台"><title lang="zh">难兄难弟 第20集</title><desc lang="zh">一部由六十年代横跨至九十年代的时装轻喜剧，让你重温电影圈当年红极一时的两生两旦之风采，掀起一片怀旧热潮！</desc>
   </programme>
+  <programme start="20261228080000 +0800" stop="20261228081000 +0800" channel="翡翠台"><title lang="zh">难兄难弟 第20集</title><desc lang="zh">一部由六十年代横跨至九十年代的时装轻喜剧，让你重温电影圈当年红极一时的两生两旦之风采，掀起一片怀旧热潮！</desc>
+  </programme>
+  <programme start="20261228083500 +0800" stop="20261228091000 +0800" channel="翡翠台"><title lang="zh">寵你一世[粵]</title><desc lang="zh">為給愛犬炮製驚喜，姚子羚巧製「狗」大簋。回想昔日被愛犬咬傷臉部，子羚重新審視人寵關係，學懂陪伴的重要。子羚還當動物義工，清潔狗舍、照料狗隻，為毛孩送暖！狗狗暢遊主題公園，與海豹、海象初碰面，再到酒店「宅度假」，份外興奮！另一嘉賓關楓馨偕毛孩玩餐飽，也提到飼養過十七隻狗。主持戴祖儀為愛犬安排極尚享受，暢泳後歎牛奶水療、香薰按摩，好梳乎！貓貓世界「不知道錯」，可怎樣調教？主持游嘉欣另往大澳幸會貓店長。</desc>
+  </programme>
   <programme start="20261228090000 +0800" stop="20261228093000 +0800" channel="翡翠台"><title lang="zh">爱．回家之三代同糖 第98集</title><desc lang="zh">公关女皇唐万里(吴若希饰)独力照顾Gen Z女儿唐芯(李茵彤饰)，控制欲极强。</desc>
   </programme>
   <programme start="20261228093000 +0800" stop="20261228100000 +0800" channel="翡翠台"><title lang="zh">Hands Up (281226)</title><desc lang="zh">全新儿童节目《Hands Up》鼓励小朋友勇于发问，表达自我，向目标进发！</desc>
+  </programme>
+  <programme start="20261228094000 +0800" stop="20261228101000 +0800" channel="翡翠台"><title lang="zh">新派煮意[粵]</title><desc lang="zh">陳國強師傅精選出簡單易學的「西湖牛肉羹」、「酸辣湯」和「太極黃魚羹」，與林希靈一同示範。要將上海名菜「酸辣湯」的美味發揮到極致，就要注意酸和辣的「黃金比例」。陳師傅放棄常用的鎮江醋和浙醋，改用荔枝醋，有何原因？薺菜是上海常見蔬菜，師傅把它配上黃魚和豆腐等食材，煮出富有道地風味的黃魚羹。原來有種蔬菜絕不可與豆腐一同烹調，否則會造成胃部不適，陳師傅詳細解說。</desc>
   </programme>
   <programme start="20261228100000 +0800" stop="20261228103000 +0800" channel="翡翠台"><title lang="zh">夫妻肺片2</title><desc lang="zh">《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！</desc>
   </programme>
@@ -28943,7 +29131,13 @@
   </programme>
   <programme start="20261228125500 +0800" stop="20261228132000 +0800" channel="翡翠台"><title lang="zh">Hands Up</title><desc lang="zh">全新儿童节目《Hands Up》鼓励小朋友勇于发问，表达自我，向目标进发！</desc>
   </programme>
+  <programme start="20261228125500 +0800" stop="20261228130000 +0800" channel="翡翠台"><title lang="zh">Hands Up</title><desc lang="zh">全新儿童节目《Hands Up》鼓励小朋友勇于发问，表达自我，向目标进发！</desc>
+  </programme>
+  <programme start="20261228130000 +0800" stop="20261228133000 +0800" channel="翡翠台"><title lang="zh">尋找家香情[粵]</title><desc lang="zh">來自馬來西亞的Gin Lee李幸倪，機緣下到港參加歌唱選秀比賽的踢館賽，還決定留下發展，並選擇演唱廣東歌，背後亦與馬國的人口族群有關。Gin在港灌錄的第一首歌由郭偉亮監製，最令偉亮驚訝的是，她可於三個月內學好廣東話？這種堅毅令偉亮佩服，更在Gin的艱難時期伸出援手。Gin喜愛香港的美食、山水及交通配套，逾十年來已孕育一份「家香情」，並希望為本地樂壇繼續貢獻，藉她在港的「冒險」經歷以鼓勵更多身邊人。</desc>
+  </programme>
   <programme start="20261228132000 +0800" stop="20261228140500 +0800" channel="翡翠台"><title lang="zh">流行都市 (281226)</title><desc lang="zh">《流行都市》为观众介绍时令产品、健康养生、健体运动、护肤化妆、时尚服饰、婴幼儿护理、育儿知识、城中美食、饲养宠物等潮流信息，内容包罗万有！主持们亲身体验、示范或测试之外，还会邀请嘉宾带来相关专业知识。</desc>
+  </programme>
+  <programme start="20261228133000 +0800" stop="20261228140000 +0800" channel="翡翠台"><title lang="zh">尋找家香情[粵]</title><desc lang="zh">Nima King十多歲在澳洲初接觸詠春文化，見識香港詠春大師徐尚田的厲害後，決心跟隨徐師傅來港學藝，成為葉問的徒孫，從此改寫一生。徐師傅的兒子、一眾學生，又怎樣評價這位外籍詠春導師？Nima跟來自內地的網紅太太育有一子一女，並決定紮根香港，有甚麼原因？Nima已居港十六年，自言仍未能掌握廣東話，出於本港文化融合的環境！除了開辦詠春學校教授學生，Nima還致力藉着科技宣揚這個傳統文化，詳情如何？</desc>
   </programme>
   <programme start="20261228140500 +0800" stop="20261228143000 +0800" channel="翡翠台"><title lang="zh">爱．回家之三代同糖 第98集</title><desc lang="zh">公关女皇唐万里(吴若希饰)独力照顾Gen Z女儿唐芯(李茵彤饰)，控制欲极强。</desc>
   </programme>
@@ -28953,19 +29147,35 @@
   </programme>
   <programme start="20261228160000 +0800" stop="20261228163000 +0800" channel="翡翠台"><title lang="zh">美食新闻报道 (281226)</title><desc lang="zh">香港汇聚环球美食，特色佳肴、贴地料理受到识饮识食之人的密切关注！黄婉曼、蔡雪莹、倪嘉雯、黄嘉雯、廖慧仪、伍倩彤等美食主播、主持，紧贴最新饮食情报与优惠，深入了解滋味背后的故事。</desc>
   </programme>
+  <programme start="20261228161000 +0800" stop="20261228164000 +0800" channel="翡翠台"><title lang="zh">香港早晨[粵] 及 交通消息[粵]</title><desc>《香港早晨[粵] 及 交通消息[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
   <programme start="20261228163000 +0800" stop="20261228170000 +0800" channel="翡翠台"><title lang="zh">欧洲铁骑游 (281226)</title><desc lang="zh">林子博、卫志豪参与大型铁骑欧游，由德国慕尼黑出发，围绕阿尔卑斯山一圈，途经五国逾二千公里路程。他们先到汽车博物馆热身，经典车款逐一睇。</desc>
+  </programme>
+  <programme start="20261228164000 +0800" stop="20261228165500 +0800" channel="翡翠台"><title lang="zh">香港早晨[粵]</title><desc>《香港早晨》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  </programme>
+  <programme start="20261228165500 +0800" stop="20261228170000 +0800" channel="翡翠台"><title lang="zh">方德證券獨家呈現:交易先機[粵]</title><desc>《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
   <programme start="20261228170000 +0800" stop="20261228173000 +0800" channel="翡翠台"><title lang="zh">兄弟帮 (281226)</title><desc lang="zh">《兄弟帮》是由一班「好兄弟」林盛斌、梁竞徽、王梓轩、范振锋及陈国峰主持的年青人清谈节目，每集邀请歌手、艺人或不同界别人士作嘉宾，进行轻松访谈，带来时下社会热话、流行文化、潮流玩意等多元化内容。</desc>
   </programme>
   <programme start="20261228173000 +0800" stop="20261228183000 +0800" channel="翡翠台"><title lang="zh">他们的奇妙时光 第16集</title><desc lang="zh">一次普通内测，科技宅女设计师宋灵灵因意外被自己设计的游戏角色刑天控制意识，刑天因甲方萧然在内测中无意造成的“杀妻之仇”屡屡趁宋灵灵睡着时控制她的身体准备复仇，宋灵灵为此困扰。</desc>
   </programme>
+  <programme start="20261228173000 +0800" stop="20261228175000 +0800" channel="翡翠台"><title lang="zh">他们的奇妙时光 第16集</title><desc lang="zh">一次普通内测，科技宅女设计师宋灵灵因意外被自己设计的游戏角色刑天控制意识，刑天因甲方萧然在内测中无意造成的“杀妻之仇”屡屡趁宋灵灵睡着时控制她的身体准备复仇，宋灵灵为此困扰。</desc>
+  </programme>
+  <programme start="20261228180000 +0800" stop="20261228180500 +0800" channel="翡翠台"><title lang="zh">勁歌推介[粵]</title><desc>《勁歌推介[粵]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228183000 +0800" stop="20261228193500 +0800" channel="翡翠台"><title lang="zh">六点半新闻报导&amp; 世界观 &amp; 今日知多D (281226)</title><desc lang="zh">翡翠台每日下午六点半，报导本地、两岸及国际重要新闻。</desc>
+  </programme>
+  <programme start="20261228183000 +0800" stop="20261228191500 +0800" channel="翡翠台"><title lang="zh">六点半新闻报导&amp; 世界观 &amp; 今日知多D (281226)</title><desc lang="zh">翡翠台每日下午六点半，报导本地、两岸及国际重要新闻。</desc>
+  </programme>
+  <programme start="20261228193000 +0800" stop="20261228193500 +0800" channel="翡翠台"><title lang="zh">六点半新闻报导&amp; 世界观 &amp; 今日知多D (281226)</title><desc lang="zh">翡翠台每日下午六点半，报导本地、两岸及国际重要新闻。</desc>
   </programme>
   <programme start="20261228193500 +0800" stop="20261228200000 +0800" channel="翡翠台"><title lang="zh">东张西望 (281226)</title><desc lang="zh">《东张西望》星期一至日，紧贴追踪社会大事、趣闻逸事，并报导娱乐圈最新动态、艺人消息，以及剧集宣传和花絮。</desc>
   </programme>
   <programme start="20261228200000 +0800" stop="20261228203000 +0800" channel="翡翠台"><title lang="zh">爱．回家之三代同糖 第99集</title><desc lang="zh">公关女皇唐万里(吴若希饰)独力照顾Gen Z女儿唐芯(李茵彤饰)，控制欲极强。</desc>
   </programme>
   <programme start="20261228203000 +0800" stop="20261228213000 +0800" channel="翡翠台"><title lang="zh">警是个大佬 第11集</title><desc lang="zh">社团大佬高天(林盛斌饰)遭伏击重伤昏迷，灵魂意外附身于交通警许家佑(罗子溢饰)。家佑辗转成为卧底潜入社团，黑白双雄为调查高天遇袭秘密、保护高天之女高方廷(王敏奕饰)而合作，未料方廷对家佑萌生爱意……</desc>
+  </programme>
+  <programme start="20261228210000 +0800" stop="20261228212000 +0800" channel="翡翠台"><title lang="zh">午間新聞[粵]</title><desc>《午間新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
   <programme start="20261228213000 +0800" stop="20261228223000 +0800" channel="翡翠台"><title lang="zh">金色 第7集</title><desc lang="zh">翡翠台为您播放香港无线电视自制节目，包括新闻、剧集、综艺及资讯节目等。</desc>
   </programme>
@@ -28975,7 +29185,11 @@
   </programme>
   <programme start="20261228231500 +0800" stop="20261228235000 +0800" channel="翡翠台"><title lang="zh">晚间新闻 (281226)</title><desc lang="zh">报导香港、两岸、国际重要新闻以及体育消息，让你洞悉各地大事及体坛动向</desc>
   </programme>
+  <programme start="20261228231500 +0800" stop="20261228234500 +0800" channel="翡翠台"><title lang="zh">晚间新闻 (281226)</title><desc lang="zh">报导香港、两岸、国际重要新闻以及体育消息，让你洞悉各地大事及体坛动向</desc>
+  </programme>
   <programme start="20261228235000 +0800" stop="20261229000000 +0800" channel="翡翠台"><title lang="zh">世界观 (281226)</title><desc lang="zh">由资深新闻工作者负责的《世界观》，带你用世界观、观世界，更阔更广看新闻、长知识。</desc>
+  </programme>
+  <programme start="20261228000000 +0800" stop="20261228003500 +0800" channel="翡翠台(新加坡)"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228003500 +0800" stop="20261228011000 +0800" channel="翡翠台(新加坡)"><title lang="zh">寵你一世[粵]</title><desc lang="zh">為給愛犬炮製驚喜，姚子羚巧製「狗」大簋。回想昔日被愛犬咬傷臉部，子羚重新審視人寵關係，學懂陪伴的重要。子羚還當動物義工，清潔狗舍、照料狗隻，為毛孩送暖！狗狗暢遊主題公園，與海豹、海象初碰面，再到酒店「宅度假」，份外興奮！另一嘉賓關楓馨偕毛孩玩餐飽，也提到飼養過十七隻狗。主持戴祖儀為愛犬安排極尚享受，暢泳後歎牛奶水療、香薰按摩，好梳乎！貓貓世界「不知道錯」，可怎樣調教？主持游嘉欣另往大澳幸會貓店長。</desc>
   </programme>
@@ -28997,29 +29211,29 @@
   </programme>
   <programme start="20261228053000 +0800" stop="20261228060000 +0800" channel="翡翠台(新加坡)"><title lang="zh">尋找家香情[粵]</title><desc lang="zh">Nima King十多歲在澳洲初接觸詠春文化，見識香港詠春大師徐尚田的厲害後，決心跟隨徐師傅來港學藝，成為葉問的徒孫，從此改寫一生。徐師傅的兒子、一眾學生，又怎樣評價這位外籍詠春導師？Nima跟來自內地的網紅太太育有一子一女，並決定紮根香港，有甚麼原因？Nima已居港十六年，自言仍未能掌握廣東話，出於本港文化融合的環境！除了開辦詠春學校教授學生，Nima還致力藉着科技宣揚這個傳統文化，詳情如何？</desc>
   </programme>
-  <programme start="20261228060000 +0800" stop="20261228074000 +0800" channel="翡翠台(新加坡)"><title lang="zh">香港早晨[粵] 及 交通消息[粵]</title><desc>《香港早晨[粵] 及 交通消息[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228060000 +0800" stop="20261228074000 +0800" channel="翡翠台(新加坡)"><title lang="zh">香港早晨[粵] 及 交通消息[粵]</title><desc lang="zh">《香港早晨[粵] 及 交通消息[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261228074000 +0800" stop="20261228081000 +0800" channel="翡翠台(新加坡)"><title lang="zh">香港早晨[粵] 及 交通消息[粵]</title><desc>《香港早晨[粵] 及 交通消息[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228074000 +0800" stop="20261228081000 +0800" channel="翡翠台(新加坡)"><title lang="zh">香港早晨[粵] 及 交通消息[粵]</title><desc lang="zh">《香港早晨[粵] 及 交通消息[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261228081000 +0800" stop="20261228084000 +0800" channel="翡翠台(新加坡)"><title lang="zh">香港早晨[粵] 及 交通消息[粵]</title><desc>《香港早晨[粵] 及 交通消息[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228081000 +0800" stop="20261228084000 +0800" channel="翡翠台(新加坡)"><title lang="zh">香港早晨[粵] 及 交通消息[粵]</title><desc lang="zh">《香港早晨[粵] 及 交通消息[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
-  <programme start="20261228084000 +0800" stop="20261228085500 +0800" channel="翡翠台(新加坡)"><title lang="zh">香港早晨[粵]</title><desc>《香港早晨》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
+  <programme start="20261228084000 +0800" stop="20261228085500 +0800" channel="翡翠台(新加坡)"><title lang="zh">香港早晨[粵]</title><desc lang="zh">《香港早晨》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
-  <programme start="20261228085500 +0800" stop="20261228090000 +0800" channel="翡翠台(新加坡)"><title lang="zh">方德證券獨家呈現:交易先機[粵]</title><desc>《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228085500 +0800" stop="20261228090000 +0800" channel="翡翠台(新加坡)"><title lang="zh">方德證券獨家呈現:交易先機[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228100000 +0800" channel="翡翠台(新加坡)"><title lang="zh">方德證券獨家呈現:交易現場[粵]</title><desc>《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228090000 +0800" stop="20261228100000 +0800" channel="翡翠台(新加坡)"><title lang="zh">方德證券獨家呈現:交易現場[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
-  <programme start="20261228100000 +0800" stop="20261228100500 +0800" channel="翡翠台(新加坡)"><title lang="zh">勁歌推介[粵]</title><desc>《勁歌推介[粵]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228100000 +0800" stop="20261228100500 +0800" channel="翡翠台(新加坡)"><title lang="zh">勁歌推介[粵]</title><desc lang="zh">《勁歌推介[粵]》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
   <programme start="20261228100500 +0800" stop="20261228104000 +0800" channel="翡翠台(新加坡)"><title lang="zh">依家有喜#17[粵]</title><desc lang="zh">齊芯送回祥劍的身體檢查報告，但齊芯一再婉拒約會。祥劍出現，訴說自己如何照顧齊芯與嘉嚴。甘保提議祥劍在嘉嚴面前顯示本事，祥劍表示強項是游泳。祥劍再隨齊芯與嘉嚴到老人中心當義工，豈料祥劍令老人家心臟病發。</desc>
   </programme>
   <programme start="20261228104000 +0800" stop="20261228114000 +0800" channel="翡翠台(新加坡)"><title lang="zh">慶餘年2#5[粵/普][PG]</title><desc lang="zh">范閑向慶帝參長公主與二皇子走私一事，慶帝卻不予嚴查。及後范閑從太子口中得知史家鎮被二皇子燒盡，更是怒不可遏，怎料真正屠鎮的人是太子。陳萍萍勸范閑執掌一處，培養麾下。為保住范思轍，范閑決定把他送往北齊。</desc>
   </programme>
-  <programme start="20261228114000 +0800" stop="20261228121500 +0800" channel="翡翠台(新加坡)"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 潮流生活誌之港劇實景潮聖攻略[粵]</title><desc>《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
+  <programme start="20261228114000 +0800" stop="20261228121500 +0800" channel="翡翠台(新加坡)"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 潮流生活誌之港劇實景潮聖攻略[粵]</title><desc lang="zh">《方德證券獨家呈現:交易先機[粵]》是一档财经节目，介绍经济动态、投资理财与商业案例，帮助观众了解市场变化。</desc>
   </programme>
   <programme start="20261228121500 +0800" stop="20261228130000 +0800" channel="翡翠台(新加坡)"><title lang="zh">暖DD‧食平D[粵]</title><desc lang="zh">肥媽為響應Green Monday，特意加入「黑虎掌黑豆素湯」及「素煙肉豆腐卷」兩道素食，為大家「清清」腸胃，並同時奉上蛋白質豐富的「酸菜牙帶魚」及「日泰混合咖喱雞」，至於將雞肉煎成焦糖色又有何竅門？</desc>
   </programme>
-  <programme start="20261228130000 +0800" stop="20261228132000 +0800" channel="翡翠台(新加坡)"><title lang="zh">午間新聞[粵]</title><desc>《午間新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
+  <programme start="20261228130000 +0800" stop="20261228132000 +0800" channel="翡翠台(新加坡)"><title lang="zh">午間新聞[粵]</title><desc lang="zh">《午間新聞》是一档新闻资讯类节目，聚焦本地及国内外时事动态，以简明报道和现场连线等方式传递最新消息。</desc>
   </programme>
   <programme start="20261228132000 +0800" stop="20261228141000 +0800" channel="翡翠台(新加坡)"><title lang="zh">流行都市[粵]</title><desc lang="zh">本港平均每日有近22宗心臟驟停個案，如及時使用自動體外心臟去顫器(AED機)，便可把握黃金急救時間。急症科醫生細說如何推廣急救知識、在公眾場所找到AED機，更帶來「A、C、C、D」急救口訣，教大家在關鍵時刻冷靜救人。99歲粵劇音樂大師朱慶祥師傅，縱橫梨園逾80載，曾與任劍輝、林家聲等名家合作。他偕高徒煒唐作客，暢談昔日演出點滴，並寄語後輩要勤於自我檢討。「睇餸食飯」，陳國賓示範「胡椒蘿蔔腩排煲」。</desc>
   </programme>
@@ -29027,7 +29241,7 @@
   </programme>
   <programme start="20261228145000 +0800" stop="20261228155000 +0800" channel="翡翠台(新加坡)"><title lang="zh">果欄中的江湖大嫂#3[粵][PG]</title><desc lang="zh">友財成功找到和豐欄的業權文件，交到樂怡手上。夢露向大堅開價300萬轉售業權，大堅反而交出部份位置讓她經營，看扁她兩星期便敗走。夢露為和豐欄舉辦盛大開張儀式，連區議員柯振北亦到場支持，可是馮寶與樂怡的爭執慘令全區大停電，耀棠要雙方各負責一半損失。光叔被追債，樂怡情急下施計令馮寶現身求救，結果馮寶被揍一身。夢露用新穎方法招倈生意並收買人心，影響其他欄主，但大家一見到夢露的可憐模樣便不忍心斥責。</desc>
   </programme>
-  <programme start="20261228155000 +0800" stop="20261228162000 +0800" channel="翡翠台(新加坡)"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 方德證券獨家呈現:交易先機[粵]</title><desc>《方德證券獨家呈現:交易現場[粵] 及 方德證券…》是一档财经商业类节目，关注市场动态、消费趋势与企业经营话题，提供经济生活参考信息。</desc>
+  <programme start="20261228155000 +0800" stop="20261228162000 +0800" channel="翡翠台(新加坡)"><title lang="zh">方德證券獨家呈現:交易現場[粵] 及 方德證券獨家呈現:交易先機[粵]</title><desc lang="zh">《方德證券獨家呈現:交易現場[粵] 及 方德證券…》是一档财经商业类节目，关注市场动态、消费趋势与企业经营话题，提供经济生活参考信息。</desc>
   </programme>
   <programme start="20261228162000 +0800" stop="20261228165000 +0800" channel="翡翠台(新加坡)"><title lang="zh">櫻桃小丸子[粵/日]</title><desc lang="zh">秋天來到，小丸子打算過一個「藝術之秋」，於是去圖書室看美術相關書藉，並且與爺爺一起作畫。高丸太太送來一瓶黑豆，但瓶蓋鎖緊無法扭開，小丸子一家各出主意都不成功，最終要爸爸強行鑿洞。</desc>
   </programme>
@@ -29039,17 +29253,17 @@
   </programme>
   <programme start="20261228180000 +0800" stop="20261228182500 +0800" channel="翡翠台(新加坡)"><title lang="zh">利嘉閣地產45 周年真盤源特約：今日有樓睇[粵] 及 潮流生活誌之港劇實景潮聖攻略[粵]</title><desc lang="zh">中九龍繞道全線通車，改善九龍東交通，藍田一帶二手樓價，有沒有受惠？投資潛力如何？</desc>
   </programme>
-  <programme start="20261228182500 +0800" stop="20261228183000 +0800" channel="翡翠台(新加坡)"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  <programme start="20261228182500 +0800" stop="20261228183000 +0800" channel="翡翠台(新加坡)"><title lang="zh">新聞檔案[粵]</title><desc lang="zh">《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
   </programme>
   <programme start="20261228183000 +0800" stop="20261228191500 +0800" channel="翡翠台(新加坡)"><title lang="zh">六點半新聞報道[粵]</title><desc lang="zh">翡翠台每日下午六點半，報道本地、兩岸及國際重要新聞。</desc>
   </programme>
-  <programme start="20261228191500 +0800" stop="20261228192000 +0800" channel="翡翠台(新加坡)"><title lang="zh">世界觀[粵]</title><desc>《世界觀[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228191500 +0800" stop="20261228192000 +0800" channel="翡翠台(新加坡)"><title lang="zh">世界觀[粵]</title><desc lang="zh">《世界觀[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261228192000 +0800" stop="20261228192500 +0800" channel="翡翠台(新加坡)"><title lang="zh">農本方感冒沖劑呈獻:天氣報告[粵]</title>
   </programme>
   <programme start="20261228192500 +0800" stop="20261228193000 +0800" channel="翡翠台(新加坡)"><title lang="zh">有理說得清[粵]</title><desc lang="zh">兩位時事評論員屈穎妍、楊立門，同觀眾論盡天下事、國家事、香港事；大事小事，開門見山、言無不盡，《有理說得清》！</desc>
   </programme>
-  <programme start="20261228193000 +0800" stop="20261228200000 +0800" channel="翡翠台(新加坡)"><title lang="zh">富途證券特約:富途講美股[粵] 及 東張西望[粵]</title><desc>《富途證券特約:富途講美股[粵] 及 東張西望[…》是一档财经商业类节目，关注市场动态、消费趋势与企业经营话题，提供经济生活参考信息。</desc>
+  <programme start="20261228193000 +0800" stop="20261228200000 +0800" channel="翡翠台(新加坡)"><title lang="zh">富途證券特約:富途講美股[粵] 及 東張西望[粵]</title><desc lang="zh">《富途證券特約:富途講美股[粵] 及 東張西望[…》是一档财经商业类节目，关注市场动态、消费趋势与企业经营话题，提供经济生活参考信息。</desc>
   </programme>
   <programme start="20261228200000 +0800" stop="20261228203000 +0800" channel="翡翠台(新加坡)"><title lang="zh">黃道益活絡油呈獻：愛．回家之三代同糖#99[粵]</title><desc lang="zh">朱基藉口感冒戴口罩，更以臭豆腐掩蓋口腔怪味。龔喜察覺有異，與嘉冰等揭發朱基因怕看牙醫拒絕治療蛀牙。朱基牙痛難當，甚至無法進食，圓圓替他預約牙醫，更以不再與他說話相逼，原來是龔喜向圓圓透露朱基有創傷後遺症……朱基擔心拔牙危及性命，竟寫遺書給圓圓，並向嘉驄託孤，朱基到了診所仍企圖逃走，圓圓出招留住他，並設法助他克服恐懼。朱基拔牙後仍想方設法博取圓圓關心照顧；另一邊廂，龔喜原來隱瞞了朱基怕看牙醫的真相。</desc>
   </programme>
@@ -29063,7 +29277,7 @@
   </programme>
   <programme start="20261228231500 +0800" stop="20261228234500 +0800" channel="翡翠台(新加坡)"><title lang="zh">晚間新聞[粵]</title><desc lang="zh">報道本地、兩岸、國際重要新聞以及體育消息，讓你洞悉各地大事及體壇動向。</desc>
   </programme>
-  <programme start="20261228234500 +0800" stop="20261228235000 +0800" channel="翡翠台(新加坡)"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  <programme start="20261228234500 +0800" stop="20261228235000 +0800" channel="翡翠台(新加坡)"><title lang="zh">新聞檔案[粵]</title><desc lang="zh">《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
   </programme>
   <programme start="20261228235000 +0800" stop="20261228235500 +0800" channel="翡翠台(新加坡)"><title lang="zh">農本方感冒沖劑呈獻:天氣報告[粵] 及 潮流生活誌之港劇實景潮聖攻略[粵]</title>
   </programme>
@@ -32893,6 +33107,8 @@
   </programme>
   <programme start="20261228235400 +0800" stop="20261229000000 +0800" channel="黄石都市"><title lang="zh">网罗天下</title><desc>《网罗天下》以新闻资讯为主要内容，通过消息播报、现场采访与背景介绍，呈现当日值得关注的事件与话题。</desc>
   </programme>
+  <programme start="20261228000000 +0800" stop="20261228002000 +0800" channel="黄金华剧"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
   <programme start="20261228002000 +0800" stop="20261228011000 +0800" channel="黄金华剧"><title lang="zh">夜空中最閃亮的星星 #20 [普]</title><desc lang="zh">“星空娛樂”是中國頂尖的娛樂公司。老闆陳天浩與杜婉晴曾經是恩愛夫妻，因為對公司經營理念的不同，陷入婚姻危機。熱愛音樂的楊真真進入“星空娛樂”工作，成為當紅歌手鄭柏旭的助理。鄭柏旭是一名偶像派歌手...</desc>
   </programme>
   <programme start="20261228011000 +0800" stop="20261228020000 +0800" channel="黄金华剧"><title lang="zh">你安全嗎? #21 [普]</title><desc lang="zh">游走在網絡世界的“三劍客”秦淮、周游和陳默，雖然性格迥異，但都秉持“科技向善”的初心，他们恪守正義底線、協助公安部門打擊犯罪。三人聯手在一次又一次的和互聯網不法團夥對抗...不斷收穫成長！</desc>
@@ -33437,7 +33653,9 @@
   </programme>
   <programme start="20261228220000 +0800" stop="20261229000000 +0800" channel="龙华戏剧"><title lang="zh">千古玦塵(1-2)(普)</title>
   </programme>
-  <programme start="20261228003500 +0800" stop="20261228021500 +0800" channel="龙华洋片"><title lang="zh">魔女神兵(輔12)</title><desc>《魔女神兵(輔12)》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  <programme start="20261228000000 +0800" stop="20261228003500 +0800" channel="龙华洋片"><title lang="zh">精彩节目</title><desc>《精彩节目》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261228003500 +0800" stop="20261228021500 +0800" channel="龙华洋片"><title lang="zh">魔女神兵(輔12)</title><desc lang="zh">《魔女神兵(輔12)》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
   </programme>
   <programme start="20261228021500 +0800" stop="20261228035000 +0800" channel="龙华洋片"><title lang="zh">特戰猛將(輔12)</title>
   </programme>
@@ -33447,7 +33665,7 @@
   </programme>
   <programme start="20261228070000 +0800" stop="20261228090000 +0800" channel="龙华洋片"><title lang="zh">畫出我們的標誌(護)</title>
   </programme>
-  <programme start="20261228090000 +0800" stop="20261228103000 +0800" channel="龙华洋片"><title lang="zh">殖民地(護)</title><desc>《殖民地(護)》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
+  <programme start="20261228090000 +0800" stop="20261228103000 +0800" channel="龙华洋片"><title lang="zh">殖民地(護)</title><desc lang="zh">《殖民地(護)》是一档综合节目，包含资讯、生活服务或文化娱乐等内容，具体内容以实际播出为准。</desc>
   </programme>
   <programme start="20261228103000 +0800" stop="20261228122500 +0800" channel="龙华洋片"><title lang="zh">倒數救援戰(護)</title>
   </programme>
@@ -33461,9 +33679,9 @@
   </programme>
   <programme start="20261228192000 +0800" stop="20261228210000 +0800" channel="龙华洋片"><title lang="zh">終極殺陣2：雷霆霹靂(護)</title>
   </programme>
-  <programme start="20261228210000 +0800" stop="20261228232000 +0800" channel="龙华洋片"><title lang="zh">獵殺戰場(輔15)</title><desc>《獵殺戰場》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  <programme start="20261228210000 +0800" stop="20261228232000 +0800" channel="龙华洋片"><title lang="zh">獵殺戰場(輔15)</title><desc lang="zh">《獵殺戰場》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
   </programme>
-  <programme start="20261228232000 +0800" stop="20261229010500 +0800" channel="龙华洋片"><title lang="zh">天怒(輔12)</title><desc>《天怒(輔12)》是一部电影作品，以完整的故事结构和人物刻画呈现主题，涵盖剧情、情感等多种类型表达。</desc>
+  <programme start="20261228232000 +0800" stop="20261229010500 +0800" channel="龙华洋片"><title lang="zh">天怒(輔12)</title><desc lang="zh">《天怒(輔12)》是一部电影作品，以完整的故事结构和人物刻画呈现主题，涵盖剧情、情感等多种类型表达。</desc>
   </programme>
   <programme start="20261228020000 +0800" stop="20261228034500 +0800" channel="龙华电影"><title lang="zh">鬼天廈(輔15)</title>
   </programme>

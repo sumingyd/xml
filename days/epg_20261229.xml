@@ -3,6 +3,8 @@
   </channel>
   <channel id="成人极品"><display-name lang="zh">成人极品</display-name><display-name lang="zh">成人极品台</display-name>
   </channel>
+  <channel id="翡翠台"><display-name lang="zh">翡翠台</display-name><display-name lang="zh">TVBJADE</display-name><display-name lang="zh">TVB翡翠台</display-name><display-name lang="zh">无线翡翠台</display-name><display-name lang="zh">翡翠台(港)</display-name>
+  </channel>
   <channel id="KBSWORLDHD"><display-name lang="zh">KBS World</display-name><display-name lang="zh">KBS</display-name><display-name lang="zh">KBS World 2</display-name><display-name lang="zh">韩国KBS</display-name><display-name lang="zh">KBSWORLD(HD)</display-name><display-name lang="zh">KBS World HD</display-name><display-name lang="zh">KBS WORLD HD</display-name>
   </channel>
   <channel id="STAR Gold"><display-name lang="zh">STAR Gold</display-name><display-name lang="zh">Star Gold</display-name><display-name lang="zh">STAR GOLD HD</display-name><display-name lang="zh">STAR GOLD</display-name>
@@ -13,9 +15,15 @@
   </channel>
   <programme start="20261229000000 +0800" stop="20261229005500 +0800" channel="KBSWORLDHD"><title lang="zh">Documentary 3 Days</title><desc lang="zh">The program condenses 72 hours of observation into 50 minutes.It captures the passage of time in a single place, revealing the “real” stories within.It is about the places we pass by, the people we overlook, and the things we forget in everyday life.</desc>
   </programme>
+  <programme start="20261229000000 +0800" stop="20261229005500 +0800" channel="KBSWORLDHD"><title lang="zh">紀錄片</title><desc lang="zh">本節目通過3天72個小時不間斷的拍攝來觀察在極容易被我們忽視的場所, 或者我們經常光顧的場所生活、工作、來往的普通人的日常生活和各種情況的變化, 最大程度的突出了紀錄片的現場感和真實感。 不同于其他節目的一點是, 不特別安排出演人員, 以在拍攝現場遇到的人為中心進行采訪, 因此主要選擇人流量大的地方為主要采訪地, 比如說: 長途汽車客運站、江南站十字路口、鮮血車、醫院的急救室、霹靂舞男孩大會等活動場地等。 本節目采取的是對某一特定的空間進行72個小時的觀察和記錄的形式。21世紀的韓國社會, 每天都有著日新月異的變化, 本節目通過對特定空間進行一段時間的細心觀察, 捕捉動那里發生的點點滴滴和人生百態, 用充滿溫情的視線審視當今社會。</desc>
+  </programme>
+  <programme start="20261229000000 +0800" stop="20261229090000 +0800" channel="KBSWORLDHD"><title lang="zh">THE SEASONS〜ソン・シギョンのミミニキャンディ [字]</title><desc lang="zh">日本初放送！多彩なアーティストをゲストに迎えてお届けする最新音楽ショー☆ 2026年</desc>
+  </programme>
   <programme start="20261229010000 +0800" stop="20261229020000 +0800" channel="KBSWORLDHD"><title lang="zh">韓国人の食卓　[字]</title><desc lang="zh">地理的環境に人々の息づかいと知恵が合わさったその地域の代表食を紹介する新ドキュメンタリー！</desc>
   </programme>
   <programme start="20261229033500 +0800" stop="20261229041000 +0800" channel="KBSWORLDHD"><title lang="zh">Mission: Mompossible</title><desc lang="zh">A heartfelt family drama about two very different mothers - one who has devoted her life to her family, and the other who has always lived for herself - and their children, whose lives become intertwined in a turbulent journey of love, conflict, and growt</desc>
+  </programme>
+  <programme start="20261229033500 +0800" stop="20261229041000 +0800" channel="KBSWORLDHD"><title lang="zh">媽媽發瘋了 第55集</title><desc lang="zh">一位年近六十的女人, 在沒有丈夫陪伴的情況下, 一邊侍奉婆婆, 一邊獨自撫養三個孩子長大。多年來, 她既牽掛著已經成年的子女, 也始終堅守著婆婆留給她的餐館。然而, 她被確診 患上癌症, 生命進入倒計時, 卻選擇對全家人隱瞞病情。一次偶然的機會, 孩子們撞見她與一 位年輕男顧客交談, 誤以為對方是她的戀人, 紛紛出面阻攔。面對子女們的反對, 她一氣之下 謊稱對方確實是自己的男友, 就這樣開始了一場假戀愛......早已步入中年, 卻又尚未真正老去,  她接下來的人生又將走向何方?</desc>
   </programme>
   <programme start="20261229041000 +0800" stop="20261229045000 +0800" channel="KBSWORLDHD"><title lang="zh">A Trap Called Desire</title><desc lang="zh">A woman whose life was stolen by a false murder accusation fights to reclaim her destiny in a gripping revenge drama against insatiable greed.</desc>
   </programme>
@@ -24,6 +32,8 @@
   <programme start="20261229062000 +0800" stop="20261229073000 +0800" channel="KBSWORLDHD"><title lang="zh">嫁は崖っぷちアイドル　#7　[字]</title><desc lang="zh">崖っぷちアイドルが’嫁体験バラエティ’に挑戦！仮想夫婦が本当の夫婦になる？！ドタバタ　ラブコメディ！2015年　全12話</desc>
   </programme>
   <programme start="20261229073500 +0800" stop="20261229083000 +0800" channel="KBSWORLDHD"><title lang="zh">The Jingbirok: A Memoir of Imjin War</title><desc lang="zh">Inspired by the historical memoir 'Jingbirok', the drama traces the turbulent events at the royal court from the eve of the Imjin War to the Battle of Noryang, where Admiral Yi Sun-sin made his final stand.</desc>
+  </programme>
+  <programme start="20261229073500 +0800" stop="20261229083000 +0800" channel="KBSWORLDHD"><title lang="zh">懲毖錄 第37集</title><desc lang="zh">《懲毖錄》是朝鮮王朝官員劉成龍執筆寫成的一部朝鮮時代的史書, 記載了壬辰倭亂七年的戰爭故事。 電視劇《懲毖錄》是基于上述史書, 講述了從朝鮮壬辰倭亂發生前至李舜臣將軍戰死的露梁海戰時期, 在朝鮮朝廷內發生的故事。</desc>
   </programme>
   <programme start="20261229020500 +0800" stop="20261229041500 +0800" channel="STAR Gold"><title lang="zh">Abhimaan (1973)</title><desc lang="zh">A popular singer encourages his wife to sing and when her popularity surpasses his, marital discord sets in. Release Year: 1973 Director: Hrishikesh Mukherjee Awards: Filmfare Awards: Jaya Bhaduri, Best Music Director: Sachin Dev Burman</desc>
   </programme>
@@ -100,5 +110,27 @@
   <programme start="20261229060000 +0800" stop="20261229070000 +0800" channel="成人极品"><title lang="zh">開心速遞: 新婚生活</title><desc>《開心速遞: 初次登場-最上紗雪》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
   <programme start="20261229070000 +0800" stop="20261229080000 +0800" channel="成人极品"><title lang="zh">令和性典: 黑絲短裙的性誘惑</title><desc>《令和性典: 巨乳人妻-春菜花》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261229015000 +0800" stop="20261229020000 +0800" channel="翡翠台"><title lang="zh">財經新聞[粵]</title><desc lang="zh">緊貼市況，逢交易日下午5時50分報道當日本港和外圍股市行情，以及重點財經新聞。</desc>
+  </programme>
+  <programme start="20261229020000 +0800" stop="20261229022500 +0800" channel="翡翠台"><title lang="zh">利嘉閣地產45 周年真盤源特約：今日有樓睇[粵] 及 潮流生活誌[粵]</title><desc lang="zh">住屋與市民生活息息相關，節目為觀眾提供最新樓市成交及市場資訊，每集均設有不同專題，請來專家分享家居保養「小貼士」、講解置業法規。</desc>
+  </programme>
+  <programme start="20261229022500 +0800" stop="20261229023000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261229023000 +0800" stop="20261229031500 +0800" channel="翡翠台"><title lang="zh">六點半新聞報道[粵]</title><desc lang="zh">翡翠台每日下午六點半，報道本地、兩岸及國際重要新聞。</desc>
+  </programme>
+  <programme start="20261229031500 +0800" stop="20261229032000 +0800" channel="翡翠台"><title lang="zh">世界觀[粵]</title><desc>《世界觀[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261229032000 +0800" stop="20261229032500 +0800" channel="翡翠台"><title lang="zh">農本方感冒沖劑呈獻:天氣報告[粵]</title>
+  </programme>
+  <programme start="20261229032500 +0800" stop="20261229033000 +0800" channel="翡翠台"><title lang="zh">有理說得清[粵]</title><desc lang="zh">兩位時事評論員屈穎妍、楊立門，同觀眾論盡天下事、國家事、香港事；大事小事，開門見山、言無不盡，《有理說得清》！</desc>
+  </programme>
+  <programme start="20261229053000 +0800" stop="20261229060000 +0800" channel="翡翠台"><title lang="zh">CreFIT 現金貸呈獻：夫妻肺片 第2季[粵]</title><desc lang="zh">《夫妻肺片》挾首季熱度，強勢回歸！第2季由單立文、胡蓓蔚、賴慰玲、胡諾言四位婚姻老將坐鎮，聯同星級嘉賓召開「夫妻求生訓練營」，探討浪漫愛情背後的漫長求生戰！新一季將更深入談論婚姻中的各種現實課題，拆解香港離婚率上升、「長老」同住攻防戰、同居不婚、外傭危機、婚姻保鮮訣等。節目特設「全男全女私密Talk」大爆秘密，也讓男女正面交鋒，再邀請專家即場「拆彈」，助天下夫婦從「激心」變「交心」，成功走到金婚！</desc>
+  </programme>
+  <programme start="20261229071500 +0800" stop="20261229074500 +0800" channel="翡翠台"><title lang="zh">晚間新聞[粵]</title><desc lang="zh">報道本地、兩岸、國際重要新聞以及體育消息，讓你洞悉各地大事及體壇動向。</desc>
+  </programme>
+  <programme start="20261229074500 +0800" stop="20261229075000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261229075000 +0800" stop="20261229075500 +0800" channel="翡翠台"><title lang="zh">農本方感冒沖劑呈獻:天氣報告[粵] 及 潮流生活誌[粵]</title>
   </programme>
 </tv>

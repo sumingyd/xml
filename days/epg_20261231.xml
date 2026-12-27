@@ -3,6 +3,8 @@
   </channel>
   <channel id="TFC"><display-name lang="zh">TFC</display-name>
   </channel>
+  <channel id="翡翠台"><display-name lang="zh">翡翠台</display-name><display-name lang="zh">TVBJADE</display-name><display-name lang="zh">TVB翡翠台</display-name><display-name lang="zh">无线翡翠台</display-name><display-name lang="zh">翡翠台(港)</display-name>
+  </channel>
   <channel id="ViuTV"><display-name lang="zh">ViuTV</display-name>
   </channel>
   <channel id="STAR Gold"><display-name lang="zh">STAR Gold</display-name><display-name lang="zh">Star Gold</display-name><display-name lang="zh">STAR GOLD HD</display-name><display-name lang="zh">STAR GOLD</display-name>
@@ -14,6 +16,8 @@
   <channel id="KBSWORLDHD"><display-name lang="zh">KBS World</display-name><display-name lang="zh">KBS</display-name><display-name lang="zh">KBS World 2</display-name><display-name lang="zh">韩国KBS</display-name><display-name lang="zh">KBSWORLD(HD)</display-name><display-name lang="zh">KBS World HD</display-name><display-name lang="zh">KBS WORLD HD</display-name>
   </channel>
   <programme start="20261231000025 +0800" stop="20261231000055 +0800" channel="CCTV8K"><title lang="zh">食安中国-宣传片（8K）</title>
+  </programme>
+  <programme start="20261231000025 +0800" stop="20261231150000 +0800" channel="CCTV8K"><title lang="zh">8K标识演绎-总宣（音乐改版）（8K）</title><desc>《8K标识演绎-总宣（音乐改版）》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
   </programme>
   <programme start="20261231000055 +0800" stop="20261231000125 +0800" channel="CCTV8K"><title lang="zh">周末一起看电影-宣传片（8K）</title>
   </programme>
@@ -227,9 +231,13 @@
   </programme>
   <programme start="20261231000000 +0800" stop="20261231004000 +0800" channel="KBSWORLDHD"><title lang="zh">結過一次了 第69集</title><desc lang="zh">劇情始于風波不斷的宋家兒女們跌宕起伏的離婚故事,  實則是一個充滿了愛與親情的溫情故事。</desc>
   </programme>
+  <programme start="20261231000000 +0800" stop="20261231081500 +0800" channel="KBSWORLDHD"><title lang="zh">2026 KBS Song Festival: Playverse</title><desc lang="zh">2026 KBS Song Festival: PLAYVERSE</desc>
+  </programme>
   <programme start="20261231004000 +0800" stop="20261231011000 +0800" channel="KBSWORLDHD"><title lang="zh">結過一次了 第70集</title><desc lang="zh">劇情始于風波不斷的宋家兒女們跌宕起伏的離婚故事,  實則是一個充滿了愛與親情的溫情故事。</desc>
   </programme>
   <programme start="20261231013000 +0800" stop="20261231020000 +0800" channel="KBSWORLDHD"><title lang="zh">インフォメーション</title>
+  </programme>
+  <programme start="20261231015000 +0800" stop="20261231022500 +0800" channel="KBSWORLDHD"><title lang="zh">結過一次了 第72集</title><desc lang="zh">劇情始于風波不斷的宋家兒女們跌宕起伏的離婚故事,  實則是一個充滿了愛與親情的溫情故事。</desc>
   </programme>
   <programme start="20261231031500 +0800" stop="20261231033000 +0800" channel="KBSWORLDHD"><title lang="zh">ＩＤＯＬ Ｂｏｏｔｈ　[字]</title><desc lang="zh">2026年</desc>
   </programme>
@@ -320,5 +328,29 @@
   <programme start="20261231060000 +0800" stop="20261231070000 +0800" channel="成人极品"><title lang="zh">開心速遞: 人妻瞞著丈夫偷食</title><desc>《開心速遞: 初次登場-最上紗雪》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
   <programme start="20261231070000 +0800" stop="20261231080000 +0800" channel="成人极品"><title lang="zh">令和性典: 搭訕害羞美女子</title><desc>《令和性典: 巨乳人妻-春菜花》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20261231015000 +0800" stop="20261231020000 +0800" channel="翡翠台"><title lang="zh">財經新聞[粵]</title><desc lang="zh">緊貼市況，逢交易日下午5時50分報道當日本港和外圍股市行情，以及重點財經新聞。</desc>
+  </programme>
+  <programme start="20261231020000 +0800" stop="20261231022500 +0800" channel="翡翠台"><title lang="zh">利嘉閣地產45 周年真盤源特約：今日有樓睇[粵] 及 潮流生活誌之港劇實景潮聖攻略[粵]</title><desc lang="zh">住屋與市民生活息息相關，節目為觀眾提供最新樓市成交及市場資訊，每集均設有不同專題，請來專家分享家居保養「小貼士」、講解置業法規。</desc>
+  </programme>
+  <programme start="20261231022500 +0800" stop="20261231023000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261231023000 +0800" stop="20261231031500 +0800" channel="翡翠台"><title lang="zh">六點半新聞報道[粵]</title><desc lang="zh">翡翠台每日下午六點半，報道本地、兩岸及國際重要新聞。</desc>
+  </programme>
+  <programme start="20261231031500 +0800" stop="20261231032000 +0800" channel="翡翠台"><title lang="zh">世界觀[粵]</title><desc>《世界觀[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20261231032000 +0800" stop="20261231032500 +0800" channel="翡翠台"><title lang="zh">農本方感冒沖劑呈獻:天氣報告[粵]</title>
+  </programme>
+  <programme start="20261231032500 +0800" stop="20261231033000 +0800" channel="翡翠台"><title lang="zh">有理說得清[粵]</title><desc lang="zh">兩位時事評論員屈穎妍、楊立門，同觀眾論盡天下事、國家事、香港事；大事小事，開門見山、言無不盡，《有理說得清》！</desc>
+  </programme>
+  <programme start="20261231053000 +0800" stop="20261231053300 +0800" channel="翡翠台"><title lang="zh">警是個大佬 SUPER 3 分鐘 [粵]</title><desc lang="zh">社團大佬高天遭伏擊重傷昏迷，靈魂意外附身於交通警許家佑。家佑輾轉成為臥底潛入社團，黑白雙雄為調查高天遇襲秘密、保護高天之女高方廷而合作，未料方廷對家佑萌生愛意……高天本望兒子高方杰接任話事人，方杰卻圖謀弒父並嫁禍家佑，方廷為穩住社團、挽救家人，被迫入局周旋。隨着母親離世的真相浮面，方廷似被仇恨侵蝕，逐步走向黑暗深淵。高天決心聯同家佑撥亂反正，要阻止真兇作惡，對方廷展開救贖，縱耗盡能量也在所不惜……</desc>
+  </programme>
+  <programme start="20261231053300 +0800" stop="20261231060000 +0800" channel="翡翠台"><title lang="zh">CreFIT 現金貸呈獻：夫妻肺片 第2季[粵][PG]</title><desc lang="zh">《夫妻肺片》挾首季熱度，強勢回歸！第2季由單立文、胡蓓蔚、賴慰玲、胡諾言四位婚姻老將坐鎮，聯同星級嘉賓召開「夫妻求生訓練營」，探討浪漫愛情背後的漫長求生戰！新一季將更深入談論婚姻中的各種現實課題，拆解香港離婚率上升、「長老」同住攻防戰、同居不婚、外傭危機、婚姻保鮮訣等。節目特設「全男全女私密Talk」大爆秘密，也讓男女正面交鋒，再邀請專家即場「拆彈」，助天下夫婦從「激心」變「交心」，成功走到金婚！</desc>
+  </programme>
+  <programme start="20261231071500 +0800" stop="20261231074500 +0800" channel="翡翠台"><title lang="zh">晚間新聞[粵]</title><desc lang="zh">報道本地、兩岸、國際重要新聞以及體育消息，讓你洞悉各地大事及體壇動向。</desc>
+  </programme>
+  <programme start="20261231074500 +0800" stop="20261231075000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20261231075000 +0800" stop="20261231075500 +0800" channel="翡翠台"><title lang="zh">農本方感冒沖劑呈獻:天氣報告[粵] 及 潮流生活誌之港劇實景潮聖攻略[粵]</title>
   </programme>
 </tv>

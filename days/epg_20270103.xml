@@ -3,9 +3,11 @@
   </channel>
   <channel id="翡翠台"><display-name lang="zh">翡翠台</display-name><display-name lang="zh">TVBJADE</display-name><display-name lang="zh">TVB翡翠台</display-name><display-name lang="zh">无线翡翠台</display-name><display-name lang="zh">翡翠台(港)</display-name>
   </channel>
-  <channel id="ViuTV"><display-name lang="zh">ViuTV</display-name>
+  <channel id="ANIPLUS HD"><display-name lang="zh">ANIPLUS</display-name><display-name lang="zh">ANIPLUS HD</display-name>
   </channel>
   <channel id="STAR Gold"><display-name lang="zh">STAR Gold</display-name><display-name lang="zh">Star Gold</display-name><display-name lang="zh">STAR GOLD HD</display-name><display-name lang="zh">STAR GOLD</display-name>
+  </channel>
+  <channel id="ViuTV"><display-name lang="zh">ViuTV</display-name>
   </channel>
   <channel id="CCTV8K"><display-name lang="zh">CCTV-8K</display-name><display-name lang="zh">CCTV8K</display-name>
   </channel>
@@ -15,6 +17,8 @@
   </channel>
   <channel id="KBSWORLDHD"><display-name lang="zh">KBS World</display-name><display-name lang="zh">KBS</display-name><display-name lang="zh">KBS World 2</display-name><display-name lang="zh">韩国KBS</display-name><display-name lang="zh">KBSWORLD(HD)</display-name><display-name lang="zh">KBS World HD</display-name><display-name lang="zh">KBS WORLD HD</display-name>
   </channel>
+  <programme start="20270103000000 +0800" stop="20270103060000 +0800" channel="ANIPLUS HD"><title lang="zh">Aniplus</title><desc lang="zh">Thank you for watching, we hope you have enjoyed the ANIPLUS channel. Discover more entertainment at your fingertips when you connect your Ultra/Ulti box to On Demand or stream on Astro.</desc>
+  </programme>
   <programme start="20270103000000 +0800" stop="20270103000030 +0800" channel="CCTV8K"><title lang="zh">非遗里的中国第五季-宣传片（8K）</title>
   </programme>
   <programme start="20270103000030 +0800" stop="20270103000100 +0800" channel="CCTV8K"><title lang="zh">食安中国-宣传片（8K）</title>
@@ -277,6 +281,8 @@
   </programme>
   <programme start="20270103012000 +0800" stop="20270103025000 +0800" channel="KBSWORLDHD"><title lang="zh">ミュージックバンク（字幕版） [字]</title><desc lang="zh">K-POPファン必見！韓国を代表するトップアーティストたちが最近のヒットソングを届ける人気音楽放送！</desc>
   </programme>
+  <programme start="20270103025000 +0800" stop="20270103041000 +0800" channel="KBSWORLDHD"><title lang="zh">愛が来る（原題）　#16　[字][再]</title><desc lang="zh">日本初放送！ハ・ソクジン×アン・ヒヨン(EXID ハニ)主演、KBS週末ドラマの最新作！2026年　全50話(予定)</desc>
+  </programme>
   <programme start="20270103040000 +0800" stop="20270103051500 +0800" channel="KBSWORLDHD"><title lang="zh">Love on the Menu - EP42</title><desc lang="zh">A heartwarming family drama about a man and a woman who rebuild their broken families and discover the recipe for love, healing, and togetherness.</desc>
   </programme>
   <programme start="20270103051500 +0800" stop="20270103063000 +0800" channel="KBSWORLDHD"><title lang="zh">Villains Everywhere - EP5</title><desc lang="zh">A sitcom about two K-ajumma sisters and their quirky families</desc>
@@ -290,6 +296,8 @@
   <programme start="20270103064000 +0800" stop="20270103090000 +0800" channel="STAR Gold"><title lang="zh">Sunny Sanskari Ki Tulsi Kumari</title><desc lang="zh">After their partners, Ananya and Vikram, heartlessly dump them to marry each other, Sunny and Tulsi form an unlikely alliance. Together, they plot to gatecrash their exes' big wedding. Release Year: 2025 Director: Shashank Khaitan Awards: 2025 Winner NDTV Indian of the Year - ActreSS of The Year - Janhvi Kapoor, 2025 Winner Special Award - Supporting Actor of the Year - Maniesh Paul</desc>
   </programme>
   <programme start="20270103000000 +0800" stop="20270103003500 +0800" channel="TFC"><title lang="zh">Pamilya Talk With Tita Jing  S9</title><desc lang="zh">Be inspired and learn new things with Tita Jing as she talks about family and life</desc>
+  </programme>
+  <programme start="20270103000000 +0800" stop="20270103084500 +0800" channel="TFC"><title lang="zh">It's Showtime (Sat)[直播]</title><desc lang="zh">The venue for Pinoys to strut and display their unique talents for all the world to see.  Led by a powerhouse cast of popular celebrities - Vhong Navarro, Anne Curtis, Ogie Alcasid, Karylle, Jhong Hilario and Vice Ganda to name a few.</desc>
   </programme>
   <programme start="20270103003500 +0800" stop="20270103011000 +0800" channel="TFC"><title lang="zh">Home Away From Home S7</title><desc lang="zh">a travel &amp; lifestyle show that celebrates Filipino stories abroad as it chronicles Filipino communities all over the world and explores cultural exchanges of Pinoys in their home away from home.</desc>
   </programme>

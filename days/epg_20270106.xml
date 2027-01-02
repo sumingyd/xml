@@ -1,6 +1,8 @@
 <tv generator-info-name="EPG采集系统" generator-info-url="https://github.com/yourusername/epg3">
   <channel id="TFC"><display-name lang="zh">TFC</display-name>
   </channel>
+  <channel id="翡翠台"><display-name lang="zh">翡翠台</display-name><display-name lang="zh">TVBJADE</display-name><display-name lang="zh">TVB翡翠台</display-name><display-name lang="zh">无线翡翠台</display-name><display-name lang="zh">翡翠台(港)</display-name><display-name lang="zh">TVB Jade (HD)</display-name>
+  </channel>
   <channel id="ViuTV"><display-name lang="zh">ViuTV</display-name>
   </channel>
   <channel id="STAR Gold"><display-name lang="zh">STAR Gold</display-name><display-name lang="zh">Star Gold</display-name><display-name lang="zh">STAR GOLD HD</display-name><display-name lang="zh">STAR GOLD</display-name>
@@ -11,9 +13,11 @@
   </channel>
   <channel id="成人极品"><display-name lang="zh">成人极品</display-name><display-name lang="zh">成人极品台</display-name>
   </channel>
-  <channel id="KBSWORLDHD"><display-name lang="zh">KBS World</display-name><display-name lang="zh">KBS</display-name><display-name lang="zh">KBS World 2</display-name><display-name lang="zh">韩国KBS</display-name><display-name lang="zh">KBSWORLD(HD)</display-name><display-name lang="zh">KBS World HD</display-name><display-name lang="zh">KBS WORLD HD</display-name>
+  <channel id="KBSWORLDHD"><display-name lang="zh">KBS World</display-name><display-name lang="zh">KBS</display-name><display-name lang="zh">KBS World 2</display-name><display-name lang="zh">韩国KBS</display-name><display-name lang="zh">KBSWORLD(HD)</display-name><display-name lang="zh">KBS World HD</display-name><display-name lang="zh">KBS WORLD HD</display-name><display-name lang="zh">KBS World (HD)</display-name>
   </channel>
   <programme start="20270106000000 +0800" stop="20270106000030 +0800" channel="CCTV8K"><title lang="zh">非遗里的中国第五季-宣传片（8K）</title>
+  </programme>
+  <programme start="20270106000000 +0800" stop="20270106150000 +0800" channel="CCTV8K"><title lang="zh">8K标识演绎-总宣（音乐改版）（8K）</title><desc>《8K标识演绎-总宣（音乐改版）》是一档娱乐类节目，围绕舞台表演、嘉宾互动或趣味游戏展开，整体氛围轻松活泼。</desc>
   </programme>
   <programme start="20270106000030 +0800" stop="20270106000100 +0800" channel="CCTV8K"><title lang="zh">食安中国-宣传片（8K）</title>
   </programme>
@@ -293,11 +297,17 @@
   </programme>
   <programme start="20270106000000 +0800" stop="20270106005500 +0800" channel="KBSWORLDHD"><title lang="zh">Listen Page 第7集</title><desc lang="zh">A weekly music talk show that turns the pages of an artist's musical world.</desc>
   </programme>
+  <programme start="20270106000000 +0800" stop="20270106083000 +0800" channel="KBSWORLDHD"><title lang="zh">The Jingbirok: A Memoir of Imjin War</title><desc lang="zh">Inspired by the historical memoir 'Jingbirok', the drama traces the turbulent events at the royal court from the eve of the Imjin War to the Battle of Noryang, where Admiral Yi Sun-sin made his final stand.</desc>
+  </programme>
   <programme start="20270106010000 +0800" stop="20270106020000 +0800" channel="KBSWORLDHD"><title lang="zh">韓国の街歩き　[字]</title><desc lang="zh">日本初放送！シルム選手出身のイ・マンギが韓国国内を歩き、街に住む人々と触れ合いながら観光スポットや街の歴史を紹介する散歩番組！</desc>
+  </programme>
+  <programme start="20270106020000 +0800" stop="20270106031500 +0800" channel="KBSWORLDHD"><title lang="zh">天命 #4 [字]</title><desc lang="zh">殺人の濡れ衣を着せられ逃亡者の身となった娘想いの医官の逃亡劇を描いた韓流時代劇！2013年 全20話</desc>
   </programme>
   <programme start="20270106033500 +0800" stop="20270106041000 +0800" channel="KBSWORLDHD"><title lang="zh">媽媽發瘋了 第61集</title><desc lang="zh">一位年近六十的女人, 在沒有丈夫陪伴的情況下, 一邊侍奉婆婆, 一邊獨自撫養三個孩子長大。多年來, 她既牽掛著已經成年的子女, 也始終堅守著婆婆留給她的餐館。然而, 她被確診 患上癌症, 生命進入倒計時, 卻選擇對全家人隱瞞病情。一次偶然的機會, 孩子們撞見她與一 位年輕男顧客交談, 誤以為對方是她的戀人, 紛紛出面阻攔。面對子女們的反對, 她一氣之下 謊稱對方確實是自己的男友, 就這樣開始了一場假戀愛......早已步入中年, 卻又尚未真正老去,  她接下來的人生又將走向何方?</desc>
   </programme>
   <programme start="20270106041000 +0800" stop="20270106045000 +0800" channel="KBSWORLDHD"><title lang="zh">欲望的陷阱 第88集</title><desc lang="zh">該劇講述一名女子因蒙冤被奪走人生, 與無邊貪欲抗爭、誓死奪回命運的復仇故事。 美蘭為了讓女兒海羅擁有完美的人生, 偷走了另一個人的人生。銀雪因此失去一切, 又背上殺人犯的污名, 徹底從世人的視線中消失。十二年后, 服刑期滿的銀雪歸來。她的歸來, 讓那些毀掉她人生的冒牌貨所占據的樂園出現了裂痕。一個要奪回被偷走的人生, 一個要守住偷來的樂園。最終揭開的真相, 究竟會站在誰的那邊?</desc>
+  </programme>
+  <programme start="20270106041000 +0800" stop="20270106045000 +0800" channel="KBSWORLDHD"><title lang="zh">A Trap Called Desire</title><desc lang="zh">A woman whose life was stolen by a false murder accusation fights to reclaim her destiny in a gripping revenge drama against insatiable greed.</desc>
   </programme>
   <programme start="20270106045000 +0800" stop="20270106060500 +0800" channel="KBSWORLDHD"><title lang="zh">Villains Everywhere 第8集</title><desc lang="zh">該電視劇講述了雖然多少有些莽撞卻可愛討喜的惹禍精“吳娜拉”和她的妹妹“吳幼珍”在打破傳統家長制的同時, 帶來強烈感動的大嬸們的故事。 僅止于此嗎?該劇還講述了在累死累活工作的公司里, 隨時都會刮起解雇寒風, 而在拼死拼活買下來的公寓里, 休息的地方也僅有沙發的爸爸們的故事。 除此之外, 在《惡人之國》中, 還可以邂逅一群生活在一個“老一輩所奉行的成功法則已經失效的時代”的年輕人!</desc>
   </programme>
@@ -374,5 +384,45 @@
   <programme start="20270106060000 +0800" stop="20270106070000 +0800" channel="成人极品"><title lang="zh">開心速遞: 最後的性愛拍攝</title><desc>《開心速遞: 初次登場-最上紗雪》是一档综艺娱乐节目，通过游戏互动、才艺展示或访谈等形式呈现轻松内容，适合休闲观看。</desc>
   </programme>
   <programme start="20270106070000 +0800" stop="20270106080000 +0800" channel="成人极品"><title lang="zh">令和性典: 超近拍巨乳美女</title><desc>《令和性典: 巨乳人妻-春菜花》是一档电视栏目，围绕日常资讯与生活话题展开，内容随频道编排安排播出。</desc>
+  </programme>
+  <programme start="20270106002000 +0800" stop="20270106005000 +0800" channel="翡翠台"><title lang="zh">櫻桃小丸子[粵/日]</title><desc lang="zh">大野與杉山因為誤會而發生磨擦，結果演變成兩人在星期天各帶領棒球隊決一勝負。小丸子剛巧路過，卻因為山根缺陣而被拉入大野隊頂替。大野隊落後，有機會反敗為勝之際，大野卻不慎扭傷了腳。</desc>
+  </programme>
+  <programme start="20270106005000 +0800" stop="20270106012000 +0800" channel="翡翠台"><title lang="zh">Hands Up[粵]</title><desc lang="zh">兒童節目《Hands Up》有「醬汁家族」成員和一眾主持，陪伴大家度過愉快時光。「Kids’ Notes」邀請不同界別人士，跟小朋友分享有趣事物；透過「勇闖小兵團」遊戲，讓孩子們快樂遊玩；運動教練引領大家「Workout 2gether」，鍛練身體；還會透過「Artspiration」，引領孩子了解藝術世界；「My Little Show」開放表演舞台，小朋友到來盡情展示才藝！</desc>
+  </programme>
+  <programme start="20270106012000 +0800" stop="20270106015000 +0800" channel="翡翠台"><title lang="zh">藍色管弦樂[粵/日]</title><desc lang="zh">青野與佐伯觀摩首席練習，見證學長學姐透過坦誠交流達成默契。青野其後聽到佐伯演奏，深受打擊，練琴陷入低潮並刻意避開他。立花指導初學者及秋音，體會教學的喜悅。青野返家時，發現家裡情況有異。</desc>
+  </programme>
+  <programme start="20270106015000 +0800" stop="20270106020000 +0800" channel="翡翠台"><title lang="zh">財經新聞[粵]</title><desc lang="zh">緊貼市況，逢交易日下午5時50分報道當日本港和外圍股市行情，以及重點財經新聞。</desc>
+  </programme>
+  <programme start="20270106020000 +0800" stop="20270106022500 +0800" channel="翡翠台"><title lang="zh">馬百良六寶靈芝呈獻︰最強生命線[粵] 及 潮流生活誌之時尚頭條[粵]</title><desc lang="zh">都市人生活節奏緊張，壓力又大，身體易出毛病，《最強生命線》為你解構健康之道。</desc>
+  </programme>
+  <programme start="20270106022500 +0800" stop="20270106023000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20270106023000 +0800" stop="20270106031500 +0800" channel="翡翠台"><title lang="zh">六點半新聞報道[粵]</title><desc lang="zh">翡翠台每日下午六點半，報道本地、兩岸及國際重要新聞。</desc>
+  </programme>
+  <programme start="20270106031500 +0800" stop="20270106032000 +0800" channel="翡翠台"><title lang="zh">世界觀[粵]</title><desc>《世界觀[粵]》是一档综合类电视节目，内容涵盖资讯、生活与文化等不同方面，具体编排以频道实际播出为准。</desc>
+  </programme>
+  <programme start="20270106032000 +0800" stop="20270106032500 +0800" channel="翡翠台"><title lang="zh">農本方感冒沖劑呈獻:天氣報告[粵]</title>
+  </programme>
+  <programme start="20270106032500 +0800" stop="20270106033000 +0800" channel="翡翠台"><title lang="zh">灣區零距離[粵]</title><desc lang="zh">粵港澳大灣區11個城市，在基建與科技發展的推進下，人流、物流、資金流、信息流愈趨便捷。今時今日，北上南下已成常態，《灣區零距離》帶觀眾走入大灣區生活圈，以多元及貼地的視角，發掘灣區的人和事 ---尋找灣區人物故事、捕捉灣區的新發展、探索灣區的歷史文化、展現灣區的新舊面貎。大灣區各個城市縱使各有特色，於同一灣區內，大家都是灣區人，彼此零距離。</desc>
+  </programme>
+  <programme start="20270106033000 +0800" stop="20270106040000 +0800" channel="翡翠台"><title lang="zh">富途證券特約:富途講美股[粵] 及 東張西望[粵]</title><desc>《富途證券特約:富途講美股[粵] 及 東張西望[…》是一档财经商业类节目，关注市场动态、消费趋势与企业经营话题，提供经济生活参考信息。</desc>
+  </programme>
+  <programme start="20270106040000 +0800" stop="20270106043000 +0800" channel="翡翠台"><title lang="zh">黃道益活絡油呈獻：愛．回家之三代同糖#105[粵]</title><desc lang="zh">公關女皇唐萬里獨力照顧Gen Z女兒唐芯，控制欲極強。萬里的母親唐曹嘉冰半生相夫教子，忽然「覺醒」，由加拿大返港，決心尋回失落時光，更搬入萬里家中。當年嘉冰曾因萬里堅持未婚生下女兒，母女徹底鬧僵，如今嘉冰卻突然無預警殺入及擾亂萬里的生活。萬里力圖維持秩序，唐芯則周旋兩人之間，三代同堂火花四濺，矛盾不斷。職場上，富二代老闆空降「營銷大神」楊帆，與萬里平起平坐正面交鋒，萬里事業與家庭同時迎來危機……</desc>
+  </programme>
+  <programme start="20270106043000 +0800" stop="20270106053000 +0800" channel="翡翠台"><title lang="zh">武林#1[粵]</title>
+  </programme>
+  <programme start="20270106053000 +0800" stop="20270106060000 +0800" channel="翡翠台"><title lang="zh">家家有本美味的經[粵]</title><desc lang="zh">一家人同枱吃飯，縱只閑話家常，也是溫馨美滿的相聚時光。螢幕母子「肥媽」Maria Cordero、「6號」陸浩明，聯乘真父子「鼎爺」李家鼎、李泳豪，向家庭觀眾教煮不同滋味佳餚，解鎖《家家有本美味的經》！肥媽、6號執行上門家訪任務，因應各家各戶雪櫃中的有限食材，構思私房好餸，實行「見乜煮乜」！買餸都有不少學問，鼎爺、泳豪引領觀眾遊走街市選購食材，然後返回錄影廠炮製菜式，兼且傳授烹飪避雷攻略。</desc>
+  </programme>
+  <programme start="20270106060000 +0800" stop="20270106070000 +0800" channel="翡翠台"><title lang="zh">蘭香如故#20[粵/普][PG]</title>
+  </programme>
+  <programme start="20270106070000 +0800" stop="20270106071500 +0800" channel="翡翠台"><title lang="zh">娛樂頭條[粵] 及 環球新聞檔案[粵]</title><desc lang="zh">節目主要以當日的娛樂新聞作重點，讓你瞬間掌握影視娛樂圈動態和最新消息，並以「娛樂大事件」、「搶閘頭條」、「出爐猛料」等為主題作頭條新聞式報道。</desc>
+  </programme>
+  <programme start="20270106071500 +0800" stop="20270106074500 +0800" channel="翡翠台"><title lang="zh">晚間新聞[粵]</title><desc lang="zh">報道本地、兩岸、國際重要新聞以及體育消息，讓你洞悉各地大事及體壇動向。</desc>
+  </programme>
+  <programme start="20270106074500 +0800" stop="20270106075000 +0800" channel="翡翠台"><title lang="zh">新聞檔案[粵]</title><desc>《新聞檔案[粵]》以纪实手法呈现内容，围绕历史、自然或社会议题展开记录，注重真实素材与现场观察。</desc>
+  </programme>
+  <programme start="20270106075000 +0800" stop="20270106075500 +0800" channel="翡翠台"><title lang="zh">農本方感冒沖劑呈獻:天氣報告[粵] 及 潮流生活誌之時尚頭條[粵]</title>
+  </programme>
+  <programme start="20270106075500 +0800" stop="20270106090000 +0800" channel="翡翠台"><title lang="zh">隔世追兇#1[粵][PG]</title><desc lang="zh">推理小說家高珊推斷超市命案案情，重案組探員何天光拒絕接納。天光立志破二十年前斷腿案，一雪亡父大河前恥，高珊認為正南並非兇手。斷腳命案再發生，天光認為正南再犯案，在大河遺物中找到舊電話，此電話竟響起。</desc>
   </programme>
 </tv>
